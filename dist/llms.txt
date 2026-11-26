@@ -1,0 +1,132 @@
+# WAWZN
+
+> WAWZN is a UAE-based IT, AI and digital marketing company. We build websites, apps, AI agents and business automation, and run digital marketing for growing businesses.
+
+WAWZN ("Work, automated") helps businesses stop doing repetitive work by hand. Software, AI, automation and marketing are planned together, starting from how the business works today.
+
+## Key facts
+- Name: WAWZN (also written Wawzn)
+- Type: IT, AI and digital marketing company
+- Based in: United Arab Emirates; serves businesses across the UAE
+- WhatsApp / phone: +971 56 591 9456
+- Email: wasimmisaw437@gmail.com
+- Start a project: https://wa.me/971565919456 or https://wawzn.com/contact
+- Pricing: quoted per project (no fixed public price list); ask on WhatsApp or email for a quote
+
+## Pages
+- [Home](https://wawzn.com/): what WAWZN does, FAQ
+- [Services](https://wawzn.com/services): every service, grouped by practice
+- [How we work](https://wawzn.com/how-we-work): the four-step process
+- [About](https://wawzn.com/about): who we are and how we think
+- [Contact](https://wawzn.com/contact): WhatsApp, phone and email
+
+## Service pages
+- [Business Websites](https://wawzn.com/services/websites): WAWZN designs and builds fast, mobile-first business websites for companies in the UAE. Each site is written around the questions your customers ask, set up for Google and AI search from day one, and connected to WhatsApp, forms and your CRM so every enquiry reaches your team.
+- [Mobile App Development](https://wawzn.com/services/mobile-apps): WAWZN builds mobile apps for iOS and Android, for your customers or for your own team. We plan the screens around real tasks, such as booking, ordering, tracking jobs or checking stock, connect the app to your existing systems, and handle store publishing, updates and support after launch.
+- [CRM Systems](https://wawzn.com/services/crm-systems): A CRM (customer relationship management system) keeps every lead, customer, conversation and deal in one place. WAWZN sets up or builds CRMs for UAE businesses, connects them to WhatsApp, your website and email, and automates follow-ups, so no lead is forgotten and managers see the whole sales pipeline live.
+- [Online Stores & E-commerce](https://wawzn.com/services/online-stores): WAWZN builds online stores on Shopify, WooCommerce or custom code for UAE businesses. We set up products, payment gateways, delivery options and VAT, connect orders to WhatsApp and your stock system, and add tracking so you can see which ads and pages turn visitors into paying customers.
+- [AI Chatbots](https://wawzn.com/services/ai-chatbots): WAWZN builds AI chatbots for websites and WhatsApp that answer customer questions in seconds, at any time of day. Each chatbot learns your services, prices and policies, books appointments, collects lead details for your CRM, and hands the conversation to a person whenever a question needs a human answer.
+- [AI Agents](https://wawzn.com/services/ai-agents): AI agents are software assistants that complete multi-step tasks, not just answer questions. WAWZN builds AI agents that read emails and documents, update your CRM, prepare quotes, follow up with leads and produce reports inside your existing tools, with a person approving important decisions before anything is sent.
+- [WhatsApp Automation](https://wawzn.com/services/whatsapp-automation): WhatsApp automation lets your business reply, book, confirm and follow up on WhatsApp without typing every message. WAWZN sets up the official WhatsApp Business Platform with AI replies, booking and payment links, order updates and reminders, and connects every chat to your CRM so your team sees the full customer history.
+- [Workflow Automation](https://wawzn.com/services/workflow-automation): Workflow automation connects your apps so repetitive tasks run on their own. WAWZN builds automations with tools like n8n and Zapier, or custom code, that move leads into your CRM, create invoices, send reminders, update spreadsheets and alert your team, with checks and approval steps where they matter.
+- [SEO Services](https://wawzn.com/services/seo): SEO (search engine optimization) helps your business appear when people search on Google and in AI answers from tools like ChatGPT and Perplexity. WAWZN improves your site's speed, structure and content, sets up your Google Business Profile, builds trusted mentions, and reports monthly on rankings, traffic and enquiries.
+- [Google Ads Management](https://wawzn.com/services/google-ads): Google Ads puts your business at the top of Google when people search for what you sell. WAWZN plans, builds and manages Search, Maps and YouTube campaigns for UAE businesses, with conversion tracking set up first, so spend is measured against real calls, WhatsApp chats, form leads and sales.
+- [Social Media Management](https://wawzn.com/services/social-media): WAWZN plans, designs and publishes social media content for UAE businesses on Instagram, Facebook, LinkedIn and TikTok. You get a monthly content calendar, branded posts, reels and captions, scheduled publishing, messages routed to your team, and a monthly report on reach, engagement and the enquiries social media brings in.
+- [Business Dashboards](https://wawzn.com/services/dashboards): A business dashboard shows your key numbers, such as sales, leads, cash and stock, live on one screen. WAWZN connects your CRM, accounting software, ads and spreadsheets, cleans the data, and builds dashboards in tools like Power BI, Looker Studio or a custom app, so you stop building reports by hand.
+
+## Guides
+- [All guides](https://wawzn.com/guides)
+- [Business automation: what to automate first](https://wawzn.com/guides/business-automation-what-to-automate-first): Automate first the tasks that happen often, follow clear rules and waste the most hours, such as replying to common questions, capturing leads, sending invoices and reminders, and building reports. Start with one process, measure the time saved, then expand. Keep a person approving anything that affects money or customers.
+- [WhatsApp chatbot for business: a UAE guide](https://wawzn.com/guides/whatsapp-chatbot-for-business): A WhatsApp chatbot for business is an automated assistant that answers customers on WhatsApp, takes bookings and collects lead details. It runs on Meta's WhatsApp Business Platform (API), not the free app. A good chatbot answers common questions instantly, connects to your CRM and hands complex chats to a person.
+- [What is a CRM? A plain-English guide for small businesses](https://wawzn.com/guides/what-is-a-crm): A CRM (customer relationship management system) is software that stores every lead, customer, conversation and deal in one place. It shows who to follow up with and when, tracks each deal's stage, and gives managers a live view of sales. It replaces scattered spreadsheets, notebooks and chat histories.
+- [n8n vs Zapier: which automation tool should you use?](https://wawzn.com/guides/n8n-vs-zapier): Choose Zapier if you want the easiest setup and the widest range of ready-made app connections, and your volume is moderate. Choose n8n if you run many or complex automations, want to self-host for control over your data, or need custom code. n8n is often cheaper at high volume; Zapier is quicker for beginners.
+- [Google Ads vs Meta Ads: which is better for your business?](https://wawzn.com/guides/google-ads-vs-meta-ads): Google Ads reaches people actively searching for your product or service, so leads tend to be closer to buying. Meta Ads on Facebook and Instagram reach people by interests and behaviour before they search, which suits visual products and building demand. Service businesses often start with Google; consumer brands often start with Meta.
+- [How to automate invoicing in the UAE](https://wawzn.com/guides/automate-invoicing-uae): To automate invoicing, connect the place where a sale is confirmed, such as your CRM, online store or quote tool, to accounting software that creates the invoice, sends it, tracks payment and sends reminders. In the UAE, invoices must meet VAT tax-invoice rules, and businesses should prepare for the phased e-invoicing rollout.
+
+## How we work
+1. Understand: We learn how your business really works and map the process before building anything.
+2. Build: We design and build only what fits: websites, apps, AI assistants and automations.
+3. Launch: We connect your tools, test everything and go live.
+4. Grow: We measure results, support your team and keep improving.
+
+## Services: Software & platforms
+- Websites: Fast, modern business websites.
+- 3D scrolling websites: Motion and 3D that make you stand out.
+- Mobile apps: iOS and Android apps.
+- Custom software: Built exactly for how you work.
+- CRM systems: Leads, sales and follow-ups in one place.
+- ERP systems: Stock, HR and accounts together.
+- Online stores: Sell online, with stock in sync.
+- Booking systems: Appointments and reminders.
+- UI / UX design: Screens people enjoy using.
+- Integrations: Make your tools talk to each other.
+- B2B portals: Orders, prices and accounts for your trade customers.
+- Customer portals: Clients track orders, bookings and invoices.
+- Landing pages: One page, one goal — built to convert.
+- Shopify & WordPress: Stores and sites you can edit yourself.
+- HR & payroll systems: Staff, leave and salaries in one place.
+- Inventory & POS: Stock and sales synced across branches.
+- LMS & training portals: Courses, tests and certificates online.
+- Payment gateways: Card and online payments connected.
+
+## Services: AI & automation
+- AI chatbots: Answers customers, day and night.
+- AI agents: Digital workers for sales and support.
+- WhatsApp automation: Replies, bookings and payments.
+- Workflow automation: Repeated tasks that run themselves.
+- Voice AI: Phone assistants that take calls.
+- Document AI: Reads invoices, IDs and forms.
+- Knowledge bots: Answers from your own documents.
+- Computer vision: Detects and counts from images.
+- Quotes & invoicing: Create, send and track.
+- Reconciliation: Bank and ledger matched for you.
+- n8n & Zapier workflows: Your apps connected without code.
+- AI email assistant: Drafts and sorts replies for your team.
+- AI lead scoring: Know which leads are ready to buy.
+
+## Services: Digital marketing
+- SEO: Get found on Google.
+- Google Ads: Search ads that bring buyers.
+- Meta Ads: Facebook and Instagram campaigns.
+- Social media: Planned, designed and published.
+- Content writing: Words that sell your service.
+- Email marketing: Follow-ups that feel personal.
+- Lead generation: Find, qualify and follow up.
+- AI video & creatives: Ads, reels and product visuals.
+- Conversion tracking: Know which ad made the sale.
+- Branding & logos: A look people remember.
+- Graphic design: Posts, flyers and ad creatives.
+- Motion graphics & reels: Short videos that stop the scroll.
+- Google Business Profile: Show up on Maps and local search.
+
+## Services: Data, cloud & support
+- Dashboards: Your numbers, clear and live.
+- Data engineering: Clean pipelines and databases.
+- Web data collection: Prices, listings and market data.
+- Cloud & hosting: Fast, secure and always online.
+- Security: Logins, roles and protected data.
+- IT support: Fixes, updates and monitoring.
+- IT consulting: A clear roadmap before you build.
+- Analytics setup: GA4 and tracking done right.
+- Domain & business email: Professional email on your own domain.
+- Website maintenance: Updates, backups and fixes.
+- Data migration: Move from old systems safely.
+
+## FAQ
+### What does WAWZN do?
+WAWZN is an IT, AI and digital marketing company in the UAE. We build websites, mobile apps, CRM and business systems, AI chatbots and agents, and workflow automation, and we run SEO, ads and social media. Your software, AI and marketing are built to work together as one system.
+
+### What is business automation?
+Business automation means letting software do repetitive work that people now do by hand: replying to common WhatsApp questions, saving leads into a CRM, creating and sending invoices, and building reports. Your team keeps control of decisions and approvals, and spends its time on customers instead of copying data between apps.
+
+### Can WAWZN build an AI chatbot for WhatsApp?
+Yes. We build AI assistants that answer customer questions on WhatsApp and your website, take bookings, and pass leads to your CRM or team. Each assistant is trained on your own services, prices and policies, and it hands the conversation to a person whenever a human answer is needed.
+
+### How does a project with WAWZN start?
+Every project follows four steps. First we learn how your business works today. Then we design and build only what fits. Next we connect your tools, test everything and go live. After launch we measure results, support your team and keep improving. To begin, message us on WhatsApp or email.
+
+### Does WAWZN offer support after launch?
+Yes. After launch we provide support, updates, website maintenance, hosting, backups and security, and we keep improving the system as your business grows. Marketing clients receive monthly reporting. You always have a direct line to the team on WhatsApp or email when something needs attention.
+
+### Where is WAWZN based?
+WAWZN is based in the United Arab Emirates and works with businesses across the UAE. Projects are planned and run over WhatsApp, email and calls, so getting started takes one message. You can reach the team on WhatsApp at +971 56 591 9456 or by email at wasimmisaw437@gmail.com.

@@ -1,0 +1,11 @@
+{
+  "name": "wawzn-website",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node serve-preview.mjs",
+    "start": "node serve-preview.mjs",
+    "check": "node --check dist/site.js"
+  }
+}
