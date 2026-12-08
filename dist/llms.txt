@@ -1,6 +1,6 @@
 # WAWZN
 
-> WAWZN is a UAE-based IT, AI and digital marketing company. We build websites, apps, AI agents and business automation, and run digital marketing for growing businesses.
+> WAWZN is a UAE-based IT, AI and digital marketing company serving businesses in the UAE and worldwide. We build websites, apps, AI agents and business automation, and run digital marketing for growing businesses.
 
 WAWZN ("Work, automated") helps businesses stop doing repetitive work by hand. Software, AI, automation and marketing are planned together, starting from how the business works today.
 
@@ -38,10 +38,26 @@ WAWZN ("Work, automated") helps businesses stop doing repetitive work by hand. S
 - [All guides](https://wawzn.com/guides)
 - [Business automation: what to automate first](https://wawzn.com/guides/business-automation-what-to-automate-first): Automate first the tasks that happen often, follow clear rules and waste the most hours, such as replying to common questions, capturing leads, sending invoices and reminders, and building reports. Start with one process, measure the time saved, then expand. Keep a person approving anything that affects money or customers.
 - [WhatsApp chatbot for business: a UAE guide](https://wawzn.com/guides/whatsapp-chatbot-for-business): A WhatsApp chatbot for business is an automated assistant that answers customers on WhatsApp, takes bookings and collects lead details. It runs on Meta's WhatsApp Business Platform (API), not the free app. A good chatbot answers common questions instantly, connects to your CRM and hands complex chats to a person.
+- [SEO, AEO, GEO and LLMO: what each one means for your business](https://wawzn.com/guides/seo-aeo-geo-llmo): SEO ranks your pages in search engines such as Google and Bing. AEO, GEO and LLMO are newer terms for being used or cited by answer engines and AI assistants such as Google AI Overviews, ChatGPT, Perplexity and Gemini. They overlap and are industry terms, not separate technical standards, and none guarantees a ranking or a mention. All of them rest on the same base: clear useful content, a crawlable site and trusted mentions elsewhere.
 - [What is a CRM? A plain-English guide for small businesses](https://wawzn.com/guides/what-is-a-crm): A CRM (customer relationship management system) is software that stores every lead, customer, conversation and deal in one place. It shows who to follow up with and when, tracks each deal's stage, and gives managers a live view of sales. It replaces scattered spreadsheets, notebooks and chat histories.
 - [n8n vs Zapier: which automation tool should you use?](https://wawzn.com/guides/n8n-vs-zapier): Choose Zapier if you want the easiest setup and the widest range of ready-made app connections, and your volume is moderate. Choose n8n if you run many or complex automations, want to self-host for control over your data, or need custom code. n8n is often cheaper at high volume; Zapier is quicker for beginners.
 - [Google Ads vs Meta Ads: which is better for your business?](https://wawzn.com/guides/google-ads-vs-meta-ads): Google Ads reaches people actively searching for your product or service, so leads tend to be closer to buying. Meta Ads on Facebook and Instagram reach people by interests and behaviour before they search, which suits visual products and building demand. Service businesses often start with Google; consumer brands often start with Meta.
 - [How to automate invoicing in the UAE](https://wawzn.com/guides/automate-invoicing-uae): To automate invoicing, connect the place where a sale is confirmed, such as your CRM, online store or quote tool, to accounting software that creates the invoice, sends it, tracks payment and sends reminders. In the UAE, invoices must meet VAT tax-invoice rules, and businesses should prepare for the phased e-invoicing rollout.
+
+## Departments we automate (an AI agent for each team)
+- Sales: replies to new leads in seconds, follows up on time, drafts quotes from your price list.
+- Digital marketing: sends every ad lead to your CRM, builds weekly ads and SEO reports, alerts before budgets run out.
+- Social media: drafts posts and captions for approval, answers comments and DMs, sends a monthly reach report.
+- Customer support: answers 24/7 on WhatsApp and your website, routes complaints by priority, hands complex cases to a person.
+- HR: screens CVs and books interviews, handles leave requests, runs onboarding checklists.
+- Accounts & finance: creates and sends VAT invoices, chases payments, builds a monthly cash summary.
+- Operations: assigns jobs the moment they come in, routes approvals, flags delays early.
+- Admin: creates letters and documents from templates, books meetings, files documents.
+- IT: logs helpdesk tickets, sets up new staff accounts, alerts on backups and downtime.
+- Procurement: routes purchase requests, compares supplier quotes, warns before stock runs low.
+- Logistics: sends delivery updates on WhatsApp, schedules drivers, saves proof of delivery.
+- Legal & compliance: reminds before licences and visas expire, drafts contracts from templates, keeps approval trails.
+- Management reports: daily and weekly reports, alerts when numbers change, answers questions about your data.
 
 ## How we work
 1. Understand: We learn how your business really works and map the process before building anything.
@@ -63,7 +79,7 @@ WAWZN ("Work, automated") helps businesses stop doing repetitive work by hand. S
 - B2B portals: Orders, prices and accounts for your trade customers.
 - Customer portals: Clients track orders, bookings and invoices.
 - Landing pages: One page, one goal — built to convert.
-- Shopify & WordPress: Stores and sites you can edit yourself.
+- Easy-edit websites & stores: Sites and stores you can update yourself.
 - HR & payroll systems: Staff, leave and salaries in one place.
 - Inventory & POS: Stock and sales synced across branches.
 - LMS & training portals: Courses, tests and certificates online.
@@ -80,7 +96,7 @@ WAWZN ("Work, automated") helps businesses stop doing repetitive work by hand. S
 - Computer vision: Detects and counts from images.
 - Quotes & invoicing: Create, send and track.
 - Reconciliation: Bank and ledger matched for you.
-- n8n & Zapier workflows: Your apps connected without code.
+- No-code workflows: Your apps connected without code.
 - AI email assistant: Drafts and sorts replies for your team.
 - AI lead scoring: Know which leads are ready to buy.
 
@@ -101,7 +117,6 @@ WAWZN ("Work, automated") helps businesses stop doing repetitive work by hand. S
 
 ## Services: Data, cloud & support
 - Dashboards: Your numbers, clear and live.
-- Data engineering: Clean pipelines and databases.
 - Web data collection: Prices, listings and market data.
 - Cloud & hosting: Fast, secure and always online.
 - Security: Logins, roles and protected data.
