@@ -29,7 +29,7 @@
   if (hero && hasIO && !curtain) {
     new IntersectionObserver(([e]) => {
       heroOn = e.isIntersecting;
-      nav.dataset.tone = heroOn ? 'dark' : 'light';
+      nav.dataset.tone = heroOn ? 'light' : 'light';
       bar?.classList.toggle('off', heroOn);
     }, { rootMargin: '-72px 0px 0px 0px' }).observe(hero);
   }
@@ -99,7 +99,7 @@
         const hp = clamp(y / vh);
         hero.style.setProperty('--hp', hp.toFixed(4));
         heroOn = hp < .92;
-        if (heroOn !== lastOn) { lastOn = heroOn; nav.dataset.tone = heroOn ? 'dark' : 'light'; bar?.classList.toggle('off', heroOn); vidOn?.(hp < 1); }
+        if (heroOn !== lastOn) { lastOn = heroOn; nav.dataset.tone = heroOn ? 'light' : 'light'; bar?.classList.toggle('off', heroOn); vidOn?.(hp < 1); }
         if (hp >= 1 && vidOn) vidOn(false);
       }
       if (phero) { const r = phero.getBoundingClientRect(); phero.style.setProperty('--pp', clamp(-r.top / r.height).toFixed(4)); }
