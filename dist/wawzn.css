@@ -1436,3 +1436,5 @@ body { background: #fff; }
   .hero-v .hero-reel { height: min(calc(100svh - 92px), 178vw); background-image: url("/video/hero-tall.jpg"); box-shadow: 0 30px 60px -40px rgba(15, 27, 45, .45); }
   .hero-v .hero-in { padding: 44px 12px 0; }
 }
+.card-o p { color: var(--ink-2); }
+.card-o .c-n { color: var(--accent); }
