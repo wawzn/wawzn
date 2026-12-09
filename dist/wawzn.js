@@ -267,6 +267,116 @@
     svx.forEach(el => io2.observe(el));
   }
 
+  /* ---------- 3D scroll: panels tilt up into place, headings stand up, cards rise and fan out,
+     photos fly in at different depths, service cards curve like a wheel, the hero photos lean in 3D.
+     The motion follows the scroll itself; positions come from layout (not from the moving boxes). ---------- */
+  if (!reduced && window.CSS?.supports?.('transform-style', 'preserve-3d')) {
+    root.classList.add('fx');
+    const cl = v => Math.min(1, Math.max(0, v));
+    const ease = x => 1 - Math.pow(1 - x, 3);
+    const FX = {
+      tilt: '.feat, .play, .calc, .cform',
+      zoom: '.end-card',
+      depth: '.bento .bn',
+      fan: '.why-card',
+      rise: '.post, .svx-grid > li, .card, a.way, .ba-row',
+      flip: '.steps li',
+      title: '.head h2, .faq-side h2, .calc h2, .sgroup-h h2',
+      pop: '.tool-row li'
+    };
+    const LAG = { rise: .08, fan: .07, flip: .12, pop: .06 };
+    const items = [];
+    Object.entries(FX).forEach(([kind, sel]) => $$(sel).forEach(el => {
+      if (el.closest('.nav, .footer')) return;
+      const i = el.parentElement ? [...el.parentElement.children].indexOf(el) % 4 : 0;
+      el.setAttribute('data-3d', kind);
+      items.push({ el, kind, lag: (LAG[kind] || 0) * i, top: 0, h: 0 });
+    }));
+    const absTop = el => { let y = 0; for (let n = el; n; n = n.offsetParent) y += n.offsetTop; return y; };
+    let vh = innerHeight, vw = innerWidth, raf = 0;
+    const measure = () => { vh = innerHeight; vw = innerWidth; items.forEach(it => { it.top = absTop(it.el); it.h = it.el.offsetHeight; }); };
+    const paint = all => {
+      raf = 0;
+      const y = scrollY;
+      for (const it of items) {
+        const top = it.top - y;
+        if (!all && (top > vh * 1.25 || top + it.h < -vh * .25)) continue;
+        const p = ease(cl((vh - top) / (vh * .62) - it.lag));
+        it.el.style.setProperty('--p', p.toFixed(3));
+        if (it.kind === 'depth') it.el.style.setProperty('--c', Math.max(-1, Math.min(1, (top + it.h / 2 - vh / 2) / (vh / 2 + it.h / 2))).toFixed(3));
+      }
+      if (art) art.style.setProperty('--hs', cl(y / (vh * .9)).toFixed(3));
+      if (reel) reel.style.setProperty('--rp', ease(cl(y / (vh * .5))).toFixed(3));
+    };
+    const kick3 = () => { if (!raf) raf = requestAnimationFrame(() => paint(false)); };
+
+    const reel = $('.hero-reel');
+    // hero: the photos and cards sit at different depths; they lean with the mouse and drift apart as you scroll
+    const art = $('.hero-art');
+    if (art && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      let tx = 0, ty = 0, x = 0, y = 0, hr = 0;
+      const step = () => {
+        x += (tx - x) * .08; y += (ty - y) * .08;
+        art.style.setProperty('--mx', x.toFixed(4)); art.style.setProperty('--my', y.toFixed(4));
+        hr = Math.abs(tx - x) + Math.abs(ty - y) > .0005 ? requestAnimationFrame(step) : 0;
+      };
+      art.closest('.hero').addEventListener('pointermove', e => { tx = e.clientX / innerWidth - .5; ty = e.clientY / innerHeight - .5; if (!hr) hr = requestAnimationFrame(step); });
+      art.closest('.hero').addEventListener('pointerleave', () => { tx = 0; ty = 0; if (!hr) hr = requestAnimationFrame(step); });
+    }
+
+    // service rows: each card turns a little with its place on the screen, like a wheel
+    const loops = $$('.loop').map(lp => ({ lp, cards: $$('.loop-track > li', lp).map(li => ({ li, a: li.firstElementChild })), on: false }));
+    let wr = 0;
+    const wheel = () => {
+      wr = 0;
+      let any = false;
+      for (const L of loops) {
+        if (!L.on) continue;
+        any = true;
+        for (const c of L.cards) {
+          const r = c.li.getBoundingClientRect();
+          if (r.right < -200 || r.left > vw + 200) continue;
+          const k = Math.max(-1, Math.min(1, (r.left + r.width / 2 - vw / 2) / (vw * .6)));
+          c.a.style.setProperty('--k', k.toFixed(3)); c.a.style.setProperty('--ak', Math.abs(k).toFixed(3));
+        }
+      }
+      if (any) wr = requestAnimationFrame(wheel);
+    };
+    if (hasIO) {
+      const wio = new IntersectionObserver(es => {
+        es.forEach(e => { const L = loops.find(o => o.lp === e.target); if (L) L.on = e.isIntersecting; });
+        if (!wr) wr = requestAnimationFrame(wheel);
+      });
+      loops.forEach(L => wio.observe(L.lp));
+    }
+
+    // cards lean toward the mouse
+    if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      $$('.post, .why-card, .svx-grid .svx, .card, .bn, .feat').forEach(el => {
+        const amt = el.matches('.feat') ? 2.5 : 7;
+        el.addEventListener('pointermove', e => {
+          const r = el.getBoundingClientRect();
+          el.style.setProperty('--ty', (((e.clientX - r.left) / r.width - .5) * amt).toFixed(2) + 'deg');
+          el.style.setProperty('--tx', ((.5 - (e.clientY - r.top) / r.height) * amt).toFixed(2) + 'deg');
+        });
+        el.addEventListener('pointerleave', () => { el.style.setProperty('--tx', '0deg'); el.style.setProperty('--ty', '0deg'); });
+      });
+    }
+
+    measure(); paint(true);
+    addEventListener('scroll', kick3, { passive: true });
+    addEventListener('resize', () => { measure(); kick3(); });
+    if ('ResizeObserver' in window) { let t; new ResizeObserver(() => { clearTimeout(t); t = setTimeout(() => { measure(); paint(true); }, 120); }).observe(document.body); }
+    addEventListener('load', () => { measure(); paint(true); });
+  }
+
+  /* ---------- hero film: plays only on screen; still picture for reduced motion or data saver ---------- */
+  const reelV = $('.reel-vid');
+  if (reelV) {
+    if (reduced || navigator.connection?.saveData) { reelV.removeAttribute('autoplay'); reelV.preload = 'none'; reelV.pause(); }
+    else if (hasIO) new IntersectionObserver(([e]) => { if (e.isIntersecting) reelV.play().catch(() => {}); else reelV.pause(); }, { threshold: .1 }).observe(reelV);
+  }
+
   /* ---------- reveal on scroll ---------- */
   if (!reduced && hasIO) {
     root.classList.add('rv');
