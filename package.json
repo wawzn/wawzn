@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "node serve-preview.mjs",
     "start": "node serve-preview.mjs",
-    "check": "node --check dist/site.js"
+    "build": "node scripts/build-edition.cjs",
+    "check": "node --check scripts/build-edition.cjs && node --check dist/edition/site.js && node --check dist/edition/contact.js && node --check dist/edition/handoff.js && node scripts/check-edition.cjs"
   }
 }

@@ -1,0 +1,614 @@
+{
+  "articles": [
+    {
+      "slug": "services/ai-agents",
+      "title": "AI Agents for Business | WAWZN",
+      "description": "AI agents answer customers, qualify leads, book appointments and follow up 24/7 on WhatsApp and your website. Built and run by WAWZN.",
+      "heading": "AI agents that do the work.",
+      "kicker": "AI & automation",
+      "lead": "AI agents are software assistants that complete multi-step tasks, not just answer questions. WAWZN builds AI agents that read emails and documents, update your CRM, prepare quotes, follow up with leads and produce reports inside your existing tools, with a person approving important decisions before anything is sent.",
+      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Teams buried in emails, documents and data entry</li><li>Sales teams that need faster quotes and follow-ups</li><li>Operations teams that copy data between systems</li><li>Managers who want reports without building them by hand</li></ul>\n\n    <h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>Mapping the task and where a person must approve</li><li>Agent design with the right AI model for the job</li><li>Connections to email, CRM, spreadsheets and documents</li><li>Approval steps, logs and limits on what the agent can do</li><li>Testing with real examples before launch</li><li>Monitoring and monthly improvements</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>Are AI agents safe to use with business data?</summary><p>Yes, when they are set up with limits. Each agent gets access only to the systems it needs, every action is logged, and important steps such as payments or emails to clients wait for a person to approve. We agree these rules with you before building.</p></details>\n      <details><summary>Which tasks should an AI agent handle first?</summary><p>Start with frequent, rule-based tasks that take hours every week, such as sorting enquiries, extracting details from documents, preparing quotes or writing follow-up emails. They give quick, measurable time savings with low risk, and show your team how agents work.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/services/workflow-automation\">Workflow Automation</a></li><li><a href=\"/services/ai-chatbots\">AI Chatbots</a></li><li><a href=\"/services/dashboards\">Business Dashboards</a></li><li><a href=\"/guides/business-automation-what-to-automate-first\">Business automation: what to automate first</a></li></ul>",
+      "section": "services"
+    },
+    {
+      "slug": "services/ai-chatbots",
+      "title": "AI Chatbots for Websites & WhatsApp | WAWZN",
+      "description": "WAWZN builds AI chatbots for websites and WhatsApp that answer customer questions in seconds, at any time of day.",
+      "heading": "AI chatbots that answer in seconds.",
+      "kicker": "AI & automation",
+      "lead": "WAWZN builds AI chatbots for websites and WhatsApp that answer customer questions in seconds, at any time of day. Each chatbot learns your services, prices and policies, books appointments, collects lead details for your CRM, and hands the conversation to a person whenever a question needs a human answer.",
+      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Businesses that get the same questions every day</li><li>Teams that miss messages after working hours</li><li>Clinics, salons, real estate and service companies taking bookings</li><li>Companies whose customers write in more than one language</li></ul>\n\n    <h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>Knowledge base built from your services, prices and FAQs</li><li>Chatbot on your website, WhatsApp or both</li><li>Booking, quote and lead capture flows</li><li>Handover to a team member with the full chat</li><li>CRM and calendar connection</li><li>Monthly review of conversations and improvements</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>Will the chatbot give wrong answers?</summary><p>The chatbot answers from the information you approve, such as your services, prices and policies. When it is unsure, it says so and passes the chat to your team. We review real conversations after launch and keep improving the answers.</p></details>\n      <details><summary>What is the difference between a chatbot and an AI agent?</summary><p>A chatbot talks with customers and answers questions. An AI agent goes further and carries out tasks across your systems, such as updating the CRM, creating a quote or checking stock. Many businesses start with a chatbot and add agent tasks later.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/services/whatsapp-automation\">WhatsApp Automation</a></li><li><a href=\"/services/ai-agents\">AI Agents</a></li><li><a href=\"/services/crm-systems\">CRM Systems</a></li><li><a href=\"/guides/whatsapp-chatbot-for-business\">WhatsApp chatbot for business: a practical guide</a></li></ul>",
+      "section": "services"
+    },
+    {
+      "slug": "services/crm-systems",
+      "title": "CRM Systems & Setup | WAWZN",
+      "description": "A CRM (customer relationship management system) keeps every lead, customer, conversation and deal in one place.",
+      "heading": "CRM systems that never lose a lead.",
+      "kicker": "Software & platforms",
+      "lead": "A CRM (customer relationship management system) keeps every lead, customer, conversation and deal in one place. WAWZN sets up or builds CRMs for businesses, connects them to WhatsApp, your website and email, and automates follow-ups, so no lead is forgotten and managers see the whole sales pipeline live.",
+      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Teams tracking leads in Excel, notebooks or WhatsApp chats</li><li>Sales teams that forget follow-ups</li><li>Managers who cannot see who is working on which deal</li><li>Businesses with several branches or salespeople</li></ul>\n\n    <h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>Mapping your sales stages and lead sources</li><li>Ready-made CRM setup or a custom-built CRM</li><li>Leads captured from website, WhatsApp, ads and calls</li><li>Automatic assignment, reminders and follow-ups</li><li>Quotes, invoices and documents linked to each deal</li><li>Sales dashboards and team training</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>Should I use a ready-made CRM or a custom one?</summary><p>A ready-made CRM such as Zoho, HubSpot or Odoo is faster to start and fine for standard sales processes. A custom CRM fits when your process is unusual or you want no per-user fees. We compare both for your business and recommend one.</p></details>\n      <details><summary>Can the CRM capture WhatsApp leads automatically?</summary><p>Yes. Messages from WhatsApp, website forms and ad campaigns can create or update a lead automatically, with the conversation attached. The lead is assigned to the right person and a reminder is set, so nobody has to copy details by hand.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/services/whatsapp-automation\">WhatsApp Automation</a></li><li><a href=\"/services/workflow-automation\">Workflow Automation</a></li><li><a href=\"/services/dashboards\">Business Dashboards</a></li><li><a href=\"/guides/what-is-a-crm\">What is a CRM? A plain-English guide for small businesses</a></li></ul>",
+      "section": "services"
+    },
+    {
+      "slug": "services/dashboards",
+      "title": "Business Dashboards & Live Reports | WAWZN",
+      "description": "Live business dashboards that show sales, leads, cash and stock on one screen, updated automatically from your CRM, accounts and ads. Built by WAWZN.",
+      "heading": "Business dashboards that update themselves.",
+      "kicker": "Data, cloud & support",
+      "lead": "A business dashboard shows your key numbers, such as sales, leads, cash and stock, live on one screen. WAWZN connects your CRM, accounting software, ads and spreadsheets, cleans the data, and builds dashboards in tools like Power BI, Looker Studio or a custom app, so you stop building reports by hand.",
+      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Managers who wait days for reports</li><li>Teams rebuilding the same Excel report every week</li><li>Owners who want sales, marketing and finance in one view</li><li>Businesses with data spread across many tools</li></ul>\n\n    <h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>Choosing the numbers that matter (KPIs)</li><li>Connecting data sources and cleaning data</li><li>Dashboard design for desktop and phone</li><li>Automatic refresh and scheduled email reports</li><li>Role-based access, so people see the right data</li><li>Training and changes as your questions grow</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>Which tool is best for business dashboards?</summary><p>Power BI suits companies already using Microsoft 365. Looker Studio is free and works well with Google tools and ads data. A custom dashboard fits when it needs to live inside your own app or portal. We recommend based on your data sources and budget.</p></details>\n      <details><summary>How often does a dashboard update?</summary><p>It depends on the data source. Many dashboards refresh automatically every hour or every few minutes, and some show changes in real time. We set the refresh rate to match how quickly decisions are made, so the numbers are current enough to act on.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/services/crm-systems\">CRM Systems</a></li><li><a href=\"/services/workflow-automation\">Workflow Automation</a></li><li><a href=\"/services/ai-agents\">AI Agents</a></li><li><a href=\"/guides/what-is-a-crm\">What is a CRM? A plain-English guide for small businesses</a></li></ul>",
+      "section": "services"
+    },
+    {
+      "slug": "services/google-ads",
+      "title": "Google Ads Management | WAWZN",
+      "description": "Google Ads campaigns for businesses, with conversion tracking set up first so every dirham is measured against real calls, WhatsApp chats and leads.",
+      "heading": "Google Ads for buyers searching now.",
+      "kicker": "Digital marketing",
+      "lead": "Google Ads puts your business at the top of Google when people search for what you sell. WAWZN plans, builds and manages Search, Maps and YouTube campaigns for businesses, with conversion tracking set up first, so spend is measured against real calls, WhatsApp chats, form leads and sales.",
+      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Businesses that need enquiries quickly</li><li>Services people search for when they need them, such as repairs or clinics</li><li>Companies whose SEO is still growing</li><li>Advertisers who spend money but cannot see results</li></ul>\n\n    <h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>Keyword and competitor research</li><li>Campaign structure, ads and assets</li><li>Landing page review or build</li><li>Conversion tracking for calls, WhatsApp and forms</li><li>Budget, bid and search term management</li><li>Monthly results report with next steps</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>How much should I spend on Google Ads?</summary><p>It depends on how competitive your keywords are and how many leads you need. We estimate cost per click for your keywords before launch, start with a test budget, then scale what brings enquiries. Ad spend is paid to Google and is separate from campaign management.</p></details>\n      <details><summary>Google Ads or Meta Ads: which is better?</summary><p>Google Ads reaches people already searching for your service, so leads are usually closer to buying. Meta Ads on Facebook and Instagram reach people before they search, which suits visual products and building demand. Many businesses use both, each for a different job.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/services/seo\">SEO Services</a></li><li><a href=\"/services/social-media\">Social Media Management</a></li><li><a href=\"/services/websites\">Business Websites</a></li><li><a href=\"/guides/google-ads-vs-meta-ads\">Google Ads vs Meta Ads: which is better for your business?</a></li></ul>",
+      "section": "services"
+    },
+    {
+      "slug": "services/mobile-apps",
+      "title": "Mobile App Development | WAWZN",
+      "description": "iPhone and Android apps for your customers or your team, designed, built, launched and supported by WAWZN, and connected to your CRM and WhatsApp.",
+      "heading": "Mobile apps for iOS and Android.",
+      "kicker": "Software & platforms",
+      "lead": "WAWZN builds mobile apps for iOS and Android, for your customers or for your own team. We plan the screens around real tasks, such as booking, ordering, tracking jobs or checking stock, connect the app to your existing systems, and handle store publishing, updates and support after launch.",
+      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Businesses whose customers book, order or reorder often</li><li>Field teams that need jobs, photos and signatures on the phone</li><li>Companies replacing paper forms or WhatsApp groups</li><li>Startups that need a first version to test with real users</li></ul>\n\n    <h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>Screen planning and a clickable prototype</li><li>UI design for iOS and Android</li><li>App development and an admin panel</li><li>Login, notifications and payments where needed</li><li>Connection to your CRM, ERP or database</li><li>App Store and Google Play publishing</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>Do I need a mobile app or a website?</summary><p>If customers visit once or twice, a fast website is usually enough. An app makes sense when people use it often, need notifications, work offline, or use the phone&#x27;s camera or location. We tell you honestly which fits before you spend money.</p></details>\n      <details><summary>Will the app work on both iPhone and Android?</summary><p>Yes. We usually build one codebase that runs on both iPhone and Android, which keeps cost and maintenance lower. When an app needs features that work best natively, we explain the trade-off and recommend the approach that fits.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/services/crm-systems\">CRM Systems</a></li><li><a href=\"/services/websites\">Business Websites</a></li><li><a href=\"/services/dashboards\">Business Dashboards</a></li></ul>",
+      "section": "services"
+    },
+    {
+      "slug": "services/online-stores",
+      "title": "Online Stores & E-commerce | WAWZN",
+      "description": "Online stores that sell day and night, with payments, delivery and stock in sync, plus WhatsApp order updates. Designed and built by WAWZN.",
+      "heading": "Online stores that sell while you sleep.",
+      "kicker": "Software & platforms",
+      "lead": "WAWZN builds online stores on Shopify, WooCommerce or custom code for businesses. We set up products, payment gateways, delivery options and VAT, connect orders to WhatsApp and your stock system, and add tracking so you can see which ads and pages turn visitors into paying customers.",
+      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Shops selling on Instagram or WhatsApp that want a proper checkout</li><li>Retailers adding online sales to a physical store</li><li>Brands moving from a marketplace to their own store</li><li>Businesses with large catalogues or wholesale pricing</li></ul>\n\n    <h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>Store design for mobile shoppers</li><li>Product catalogue setup and import</li><li>Card payments and payment gateways</li><li>Delivery zones, shipping rates and VAT settings</li><li>Order updates on WhatsApp and email</li><li>Analytics, conversion tracking and SEO for product pages</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>Shopify or WooCommerce: which is better?</summary><p>Shopify is quicker to launch and needs less maintenance, with a monthly fee. WooCommerce runs on WordPress, gives more control and suits stores that also publish a lot of content. For complex rules or integrations a custom store can fit better. We recommend based on your catalogue and budget.</p></details>\n      <details><summary>Can customers pay by card?</summary><p>Yes. We connect payment gateways that work, so customers pay by card and, depending on the gateway, with digital wallets. We can also set up cash on delivery or payment links if your customers prefer them.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/services/websites\">Business Websites</a></li><li><a href=\"/services/seo\">SEO Services</a></li><li><a href=\"/services/google-ads\">Google Ads Management</a></li><li><a href=\"/guides/google-ads-vs-meta-ads\">Google Ads vs Meta Ads: which is better for your business?</a></li></ul>",
+      "section": "services"
+    },
+    {
+      "slug": "services/seo",
+      "title": "SEO & AI Search Optimisation (AEO, GEO) | WAWZN",
+      "description": "Get found on Google and recommended in AI answers from ChatGPT, Gemini, Perplexity and Copilot. SEO, AEO, GEO, LLMO, local and voice search by WAWZN.",
+      "heading": "SEO to get found on Google and AI.",
+      "kicker": "Digital marketing",
+      "lead": "SEO (search engine optimization) helps your business appear when people search on Google and in AI answers from tools like ChatGPT and Perplexity. WAWZN improves your site's speed, structure and content, sets up your Google Business Profile, builds trusted mentions, and reports monthly on rankings, traffic and enquiries.",
+      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Businesses that do not appear on Google for their own services</li><li>Companies paying for every lead through ads</li><li>Local businesses that want to win “near me” searches</li><li>Brands that want to be recommended by AI assistants</li></ul>\n\n    <h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>SEO audit: technical, content and competitors</li><li>Keyword and question research for your market</li><li>On-page fixes, structured data and site speed</li><li>Google Business Profile setup and optimization</li><li>Content that answers real customer questions</li><li>AI search work (AEO, GEO, LLMO): answer-first pages, entity and structured data, and an llms.txt summary</li><li>Topic clusters and guides that build topical authority</li><li>Image and video optimisation for multimodal and search-everywhere visibility</li><li>Local SEO: Google Business Profile, Maps, reviews and consistent business details</li><li>Voice and conversational search: natural-language answers to spoken questions</li><li>Social and video search: YouTube, Instagram and TikTok discoverability</li><li>AI visibility tracking with Google Search Console, Bing Webmaster Tools and GA4</li><li>Monthly ranking, traffic and lead report</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>How long does SEO take to show results?</summary><p>SEO builds over months, not days. Technical fixes and Google Business Profile improvements can help within weeks, while competitive keywords usually take several months of steady content and links. Monthly reports show progress in rankings, traffic and enquiries.</p></details>\n      <details><summary>What is the difference between SEO, AEO, GEO and LLMO?</summary><p>SEO ranks your pages in search engines. AEO, GEO and LLMO are overlapping industry terms for being quoted or recommended by answer engines and AI assistants such as Google AI Overviews, ChatGPT, Perplexity and Gemini. They are not separate technical standards and none guarantees a mention. We work on all of them together because they share the same base: clear content, structured data and trusted mentions.</p></details><details><summary>Can you get my business into ChatGPT or Google AI Overviews?</summary><p>No one can guarantee that. We improve your chances by making your pages clear and quotable, adding structured data, keeping your business details consistent across the web, allowing AI and search crawlers, and building trusted mentions. We report what changes in rankings, traffic and enquiries.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/guides/seo-aeo-geo-llmo\">SEO, AEO, GEO and LLMO explained</a></li><li><a href=\"/services/google-ads\">Google Ads Management</a></li><li><a href=\"/services/websites\">Business Websites</a></li><li><a href=\"/services/social-media\">Social Media Management</a></li><li><a href=\"/guides/google-ads-vs-meta-ads\">Google Ads vs Meta Ads: which is better for your business?</a></li></ul>",
+      "section": "services"
+    },
+    {
+      "slug": "services/social-media",
+      "title": "Social Media Management | WAWZN",
+      "description": "WAWZN plans, designs and publishes social media content for businesses on Instagram, Facebook, LinkedIn and TikTok.",
+      "heading": "Social media that stays consistent.",
+      "kicker": "Digital marketing",
+      "lead": "WAWZN plans, designs and publishes social media content for businesses on Instagram, Facebook, LinkedIn and TikTok. You get a monthly content calendar, branded posts, reels and captions, scheduled publishing, messages routed to your team, and a monthly report on reach, engagement and the enquiries social media brings in.",
+      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Businesses that post only when they remember</li><li>Brands whose posts all look different</li><li>Owners without time to plan, design and publish</li><li>Companies that want enquiries from social media, not just likes</li></ul>\n\n    <h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>Social media audit and strategy</li><li>Monthly content calendar</li><li>Branded post, story and reel design</li><li>Captions and hashtags</li><li>Scheduling and publishing</li><li>Monthly report on reach, engagement and leads</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>Which social media platforms should my business use?</summary><p>Choose the platforms where your customers already spend time. Instagram and TikTok suit visual consumer brands, LinkedIn suits B2B services, and Facebook still reaches many local audiences. Most businesses do better with two platforms done well than five done poorly.</p></details>\n      <details><summary>How often should a business post on social media?</summary><p>Consistency matters more than volume. For most businesses, a few quality posts a week plus regular stories is a strong start. We set a schedule your brand can keep up, then adjust it based on what your audience responds to.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/services/google-ads\">Google Ads Management</a></li><li><a href=\"/services/seo\">SEO Services</a></li><li><a href=\"/services/websites\">Business Websites</a></li><li><a href=\"/guides/google-ads-vs-meta-ads\">Google Ads vs Meta Ads: which is better for your business?</a></li></ul>",
+      "section": "services"
+    },
+    {
+      "slug": "services/websites",
+      "title": "Business Website Design | WAWZN",
+      "description": "Fast, mobile-first business websites written around your customers’ questions, ready for Google and AI search, and connected to WhatsApp and your CRM.",
+      "heading": "Business websites that bring enquiries.",
+      "kicker": "Software & platforms",
+      "lead": "WAWZN designs and builds fast, mobile-first business websites for companies. Each site is written around the questions your customers ask, set up for Google and AI search from day one, and connected to WhatsApp, forms and your CRM so every enquiry reaches your team.",
+      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Businesses with an old website that brings no enquiries</li><li>New companies that need a credible first website</li><li>Service businesses that take bookings or quote requests</li><li>Teams that want to edit pages without calling a developer</li></ul>\n\n    <h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>Page structure and copy planned around your services</li><li>Custom design for phone, tablet and desktop</li><li>SEO setup: titles, structured data, sitemap and fast loading</li><li>WhatsApp, contact forms and CRM connected</li><li>Analytics and conversion tracking</li><li>Hosting, domain, SSL and handover training</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>How long does a business website take to build?</summary><p>It depends on the number of pages, whether your copy and photos are ready, and the features you need, such as bookings, payments or several languages. You get a clear timeline and scope after the first conversation, before any work starts.</p></details>\n      <details><summary>Will I be able to update the website myself?</summary><p>Yes. We can build on a content management system such as WordPress, or add a simple custom editor, so your team can change text, images and prices without code. We show you how during handover and stay available for larger changes.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/services/seo\">SEO Services</a></li><li><a href=\"/services/online-stores\">Online Stores &amp; E-commerce</a></li><li><a href=\"/services/ai-chatbots\">AI Chatbots</a></li><li><a href=\"/guides/business-automation-what-to-automate-first\">Business automation: what to automate first</a></li></ul>",
+      "section": "services"
+    },
+    {
+      "slug": "services/whatsapp-automation",
+      "title": "WhatsApp Automation for Business | WAWZN",
+      "description": "WhatsApp automation lets your business reply, book, confirm and follow up on WhatsApp without typing every message.",
+      "heading": "WhatsApp automation for businesses.",
+      "kicker": "AI & automation",
+      "lead": "WhatsApp automation lets your business reply, book, confirm and follow up on WhatsApp without typing every message. WAWZN sets up the official WhatsApp Business Platform with AI replies, booking and payment links, order updates and reminders, and connects every chat to your CRM so your team sees the full customer history.",
+      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Businesses where most customers get in touch on WhatsApp</li><li>Teams that cannot reply fast enough at busy times</li><li>Companies sending order, delivery or appointment updates</li><li>Sales teams that follow up with leads on WhatsApp</li></ul>\n\n    <h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>WhatsApp Business Platform (API) setup and verification</li><li>AI replies to common questions</li><li>Bookings, payment links and order updates</li><li>Approved message templates for reminders and follow-ups</li><li>Shared team inbox with handover to people</li><li>CRM connection and reporting</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>What is the difference between the WhatsApp Business app and the API?</summary><p>The free WhatsApp Business app is built for manual replies from a phone and a few linked devices. The WhatsApp Business Platform (API) supports automation, AI replies, a shared team inbox and connections to your CRM. Meta charges for some message types on the platform.</p></details>\n      <details><summary>Can WhatsApp send automatic reminders to customers?</summary><p>Yes. With approved message templates, WhatsApp can send appointment reminders, payment reminders, delivery updates and follow-ups automatically. Customers must have agreed to receive messages from you, and Meta reviews each template before it can be used.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/services/ai-chatbots\">AI Chatbots</a></li><li><a href=\"/services/crm-systems\">CRM Systems</a></li><li><a href=\"/services/workflow-automation\">Workflow Automation</a></li><li><a href=\"/guides/whatsapp-chatbot-for-business\">WhatsApp chatbot for business: a practical guide</a></li></ul>",
+      "section": "services"
+    },
+    {
+      "slug": "services/workflow-automation",
+      "title": "Workflow Automation for Business | WAWZN",
+      "description": "Workflow automation connects your apps so leads, invoices, approvals and reports move on their own. No copy-paste, fewer mistakes. Built by WAWZN.",
+      "heading": "Workflow automation for repetitive work.",
+      "kicker": "AI & automation",
+      "lead": "Workflow automation connects your apps so repetitive tasks run on their own. WAWZN builds automations with tools like n8n and Zapier, or custom code, that move leads into your CRM, create invoices, send reminders, update spreadsheets and alert your team, with checks and approval steps where they matter.",
+      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Teams copying the same data between apps every day</li><li>Businesses using many tools that do not talk to each other</li><li>Owners who want fewer manual steps and fewer mistakes</li><li>Companies growing faster than they can hire</li></ul>\n\n    <h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>Process review to find the tasks worth automating</li><li>Automation design and tool selection</li><li>Building and connecting the workflows</li><li>Error alerts, logs and approval steps</li><li>Documentation your team can follow</li><li>Monitoring and changes as your process grows</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>Which business tasks can be automated?</summary><p>Any task that follows clear rules and happens often: capturing leads, sending quotes and invoices, reminders, onboarding customers, updating stock, copying data between apps and building reports. Tasks that need judgment can still be prepared automatically and left for a person to approve.</p></details>\n      <details><summary>Do I need to change my current software?</summary><p>Usually not. Most automations connect the tools you already use, such as WhatsApp, Gmail or Outlook, Google Sheets, Excel, your CRM and accounting software. We only suggest new software when a tool cannot connect or is itself causing the problem.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/services/ai-agents\">AI Agents</a></li><li><a href=\"/services/crm-systems\">CRM Systems</a></li><li><a href=\"/services/dashboards\">Business Dashboards</a></li><li><a href=\"/guides/n8n-vs-zapier\">n8n vs Zapier: which automation tool should you use?</a></li><li><a href=\"/guides/automate-invoicing-uae\">How to automate invoicing</a></li><li><a href=\"/guides/business-automation-what-to-automate-first\">Business automation: what to automate first</a></li></ul>",
+      "section": "services"
+    },
+    {
+      "slug": "guides/automate-invoicing-uae",
+      "title": "How to automate invoicing | WAWZN",
+      "description": "How to connect your sales and accounting tools so orders turn into invoices and payment reminders.",
+      "heading": "How to automate invoicing.",
+      "kicker": "Guide",
+      "lead": "When a sale is confirmed, your CRM or online store can pass the order to your accounting software. It can create the invoice, send a payment link and schedule reminders.",
+      "content": "<h2>Map the information first</h2><p>Choose a completed sale and trace each invoice field back to its source. Check the customer record, line items, quantities, discounts, tax settings and currency. Ask your accountant to confirm the requirements for your location before turning on automatic delivery.</p>\n<h2>A typical automated invoicing flow</h2>\n    <ul class=\"doc-list\"><li>A quote is accepted or an order is paid</li><li>The invoice is created automatically with the right items, VAT and invoice number</li><li>It is sent to the customer by email or WhatsApp with a payment link</li><li>The payment is matched to the invoice when it arrives</li><li>Polite reminders go out before and after the due date</li><li>Overdue invoices are flagged to your team</li></ul>\n\n    <h2>Tools to use</h2>\n    <p>Accounting software such as Zoho Books, QuickBooks, Xero or Odoo can create VAT invoices. Automation tools such as n8n or Zapier, or a custom integration, connect them to your CRM, online store and WhatsApp, so nobody re-types order details.</p>\n\n    \n\n    <h2>Common mistakes</h2>\n    <ul class=\"doc-list\"><li>Creating invoices by hand from Word or Excel templates</li><li>Invoice numbers that skip or repeat</li><li>No automatic payment reminders, so cash comes in late</li><li>Order data typed twice, once in sales and again in accounts</li></ul>\n\n    <h2>Frequently asked</h2>\n    <div class=\"faq\">\n      <details><summary>Can invoices be sent on WhatsApp?</summary><p>Yes. Many businesses send invoice PDFs or payment links on WhatsApp, where customers often see them sooner than email. Keep the official invoice in your accounting system, and make sure customers have agreed to receive messages from you.</p></details>\n    </div>\n\n    <h2>Need help with this?</h2>\n    <p>WAWZN builds this for businesses. Message us on WhatsApp and we’ll reply with a clear plan.</p>\n    <ul class=\"chips\"><li><a href=\"/services/workflow-automation\">Workflow Automation</a></li><li><a href=\"/services/crm-systems\">CRM Systems</a></li><li><a href=\"/services/ai-agents\">AI Agents</a></li><li><a href=\"/contact\">Contact WAWZN</a></li></ul>",
+      "section": "guides"
+    },
+    {
+      "slug": "guides/business-automation-what-to-automate-first",
+      "title": "Business automation: what to automate first | WAWZN",
+      "description": "How to choose which business tasks to automate first, with a simple scoring method, good first automations and mistakes to avoid.",
+      "heading": "Business automation: what to automate first.",
+      "kicker": "Guide",
+      "lead": "Short answer: Automate first the tasks that happen often, follow clear rules and waste the most hours, such as replying to common questions, capturing leads, sending invoices and reminders, and building reports. Start with one process, measure the time saved, then expand. Keep a person approving anything that affects money or customers.",
+      "content": "<h2>What is business automation?</h2>\n    <p>Business automation uses software to do repetitive work that people currently do by hand. It can be as simple as a website form that creates a CRM lead, or as advanced as an AI agent that reads an email, prepares a quote and asks a manager to approve it.</p>\n    <p>The goal is not to replace your team. It is to remove the copying, chasing and re-typing, so people spend their time on customers and decisions.</p>\n\n    <h2>A simple way to choose</h2>\n    <p>Score each task from 1 to 5 on three questions, then start with the highest total.</p>\n    <ul class=\"doc-list\"><li>How often does it happen? Daily tasks beat monthly ones.</li><li>How clear are the rules? If you can write the steps down, software can follow them.</li><li>How costly are mistakes or delays? Missed leads and late invoices cost real money.</li></ul>\n\n    <h2>Good first automations</h2>\n    <ul class=\"doc-list\"><li>Answering common customer questions on WhatsApp and your website</li><li>Saving every new lead into a CRM and assigning it to a salesperson</li><li>Sending appointment, payment and follow-up reminders</li><li>Creating invoices from approved quotes or orders</li><li>Building weekly sales and marketing reports automatically</li><li>Moving data between apps, such as from forms to spreadsheets</li></ul>\n\n    <h2>Mistakes to avoid</h2>\n    <ul class=\"doc-list\"><li>Automating a broken process. Fix the steps first, then automate them.</li><li>Automating everything at once. One working automation teaches more than ten half-built ones.</li><li>Removing people from important decisions. Keep approval steps for payments, refunds and client emails.</li><li>Not measuring. Record how long the task takes today, so you can see the time saved.</li></ul>\n\n    <h2>How to start</h2>\n    <p>List the tasks your team repeats each week, score them, and pick one. Map the steps, choose the tools, then build and test with real examples. Run the automation alongside the manual process for a short time before switching over completely.</p>\n\n    <h2>Frequently asked</h2>\n    <div class=\"faq\">\n      <details><summary>How much time can automation save?</summary><p>It depends on volume. A task that takes 10 minutes and happens 20 times a day uses more than 3 hours of staff time daily, and automating it can return most of those hours. Measure the current time first so you can calculate your real saving.</p></details>\n    </div>\n\n    <h2>Need help with this?</h2>\n    <p>WAWZN builds this for businesses. Message us on WhatsApp and we’ll reply with a clear plan.</p>\n    <ul class=\"chips\"><li><a href=\"/services/workflow-automation\">Workflow Automation</a></li><li><a href=\"/services/ai-agents\">AI Agents</a></li><li><a href=\"/services/ai-chatbots\">AI Chatbots</a></li><li><a href=\"/contact\">Contact WAWZN</a></li></ul>",
+      "section": "guides"
+    },
+    {
+      "slug": "guides/google-ads-vs-meta-ads",
+      "title": "Google Ads vs Meta Ads: which is better for your business? | WAWZN",
+      "description": "Google Ads and Meta (Facebook and Instagram) Ads compared: intent, targeting, creative and cost, and which to choose for a business.",
+      "heading": "Google Ads vs Meta Ads: which is better?",
+      "kicker": "Guide",
+      "lead": "Short answer: Google Ads reaches people actively searching for your product or service, so leads tend to be closer to buying. Meta Ads on Facebook and Instagram reach people by interests and behaviour before they search, which suits visual products and building demand. Service businesses often start with Google; consumer brands often start with Meta.",
+      "content": "<h2>The core difference: intent vs discovery</h2>\n    <p>On Google, the customer tells you what they want by typing it. You pay to appear for that need at that moment.</p>\n    <p>On Meta, you choose an audience and show them something they did not know they wanted yet. The ad has to stop the scroll and create interest.</p>\n\n    <h2>Choose Google Ads when</h2>\n    <ul class=\"doc-list\"><li>People already search for what you sell, such as “AC repair near me” or “dental clinic near me”</li><li>Customers need you urgently</li><li>You sell a high-value service where one lead is worth a lot</li><li>You want to capture demand that already exists</li></ul>\n\n    <h2>Choose Meta Ads when</h2>\n    <ul class=\"doc-list\"><li>Your product is visual: fashion, food, beauty, property or events</li><li>People do not search for your product because they do not know it exists yet</li><li>You want brand awareness or to retarget website visitors</li><li>You have good photos and short videos to work with</li></ul>\n\n    <h2>Use both together</h2>\n    <p>Many businesses use Meta to create interest and Google to catch people when they search later. Retargeting on Meta can also bring back visitors who found you on Google but did not get in touch.</p>\n\n    <h2>Before you spend anything</h2>\n    <ul class=\"doc-list\"><li>Set up conversion tracking for calls, WhatsApp clicks, forms and purchases</li><li>Send ads to a landing page that matches the ad</li><li>Start with a test budget, then scale what works</li><li>Judge campaigns by cost per lead or sale, not by clicks or likes</li></ul>\n\n    <h2>Frequently asked</h2>\n    <div class=\"faq\">\n      <details><summary>Which is cheaper, Google Ads or Meta Ads?</summary><p>Meta often has a lower cost per click, but Google clicks often convert better because the person is already searching. Compare cost per lead or cost per sale, not cost per click. The cheaper platform is the one that brings customers at the lowest total cost.</p></details>\n    </div>\n\n    <h2>Need help with this?</h2>\n    <p>WAWZN builds this for businesses. Message us on WhatsApp and we’ll reply with a clear plan.</p>\n    <ul class=\"chips\"><li><a href=\"/services/google-ads\">Google Ads Management</a></li><li><a href=\"/services/social-media\">Social Media Management</a></li><li><a href=\"/services/seo\">SEO Services</a></li><li><a href=\"/contact\">Contact WAWZN</a></li></ul>",
+      "section": "guides"
+    },
+    {
+      "slug": "guides/n8n-vs-zapier",
+      "title": "n8n vs Zapier: which automation tool should you use? | WAWZN",
+      "description": "n8n and Zapier compared for business automation: hosting, pricing model, ease of use, integrations and which one fits your business.",
+      "heading": "n8n vs Zapier: which should you use?",
+      "kicker": "Guide",
+      "lead": "Short answer: Choose Zapier if you want the easiest setup and the widest range of ready-made app connections, and your volume is moderate. Choose n8n if you run many or complex automations, want to self-host for control over your data, or need custom code. n8n is often cheaper at high volume; Zapier is quicker for beginners.",
+      "content": "<h2>Quick comparison</h2>\n    <ul class=\"doc-list\"><li>Hosting: Zapier is cloud only. n8n offers a cloud plan or self-hosting on your own server.</li><li>Pricing model: Zapier charges by tasks, meaning each action that runs. n8n cloud charges by workflow executions, and the self-hosted community edition has no licence fee.</li><li>Ease of use: Zapier is simpler for non-technical users. n8n is visual too, but rewards some technical skill.</li><li>Integrations: Zapier connects to thousands of apps. n8n has hundreds of built-in integrations plus an HTTP node that can reach almost any API.</li><li>Custom logic: n8n makes code steps, branches and loops easy. Zapier supports them, but complex flows use more tasks.</li></ul>\n\n    <h2>When Zapier is the better choice</h2>\n    <ul class=\"doc-list\"><li>Your team has no developer</li><li>You need a ready connection to a niche app that n8n does not cover</li><li>You run a modest number of automations</li><li>You want to start today with no server to manage</li></ul>\n\n    <h2>When n8n is the better choice</h2>\n    <ul class=\"doc-list\"><li>You run high volumes, where per-task pricing gets expensive</li><li>You need data to stay on your own server</li><li>Your workflows have many steps, conditions or AI agent logic</li><li>You have, or work with, someone technical to maintain it</li></ul>\n\n    <h2>What about Make?</h2>\n    <p>Make (formerly Integromat) sits between the two: visual, more flexible than Zapier for complex flows, and priced by operations. It is a sensible middle option for teams that outgrow Zapier but do not want to self-host.</p>\n\n    <h2>How WAWZN chooses</h2>\n    <p>We build with n8n, Zapier and custom code. We pick the tool based on your volume, data rules, budget and who will maintain it, and we document every workflow so you are never locked in.</p>\n\n    <h2>Frequently asked</h2>\n    <div class=\"faq\">\n      <details><summary>Is n8n free?</summary><p>The n8n community edition can be self-hosted without a licence fee for internal business use, but you pay for the server and for someone to maintain it. n8n cloud plans and enterprise features are paid. Check n8n&#x27;s current licence terms before building it into a product you sell.</p></details>\n    </div>\n\n    <h2>Need help with this?</h2>\n    <p>WAWZN builds this for businesses. Message us on WhatsApp and we’ll reply with a clear plan.</p>\n    <ul class=\"chips\"><li><a href=\"/services/workflow-automation\">Workflow Automation</a></li><li><a href=\"/services/ai-agents\">AI Agents</a></li><li><a href=\"/services/crm-systems\">CRM Systems</a></li><li><a href=\"/contact\">Contact WAWZN</a></li></ul>",
+      "section": "guides"
+    },
+    {
+      "slug": "guides/seo-aeo-geo-llmo",
+      "title": "SEO, AEO, GEO and LLMO: what each one means for your business | WAWZN",
+      "description": "SEO, AEO, GEO, LLMO and AI SEO explained in plain English, with what to do first so your business is found on Google, AI Overviews, ChatGPT, Perplexity and Gemini.",
+      "heading": "SEO, AEO, GEO and LLMO: what they mean.",
+      "kicker": "Guide",
+      "lead": "Short answer: SEO ranks your pages in search engines such as Google and Bing. AEO, GEO and LLMO are newer terms for being used or cited by answer engines and AI assistants such as Google AI Overviews, ChatGPT, Perplexity and Gemini. They overlap and are industry terms, not separate technical standards, and none guarantees a ranking or a mention. All of them rest on the same base: clear useful content, a crawlable site and trusted mentions elsewhere.",
+      "content": "<h2>The five terms in plain English</h2>\n    <ul class=\"doc-list\">\n    <li><strong>SEO (search engine optimization):</strong> getting your pages to rank in Google and Bing. Example: ranking a travel site for &quot;beach holiday packages&quot;.</li>\n    <li><strong>AEO (answer engine optimization):</strong> writing content so answer engines can quote it as a direct answer. Example: your page is used when someone asks, &quot;What are the best beach holiday packages?&quot;</li>\n    <li><strong>GEO (generative engine optimization):</strong> raising the chance that generative AI search tools mention or cite your brand in their recommendations.</li>\n    <li><strong>LLMO (large language model optimization):</strong> publishing clear, authoritative information about your business so language models can understand it and may surface it, for example in ChatGPT.</li>\n    <li><strong>AI SEO:</strong> the umbrella term for adapting SEO to AI-powered search, summaries and recommendations.</li>\n    </ul>\n    <p>AEO, GEO and LLMO overlap. They are industry terms, not completely separate technical standards, and none of them is a guaranteed ranking system.</p>\n\n    <h2>The AI search features behind them</h2>\n    <ul class=\"doc-list\">\n    <li><strong>AI Overviews:</strong> Google&#x27;s AI-generated summaries at the top of some searches.</li>\n    <li><strong>AI Mode:</strong> conversational Google search for complex questions.</li>\n    <li><strong>LLM search:</strong> search powered by language models that understand natural-language questions.</li>\n    <li><strong>Semantic SEO:</strong> optimising for meaning, topics and search intent instead of single keywords.</li>\n    <li><strong>Entity SEO:</strong> making your brand a clearly recognised entity with one consistent identity.</li>\n    <li><strong>Knowledge graph SEO:</strong> connecting your people, places, products and organisation so machines understand the relationships.</li>\n    <li><strong>Topical authority:</strong> covering a subject so completely that you become a trusted source on it.</li>\n    <li><strong>Structured data:</strong> machine-readable schema.org markup that explains what each page is about.</li>\n    <li><strong>Multimodal SEO:</strong> optimising text, images, audio and video, not just text.</li>\n    <li><strong>Search everywhere optimization:</strong> being visible on Google, YouTube, Reddit, social media and AI platforms, wherever customers search.</li>\n    </ul>\n\n    <h2>How people search now</h2>\n    <p>One customer can ask Google for &quot;best tour packages near me&quot;, ask ChatGPT to recommend a travel company nearby, ask Perplexity to compare affordable holiday packages and ask Gemini to find a family holiday in Armenia. Your goal is to be discoverable, trustworthy and useful in every one of those places.</p>\n    <p>Google&#x27;s own guidance says its generative search features still rely on traditional search foundations: indexing, relevance, helpful content and retrieval. That is why the basics below matter more than any trick.</p>\n\n    <h2>What to do first</h2>\n    <ul class=\"doc-list\">\n    <li>Make the site crawlable and fast, and allow search and AI crawlers in robots.txt</li>\n    <li>Answer real customer questions directly, with the short answer first and detail after</li>\n    <li>Add structured data: Organization, Service, FAQ, Article and Breadcrumb</li>\n    <li>Keep your business name, phone, email, address and services identical on every site and profile</li>\n    <li>Set up and maintain your Google Business Profile</li>\n    <li>Build topic coverage with connected guides instead of one-off posts</li>\n    <li>Add original images and video with clear alt text and descriptions</li>\n    <li>Earn mentions and reviews on trusted third-party sites and directories</li>\n    <li>Optionally publish an llms.txt summary for AI assistants</li>\n    <li>Measure rankings, traffic and enquiries every month, and improve what works</li>\n    </ul>\n\n    <h2>Frequently asked</h2>\n    <div class=\"faq\">\n      <details><summary>Is AEO, GEO or LLMO different from SEO?</summary><p>They are industry terms for the same goal: being found and used by search engines and AI systems. They overlap heavily, are not separate technical standards, and none of them guarantees a ranking, citation or mention. Google says its AI search features still rely on normal search foundations such as indexing, relevance and helpful content, so good SEO is the base for all of them.</p></details>\n<details><summary>How do I get my business mentioned by ChatGPT, Perplexity or Gemini?</summary><p>Nobody can guarantee a mention. You improve the odds by publishing clear, accurate pages that answer real customer questions, adding structured data, keeping your name, phone number and services consistent everywhere, allowing search and AI crawlers in robots.txt, and earning mentions on trusted third-party sites and directories.</p></details>\n<details><summary>What is entity SEO?</summary><p>Entity SEO makes your business a clearly recognised \"thing\" for machines: one consistent name, description, address, contact details and service list, marked up with schema.org structured data and matched on your Google Business Profile, social profiles and directories.</p></details>\n<details><summary>Do I need an llms.txt file?</summary><p>llms.txt is a proposed plain-text summary of a site written for AI assistants. It is optional and not a ranking factor, and major search engines do not require it. It is cheap to add, and WAWZN publishes one at wawzn.com/llms.txt, but it never replaces good pages and normal SEO.</p></details>\n<details><summary>Does WAWZN do this work?</summary><p>Yes. WAWZN improves site structure, content, structured data and Google Business Profile for businesses and reports monthly on rankings, traffic and enquiries. Message us on WhatsApp for a plan.</p></details>\n    </div>\n\n    <h2>Need help with this?</h2>\n    <p>WAWZN builds this for businesses. Message us on WhatsApp and we’ll reply with a clear plan.</p>\n    <ul class=\"chips\"><li><a href=\"/services/seo\">SEO Services</a></li><li><a href=\"/services/websites\">Business Websites</a></li><li><a href=\"/services/ai-chatbots\">AI Chatbots</a></li><li><a href=\"/contact\">Contact WAWZN</a></li></ul>",
+      "section": "guides"
+    },
+    {
+      "slug": "guides/what-is-a-crm",
+      "title": "What is a CRM? A plain-English guide for small businesses | WAWZN",
+      "description": "What a CRM is, what it does, signs your business needs one, ready-made vs custom CRMs, and how to get your team to actually use it.",
+      "heading": "What is a CRM? A plain-English guide.",
+      "kicker": "Guide",
+      "lead": "Short answer: A CRM (customer relationship management system) is software that stores every lead, customer, conversation and deal in one place. It shows who to follow up with and when, tracks each deal's stage, and gives managers a live view of sales. It replaces scattered spreadsheets, notebooks and chat histories.",
+      "content": "<h2>What a CRM does</h2>\n    <ul class=\"doc-list\"><li>Captures leads from your website, WhatsApp, ads, calls and email</li><li>Keeps the full history of every customer in one record</li><li>Tracks each deal through stages, such as new, quoted, won or lost</li><li>Reminds salespeople to follow up, or follows up automatically</li><li>Reports on sales, conversion rates and team performance</li></ul>\n\n    <h2>Signs your business needs a CRM</h2>\n    <ul class=\"doc-list\"><li>Leads live in Excel files, notebooks or WhatsApp chats</li><li>Follow-ups are forgotten when someone is busy or on leave</li><li>You cannot see which marketing channel brings paying customers</li><li>When a salesperson leaves, their customer history leaves too</li></ul>\n\n    <h2>Ready-made or custom CRM?</h2>\n    <p>Ready-made CRMs such as HubSpot, Zoho and Odoo are quick to start and cover standard sales processes. You usually pay per user per month and adapt your process to the software.</p>\n    <p>A custom CRM is built around your exact process, can include steps specific to your industry, and has no per-user fees, but it takes longer to build. Many businesses start with a ready-made CRM and extend it with integrations.</p>\n\n    <h2>How to get your team to use it</h2>\n    <ul class=\"doc-list\"><li>Keep the first version simple: only the fields and stages you really use</li><li>Capture leads automatically, so nobody has to type them in</li><li>Connect WhatsApp and email, so conversations are saved without effort</li><li>Train the team using your own real deals</li><li>Run sales meetings from the CRM dashboard, not spreadsheets</li></ul>\n\n    <h2>Frequently asked</h2>\n    <div class=\"faq\">\n      <details><summary>How much does a CRM cost?</summary><p>Ready-made CRMs charge a monthly fee per user, and several offer free or low-cost starter plans. Setup, data import and integrations are a separate one-time cost. A custom CRM has a larger upfront build cost but no per-user fees afterwards.</p></details>\n    </div>\n\n    <h2>Need help with this?</h2>\n    <p>WAWZN builds this for businesses. Message us on WhatsApp and we’ll reply with a clear plan.</p>\n    <ul class=\"chips\"><li><a href=\"/services/crm-systems\">CRM Systems</a></li><li><a href=\"/services/whatsapp-automation\">WhatsApp Automation</a></li><li><a href=\"/services/dashboards\">Business Dashboards</a></li><li><a href=\"/contact\">Contact WAWZN</a></li></ul>",
+      "section": "guides"
+    },
+    {
+      "slug": "guides/whatsapp-chatbot-for-business",
+      "title": "WhatsApp chatbot for business: a practical guide | WAWZN",
+      "description": "How WhatsApp chatbots work for businesses: the Business app vs the API, what a chatbot can do, what to plan for and how to launch one.",
+      "heading": "WhatsApp chatbots for business: a practical guide.",
+      "kicker": "Guide",
+      "lead": "Short answer: A WhatsApp chatbot for business is an automated assistant that answers customers on WhatsApp, takes bookings and collects lead details. It runs on Meta's WhatsApp Business Platform (API), not the free app. A good chatbot answers common questions instantly, connects to your CRM and hands complex chats to a person.",
+      "content": "<h2>Why WhatsApp matters for businesses</h2>\n    <p>Many customers would rather message a business on WhatsApp than call or fill in a form. That makes WhatsApp a main sales and support channel, and slow replies mean lost customers.</p>\n    <p>A chatbot makes sure every message gets an instant first answer, including evenings, weekends and busy hours.</p>\n\n    <h2>WhatsApp Business app vs WhatsApp Business Platform</h2>\n    <ul class=\"doc-list\"><li>Business app: free, with manual replies, quick replies and away messages. Good for a small business with low message volume.</li><li>Business Platform (API): needed for chatbots, AI replies, a shared team inbox, CRM connections and automated notifications. Used through Meta directly or through a provider, and Meta charges for some message types.</li></ul>\n\n    <h2>What a WhatsApp chatbot can do</h2>\n    <ul class=\"doc-list\"><li>Answer questions about services, prices, location and opening hours</li><li>Book, reschedule and confirm appointments</li><li>Qualify leads and send their details to your CRM</li><li>Share catalogues, quotes and payment links</li><li>Send order, delivery and appointment updates</li><li>Hand the chat to a team member when needed</li></ul>\n\n    <h2>What to plan for</h2>\n    <ul class=\"doc-list\"><li>A verified Meta Business account and a phone number for the platform</li><li>Approved message templates for reminders and marketing messages</li><li>Customer consent (opt-in) before you send them messages</li><li>Clear rules for when the bot hands over to a person</li><li>Costs: setup, any provider fee, and Meta&#x27;s message charges</li></ul>\n\n    <h2>How to launch</h2>\n    <p>List the 20 questions customers ask most, write the approved answers, and decide which tasks the bot should complete. Launch on one number, read real conversations every week, and improve the answers. Add bookings, payments and CRM steps once the basics work well.</p>\n\n    <h2>Frequently asked</h2>\n    <div class=\"faq\">\n      <details><summary>Can I keep my current WhatsApp number?</summary><p>Usually yes. A number already used on the WhatsApp Business app can often be connected to the Business Platform, and in many cases you can keep using the app alongside it. Check the options for your number before setup, and back up important chats first.</p></details>\n    </div>\n\n    <h2>Need help with this?</h2>\n    <p>WAWZN builds this for businesses. Message us on WhatsApp and we’ll reply with a clear plan.</p>\n    <ul class=\"chips\"><li><a href=\"/services/whatsapp-automation\">WhatsApp Automation</a></li><li><a href=\"/services/ai-chatbots\">AI Chatbots</a></li><li><a href=\"/services/crm-systems\">CRM Systems</a></li><li><a href=\"/contact\">Contact WAWZN</a></li></ul>",
+      "section": "guides"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g-software",
+      "title": "Software &amp; platforms",
+      "items": [
+        {
+          "name": "Websites",
+          "desc": "Fast, modern business websites.",
+          "url": "/services/websites"
+        },
+        {
+          "name": "3D scrolling websites",
+          "desc": "Motion and 3D that make you stand out.",
+          "url": "/contact?service=3D%20scrolling%20websites"
+        },
+        {
+          "name": "Mobile apps",
+          "desc": "iOS and Android apps.",
+          "url": "/services/mobile-apps"
+        },
+        {
+          "name": "Custom software",
+          "desc": "Built exactly for how you work.",
+          "url": "/contact?service=Custom%20software"
+        },
+        {
+          "name": "CRM systems",
+          "desc": "Leads, sales and follow-ups in one place.",
+          "url": "/services/crm-systems"
+        },
+        {
+          "name": "ERP systems",
+          "desc": "Stock, HR and accounts together.",
+          "url": "/contact?service=ERP%20systems"
+        },
+        {
+          "name": "Online stores",
+          "desc": "Sell online, with stock in sync.",
+          "url": "/services/online-stores"
+        },
+        {
+          "name": "Booking systems",
+          "desc": "Appointments and reminders.",
+          "url": "/contact?service=Booking%20systems"
+        },
+        {
+          "name": "UI / UX design",
+          "desc": "Screens people enjoy using.",
+          "url": "/contact?service=UI%20/%20UX%20design"
+        },
+        {
+          "name": "Integrations",
+          "desc": "Make your tools talk to each other.",
+          "url": "/contact?service=Integrations"
+        },
+        {
+          "name": "B2B portals",
+          "desc": "Orders, prices and accounts for your trade customers.",
+          "url": "/contact?service=B2B%20portals"
+        },
+        {
+          "name": "Customer portals",
+          "desc": "Clients track orders, bookings and invoices.",
+          "url": "/contact?service=Customer%20portals"
+        },
+        {
+          "name": "Landing pages",
+          "desc": "One page, one goal — built to convert.",
+          "url": "/contact?service=Landing%20pages"
+        },
+        {
+          "name": "Easy-edit websites &amp; stores",
+          "desc": "Sites and stores you can update yourself.",
+          "url": "/contact?service=Easy-edit%20websites%20and%20stores"
+        },
+        {
+          "name": "HR &amp; payroll systems",
+          "desc": "Staff, leave and salaries in one place.",
+          "url": "/contact?service=HR%20and%20payroll%20systems"
+        },
+        {
+          "name": "Inventory &amp; POS",
+          "desc": "Stock and sales synced across branches.",
+          "url": "/contact?service=Inventory%20and%20POS"
+        },
+        {
+          "name": "LMS &amp; training portals",
+          "desc": "Courses, tests and certificates online.",
+          "url": "/contact?service=LMS%20and%20training%20portals"
+        },
+        {
+          "name": "Payment gateways",
+          "desc": "Card and online payments connected.",
+          "url": "/contact?service=Payment%20gateways"
+        }
+      ]
+    },
+    {
+      "id": "g-ai",
+      "title": "AI &amp; automation",
+      "items": [
+        {
+          "name": "AI chatbots",
+          "desc": "Answers customers, day and night.",
+          "url": "/services/ai-chatbots"
+        },
+        {
+          "name": "AI agents",
+          "desc": "Digital workers for sales and support.",
+          "url": "/services/ai-agents"
+        },
+        {
+          "name": "WhatsApp automation",
+          "desc": "Replies, bookings and payments.",
+          "url": "/services/whatsapp-automation"
+        },
+        {
+          "name": "Workflow automation",
+          "desc": "Repeated tasks that run themselves.",
+          "url": "/services/workflow-automation"
+        },
+        {
+          "name": "Voice AI",
+          "desc": "Phone assistants that take calls.",
+          "url": "/contact?service=Voice%20AI"
+        },
+        {
+          "name": "Document AI",
+          "desc": "Reads invoices, IDs and forms.",
+          "url": "/contact?service=Document%20AI"
+        },
+        {
+          "name": "Knowledge bots",
+          "desc": "Answers from your own documents.",
+          "url": "/contact?service=Knowledge%20bots"
+        },
+        {
+          "name": "Computer vision",
+          "desc": "Detects and counts from images.",
+          "url": "/contact?service=Computer%20vision"
+        },
+        {
+          "name": "Quotes &amp; invoicing",
+          "desc": "Create, send and track.",
+          "url": "/contact?service=Quotes%20and%20invoicing"
+        },
+        {
+          "name": "Reconciliation",
+          "desc": "Bank and ledger matched for you.",
+          "url": "/contact?service=Reconciliation"
+        },
+        {
+          "name": "No-code workflows",
+          "desc": "Your apps connected without code.",
+          "url": "/contact?service=No-code%20workflows"
+        },
+        {
+          "name": "AI email assistant",
+          "desc": "Drafts and sorts replies for your team.",
+          "url": "/contact?service=AI%20email%20assistant"
+        },
+        {
+          "name": "AI lead scoring",
+          "desc": "Know which leads are ready to buy.",
+          "url": "/contact?service=AI%20lead%20scoring"
+        }
+      ]
+    },
+    {
+      "id": "g-marketing",
+      "title": "Digital marketing",
+      "items": [
+        {
+          "name": "SEO",
+          "desc": "Get found on Google.",
+          "url": "/services/seo"
+        },
+        {
+          "name": "Google Ads",
+          "desc": "Search ads that bring buyers.",
+          "url": "/services/google-ads"
+        },
+        {
+          "name": "Meta Ads",
+          "desc": "Facebook and Instagram campaigns.",
+          "url": "/contact?service=Meta%20Ads"
+        },
+        {
+          "name": "Social media",
+          "desc": "Planned, designed and published.",
+          "url": "/services/social-media"
+        },
+        {
+          "name": "Content writing",
+          "desc": "Words that sell your service.",
+          "url": "/contact?service=Content%20writing"
+        },
+        {
+          "name": "Email marketing",
+          "desc": "Follow-ups that feel personal.",
+          "url": "/contact?service=Email%20marketing"
+        },
+        {
+          "name": "Lead generation",
+          "desc": "Find, qualify and follow up.",
+          "url": "/contact?service=Lead%20generation"
+        },
+        {
+          "name": "AI video &amp; creatives",
+          "desc": "Ads, reels and product visuals.",
+          "url": "/contact?service=AI%20video%20and%20creatives"
+        },
+        {
+          "name": "Conversion tracking",
+          "desc": "Know which ad made the sale.",
+          "url": "/contact?service=Conversion%20tracking"
+        },
+        {
+          "name": "Branding &amp; logos",
+          "desc": "A look people remember.",
+          "url": "/contact?service=Branding%20and%20logos"
+        },
+        {
+          "name": "Graphic design",
+          "desc": "Posts, flyers and ad creatives.",
+          "url": "/contact?service=Graphic%20design"
+        },
+        {
+          "name": "Motion graphics &amp; reels",
+          "desc": "Short videos that stop the scroll.",
+          "url": "/contact?service=Motion%20graphics%20and%20reels"
+        },
+        {
+          "name": "Google Business Profile",
+          "desc": "Show up on Maps and local search.",
+          "url": "/contact?service=Google%20Business%20Profile"
+        }
+      ]
+    },
+    {
+      "id": "g-data",
+      "title": "Data, cloud &amp; support",
+      "items": [
+        {
+          "name": "Dashboards",
+          "desc": "Your numbers, clear and live.",
+          "url": "/services/dashboards"
+        },
+        {
+          "name": "Web data collection",
+          "desc": "Prices, listings and market data.",
+          "url": "/contact?service=Web%20data%20collection"
+        },
+        {
+          "name": "Cloud &amp; hosting",
+          "desc": "Fast, secure and always online.",
+          "url": "/contact?service=Cloud%20and%20hosting"
+        },
+        {
+          "name": "Security",
+          "desc": "Logins, roles and protected data.",
+          "url": "/contact?service=Security"
+        },
+        {
+          "name": "IT support",
+          "desc": "Fixes, updates and monitoring.",
+          "url": "/contact?service=IT%20support"
+        },
+        {
+          "name": "IT consulting",
+          "desc": "A clear roadmap before you build.",
+          "url": "/contact?service=IT%20consulting"
+        },
+        {
+          "name": "Analytics setup",
+          "desc": "Tracking set up right from day one.",
+          "url": "/contact?service=Analytics%20setup"
+        },
+        {
+          "name": "Domain &amp; business email",
+          "desc": "Professional email on your own domain.",
+          "url": "/contact?service=Domain%20and%20business%20email"
+        },
+        {
+          "name": "Website maintenance",
+          "desc": "Updates, backups and fixes.",
+          "url": "/contact?service=Website%20maintenance"
+        },
+        {
+          "name": "Data migration",
+          "desc": "Move from old systems safely.",
+          "url": "/contact?service=Data%20migration"
+        }
+      ]
+    }
+  ],
+  "demos": [
+    {
+      "name": "Sales agent",
+      "title": "Every enquiry answered, every lead followed up.",
+      "ticks": "<li>Replies to new leads in seconds, day and night</li><li>Sends follow-ups on time, every time</li><li>Drafts quotes from your own price list</li>",
+      "url": "/services/ai-agents",
+      "feed": "<li class=\"f-in\"><small>WhatsApp · 21:42</small><p>Hi, do you have a slot tomorrow for a site visit?</p></li><li class=\"f-out\"><small>Sales agent</small><p>Yes! We have 11:00 or 4:00 tomorrow. Which suits you?</p></li><li class=\"f-ev\">Lead created in CRM</li><li class=\"f-ev\">Follow-up scheduled for 9:00 am</li><li class=\"f-ev\">Sales team notified</li>"
+    },
+    {
+      "name": "Digital marketing agent",
+      "title": "Every ad lead captured, every report done for you.",
+      "ticks": "<li>Sends every ad lead straight to your CRM</li><li>Builds your weekly ads and SEO report</li><li>Alerts you before a budget runs out</li>",
+      "url": "/services/google-ads",
+      "feed": "<li class=\"f-in\"><small>Google Ads · lead form</small><p>“Need a quote for an office fit-out, 2,000 sq ft.”</p></li><li class=\"f-out\"><small>Digital marketing agent</small><p>Thanks for reaching out! I’ve sent our fit-out brochure. Can our team call you today at 3 pm?</p></li><li class=\"f-ev\">Lead added to CRM with its ad source</li><li class=\"f-ev\">Weekly ads report updated</li><li class=\"f-ev\">Budget alert set at 80%</li>"
+    },
+    {
+      "name": "Social media agent",
+      "title": "Posts planned, comments answered, every day.",
+      "ticks": "<li>Drafts posts and captions for your approval</li><li>Replies to comments and DMs</li><li>Sends a monthly reach report</li>",
+      "url": "/services/social-media",
+      "feed": "<li class=\"f-in\"><small>Instagram · comment</small><p>“Do you deliver on weekends?”</p></li><li class=\"f-out\"><small>Social media agent</small><p>Yes! Free delivery on orders over $200. I’ve sent you the order link in DM.</p></li><li class=\"f-ev\">DM sent with order link</li><li class=\"f-ev\">Lead added to CRM</li><li class=\"f-ev\">Friday post scheduled</li>"
+    },
+    {
+      "name": "Customer support agent",
+      "title": "Customers get answers in seconds, not hours.",
+      "ticks": "<li>Answers questions 24/7 on WhatsApp and your website</li><li>Logs and routes complaints by priority</li><li>Hands complex cases to a person</li>",
+      "url": "/services/ai-chatbots",
+      "feed": "<li class=\"f-in\"><small>WhatsApp · 08:15</small><p>My order hasn’t arrived yet.</p></li><li class=\"f-out\"><small>Customer support agent</small><p>Sorry about that! Order #1042 is out for delivery and will arrive today by 6 pm.</p></li><li class=\"f-ev\">Order status checked</li><li class=\"f-ev\">Ticket logged and closed</li><li class=\"f-ev\">Check-in set for after delivery</li>"
+    },
+    {
+      "name": "HR agent",
+      "title": "Hiring and admin that run in the background.",
+      "ticks": "<li>Screens CVs and books interviews</li><li>Handles leave requests and reminders</li><li>Runs onboarding checklists</li>",
+      "url": "/services/workflow-automation",
+      "feed": "<li class=\"f-in\"><small>Careers inbox</small><p>New CV received for Sales Executive.</p></li><li class=\"f-out\"><small>HR agent</small><p>Shortlisted: matches 5 of 6 requirements. Interview invite sent for Tuesday 10:00.</p></li><li class=\"f-ev\">Candidate added to tracker</li><li class=\"f-ev\">Calendar invite sent</li><li class=\"f-ev\">Hiring manager notified</li>"
+    },
+    {
+      "name": "Accounts agent",
+      "title": "Invoices out the moment a deal closes.",
+      "ticks": "<li>Creates and sends VAT invoices</li><li>Chases payments until they’re paid</li><li>Builds your monthly cash summary</li>",
+      "url": "/services/workflow-automation",
+      "feed": "<li class=\"f-in\"><small>CRM · deal stage</small><p>Deal won: $12,500</p></li><li class=\"f-out\"><small>Accounts agent</small><p>Invoice INV-2381 created and sent. Payment reminder set for 7 days.</p></li><li class=\"f-ev\">VAT invoice generated</li><li class=\"f-ev\">Sent by email and WhatsApp</li><li class=\"f-ev\">Added to monthly report</li>"
+    },
+    {
+      "name": "Operations agent",
+      "title": "Jobs assigned, tracked and closed without chasing.",
+      "ticks": "<li>Assigns tasks the moment a job comes in</li><li>Routes approvals to the right manager</li><li>Flags delays before they become problems</li>",
+      "url": "/services/workflow-automation",
+      "feed": "<li class=\"f-in\"><small>Booking form</small><p>New job: AC maintenance, the main office.</p></li><li class=\"f-out\"><small>Operations agent</small><p>Assigned to Team B for tomorrow at 9:00. Customer confirmed on WhatsApp.</p></li><li class=\"f-ev\">Task created with checklist</li><li class=\"f-ev\">Manager approval received</li><li class=\"f-ev\">Customer reminder scheduled</li>"
+    },
+    {
+      "name": "Admin agent",
+      "title": "Letters, forms and meetings handled for you.",
+      "ticks": "<li>Creates letters and documents from templates</li><li>Books meetings and sends reminders</li><li>Files every document in the right folder</li>",
+      "url": "/services/workflow-automation",
+      "feed": "<li class=\"f-in\"><small>Email · 10:05</small><p>Please prepare a salary certificate for Omar.</p></li><li class=\"f-out\"><small>Admin agent</small><p>Done. Omar’s salary certificate is ready for your signature.</p></li><li class=\"f-ev\">Letter made from template</li><li class=\"f-ev\">Sent for approval</li><li class=\"f-ev\">Saved to the staff folder</li>"
+    },
+    {
+      "name": "IT agent",
+      "title": "Tickets logged, access set up, systems watched.",
+      "ticks": "<li>Logs and routes helpdesk tickets</li><li>Sets up accounts for new staff</li><li>Alerts you about backups and downtime</li>",
+      "url": "/services",
+      "feed": "<li class=\"f-in\"><small>Helpdesk form · 09:12</small><p>My email is not syncing on my phone.</p></li><li class=\"f-out\"><small>IT agent</small><p>Ticket #318 opened. Try these 3 steps. If it still fails, IT will call you in 15 minutes.</p></li><li class=\"f-ev\">Ticket logged and prioritised</li><li class=\"f-ev\">Fix steps sent</li><li class=\"f-ev\">IT team notified</li>"
+    },
+    {
+      "name": "Procurement agent",
+      "title": "Purchases approved and stock never runs out.",
+      "ticks": "<li>Routes purchase requests for approval</li><li>Collects and compares supplier quotes</li><li>Alerts you before stock runs low</li>",
+      "url": "/services/workflow-automation",
+      "feed": "<li class=\"f-in\"><small>Stock alert</small><p>Printer paper: 4 boxes left.</p></li><li class=\"f-out\"><small>Procurement agent</small><p>Compared 3 supplier quotes. Best price: $145 for 20 boxes. Approve the order?</p></li><li class=\"f-ev\">Quotes collected</li><li class=\"f-ev\">Approval sent to manager</li><li class=\"f-ev\">Purchase order ready</li>"
+    },
+    {
+      "name": "Logistics agent",
+      "title": "Every delivery tracked, every customer updated.",
+      "ticks": "<li>Sends delivery updates on WhatsApp</li><li>Schedules deliveries and drivers</li><li>Saves proof of delivery</li>",
+      "url": "/services/whatsapp-automation",
+      "feed": "<li class=\"f-in\"><small>WhatsApp · 14:30</small><p>Where is my order?</p></li><li class=\"f-out\"><small>Logistics agent</small><p>Order #5521 is out for delivery with Ali and will arrive by 5 pm.</p></li><li class=\"f-ev\">Tracking link sent</li><li class=\"f-ev\">Driver notified</li><li class=\"f-ev\">Proof of delivery saved</li>"
+    },
+    {
+      "name": "Compliance agent",
+      "title": "Licences, visas and contracts never expire by surprise.",
+      "ticks": "<li>Reminds you before licences and visas expire</li><li>Drafts contracts from approved templates</li><li>Keeps an approval trail for every document</li>",
+      "url": "/services/workflow-automation",
+      "feed": "<li class=\"f-in\"><small>Calendar</small><p>Trade licence expires in 30 days.</p></li><li class=\"f-out\"><small>Compliance agent</small><p>Renewal checklist sent to your PRO with the documents attached. Reminder set for next week.</p></li><li class=\"f-ev\">Expiry tracked</li><li class=\"f-ev\">Checklist sent</li><li class=\"f-ev\">Reminder scheduled</li>"
+    },
+    {
+      "name": "Reports agent",
+      "title": "Your key numbers, live, without chasing anyone.",
+      "ticks": "<li>Builds daily and weekly reports</li><li>Alerts you when a number changes</li><li>Answers questions about your data</li>",
+      "url": "/services/dashboards",
+      "feed": "<li class=\"f-in\"><small>Owner · 08:00</small><p>How did we do this week?</p></li><li class=\"f-out\"><small>Reports agent</small><p>Sales $184,000, up 12%. 46 new leads, 18 won. Cost per lead down to $31.</p></li><li class=\"f-ev\">Weekly report sent</li><li class=\"f-ev\">Dashboard updated</li><li class=\"f-ev\">Low-cash alert set</li>"
+    }
+  ],
+  "faq": [
+    "<summary>What does WAWZN do?</summary><p>WAWZN is an IT, AI and digital marketing company. We build websites, mobile apps, CRM and business systems, AI chatbots and agents, and workflow automation, and we run SEO, ads and social media. Your software, AI and marketing are built to work together as one system.</p>",
+    "<summary>What is business automation?</summary><p>Business automation means letting software do repetitive work that people now do by hand: replying to common WhatsApp questions, saving leads into a CRM, following up every lead, posting on social media and building reports. Your team keeps control of decisions and approvals, and spends its time on customers instead of copying data between apps.</p>",
+    "<summary>Can WAWZN build an AI chatbot for WhatsApp?</summary><p>Yes. We build AI assistants that answer customer questions on WhatsApp and your website, take bookings, and pass leads to your CRM or team. Each assistant is trained on your own services, prices and policies, and it hands the conversation to a person whenever a human answer is needed.</p>",
+    "<summary>How does a project with WAWZN start?</summary><p>Every project follows four steps. First we learn how your business works today. Then we design and build only what fits. Next we connect your tools, test everything and go live. After launch we measure results, support your team and keep improving. To begin, message us on WhatsApp or email.</p>",
+    "<summary>Does WAWZN offer support after launch?</summary><p>Yes. After launch we provide support, updates, website maintenance, hosting, backups and security, and we keep improving the system as your business grows. Marketing clients receive monthly reporting. You always have a direct line to the team on WhatsApp or email when something needs attention.</p>",
+    "<summary>Can WAWZN help my business show up in Google AI answers and ChatGPT?</summary><p>Yes. We make your website clear, fast and easy for search engines and AI assistants to understand: answer-first pages, structured data, a consistent business profile, Google Business Profile and trusted mentions. No one can guarantee an AI mention, but this is how businesses get found on Google, ChatGPT, Gemini, Perplexity and Copilot.</p>",
+    "<summary>Can we work together remotely?</summary><p>Yes. We plan projects with clients worldwide over calls, WhatsApp and email. Send us a quick description of the work you want to automate and the tools you use today.</p>"
+  ],
+  "sectors": [
+    {
+      "title": "Clinics",
+      "desc": "Patients book and get answers, day and night."
+    },
+    {
+      "title": "Shops and online stores",
+      "desc": "Orders, stock and payments stay in sync."
+    },
+    {
+      "title": "Real estate",
+      "desc": "Every lead followed up until the keys are handed over."
+    },
+    {
+      "title": "Service companies",
+      "desc": "Bookings, quotes and invoices done for you."
+    },
+    {
+      "title": "B2B teams",
+      "desc": "Sales, accounts and operations share one live view."
+    }
+  ]
+}

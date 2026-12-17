@@ -1,0 +1,35 @@
+/* Keep the original image in flow for layout, screen readers and still mode. */
+#services.map .handoff-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  visibility: hidden;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #services.map.handoff-ready .handoff-art { visibility: visible }
+  #services.map.handoff-ready .shell > img { opacity: 0 }
+  #services.map.handoff-ready .point h3 { translate: 0 var(--label-lift, 0) }
+  #services.map.handoff-ready .point p { translate: 0 var(--copy-lift, 0) }
+  #services.map.handoff-ready .point .trace i {
+    background: linear-gradient(#151515,#151515) left center / var(--drawn, 100%) 1px no-repeat, #c9c9c9;
+  }
+  #services.map.handoff-ready .point:nth-of-type(even) .trace i { background-position: right }
+  #services.map.handoff-ready .trace i::before { scale: var(--leader, 1) 1 }
+  #services.map.handoff-ready .trace i::after { rotate: var(--turn, 0deg) }
+  #services.map.handoff-ready .point:is(:hover,:focus-visible) .trace i { background: black }
+}
+@media (max-width:1050px) {
+  #services.map .handoff-art { width:72%; left:14% }
+}
+@media (max-width:740px) {
+  #services.map .handoff-art {
+    width:100%;
+    left:0;
+    height:91vw;
+    mask-image:linear-gradient(black 87%,transparent);
+  }
+  #services.map.handoff-ready .point:nth-of-type(even) .trace i { background-position: left }
+}
