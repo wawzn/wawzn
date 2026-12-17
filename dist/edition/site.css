@@ -523,3 +523,13 @@ body,.outro,.approach{background:var(--weave),#060606}
     to{clip-path:polygon(0 0,100% 0,100% 100%,0 100%);filter:brightness(1)}
   }
 }
+
+.connections{padding-top:0}
+.signal-field{height:clamp(280px,33vw,620px);display:grid;place-items:center;overflow:hidden;
+  background:radial-gradient(ellipse closest-side,#ffffff13,transparent)}
+.signal-field canvas,.signal-field svg{grid-area:1/1}
+.signal-field canvas{display:block;width:100%;height:100%;min-width:0;min-height:0}
+.signal-field svg{width:clamp(105px,14vw,260px)}
+.signal-field canvas.ready+svg{display:none}
+.connections .shell{padding-bottom:1px}
+@media(max-width:600px){.connections p{line-height:1.65;text-wrap:balance}}

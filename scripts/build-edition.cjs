@@ -151,7 +151,13 @@ const calc=`<section class="light" id="hours"><div class="shell block split">
   <a id="estimate" href="${wa}" class="pill">Discuss my estimate ${arrow}</a></div>
 </div></section>`
 const questions=`<section id="faq" class="block split shell"><div>${label('FAQ')}<h2>Common questions.</h2><a class="textlink" href="${wa}">Ask on WhatsApp ${arrow}</a></div><div class="faq">${faq.map(f=>`<details>${f}</details>`).join('')}</div></section>`
-const proof=`<section class="connections shell" id="tools"><p class="mono">Connects with the tools you already use</p><ul>${['WhatsApp','Zoho CRM','Google Workspace','Microsoft 365','Excel'].map(t=>`<li>${t}</li>`).join('')}</ul></section>`
+const proof=`<section class="connections" id="tools">
+  <div class="signal-field" aria-hidden="true">
+    <canvas></canvas>
+    <svg viewBox="0 0 51 46" fill="currentColor">${monogram}</svg>
+  </div>
+  <div class="shell"><p class="mono">Connects with the tools you already use</p><ul>${['WhatsApp','Zoho CRM','Google Workspace','Microsoft 365','Excel'].map(t=>`<li>${t}</li>`).join('')}</ul></div>
+</section>`
 const audiences=`<div class="ed" id="who">${about.match(/<section class="ed-sectors shell">[\s\S]*?<\/section>/)[0].replace('Who we help.','Built for real businesses.')}</div>`
 const method=`<div class="milestones">
 ${[['Understand','We learn how your business works today and find the hours lost to manual work.'],['Build','We design and build what fits your team, from a website to an AI agent.'],['Launch','We connect your tools, test with your team and launch with your approval.'],['Grow','We measure results, support your team and improve the system each month.']].map(([name,detail],i)=>`<div><span class="mono">0${i+1}</span><h3>${name}</h3><p>${detail}</p></div>`).join('')}</div>`

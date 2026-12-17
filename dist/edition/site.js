@@ -215,3 +215,96 @@ if(ribbon||route){
   addEventListener('load',scrollScene)
   compose()
 }
+
+// The five tool signals converge on a stack of projected WAWZN outlines.
+const field=one('.signal-field')
+if(field && window.Path2D){
+  const canvas=one('canvas',field),ctx=canvas.getContext('2d')
+  const mark=new Path2D(one('svg path',field).getAttribute('d'))
+  const hues=['#75dfff','#aaa1ff','#efbdff','#ffca88','#66f3d5']
+  let active=false,frame=0
+  function drawField(){
+    frame=0
+    const {width:w,height:h,top}=field.getBoundingClientRect()
+    const d=Math.min(devicePixelRatio,2,2400/w)
+    if(canvas.width!==Math.round(w*d)||canvas.height!==Math.round(h*d)){
+      canvas.width=Math.round(w*d)
+      canvas.height=Math.round(h*d)
+    }
+    const p=reduce.matches ? .5 : Math.min(1,Math.max(0,(innerHeight-top)/(innerHeight+h)))
+    const a=(p-.5)*4.7, intensity=Math.sin(Math.PI*p)**4
+    const size=Math.min(h*.55,w*.32),s=size/51
+    ctx.setTransform(d,0,0,d,w*d/2,h*d/2)
+    ctx.clearRect(-w/2,-h/2,w,h)
+    ctx.globalCompositeOperation='lighter'
+    for(const side of [-1,1]){
+      ctx.save()
+      ctx.scale(side,1)
+      for(let i=0;i<5;i++){
+        const y=(i-2)*h*.128, color=hues[i]
+        const gradient=ctx.createLinearGradient(0,0,w/2,0)
+        gradient.addColorStop(0,'#fff0')
+        gradient.addColorStop(.26,'#fff')
+        gradient.addColorStop(.55,color)
+        gradient.addColorStop(1,color+'00')
+        ctx.strokeStyle=gradient
+        for(let j=-4;j<=4;j++){
+          ctx.beginPath()
+          ctx.moveTo(0,0)
+          ctx.bezierCurveTo(w*.19,0,w*.27,y*1.8+h*.08*Math.sin(i+6*p)+j*h*.01,w*.51,y*.6)
+          ctx.globalAlpha=j===0?.32+.4*intensity:.08
+          ctx.lineWidth=j===0?1.5:.7
+          ctx.stroke()
+          if(!j){
+            ctx.globalAlpha=.09*intensity
+            ctx.lineWidth=h*.045
+            ctx.stroke()
+            ctx.globalAlpha=.9
+            ctx.lineWidth=2
+            ctx.setLineDash([w*.014,w*.54])
+            ctx.lineDashOffset=w*(p*.75+i*.135)
+            ctx.stroke()
+            ctx.setLineDash([])
+          }
+        }
+      }
+      ctx.restore()
+    }
+    ctx.globalCompositeOperation='source-over'
+    ctx.globalAlpha=1
+    const halo=ctx.createRadialGradient(0,0,0,0,0,size*.96)
+    halo.addColorStop(0,'#090909')
+    halo.addColorStop(.43,'#090909eb')
+    halo.addColorStop(1,'#09090900')
+    ctx.fillStyle=halo
+    ctx.fillRect(-size,-size,2*size,2*size)
+    for(let i=18;i>=0;i--){
+      ctx.save()
+      const depth=(9-i)*s*(1.2+Math.abs(a)*.85)
+      ctx.translate(depth*Math.sin(a),-depth*.16)
+      ctx.transform(s*Math.cos(a),s*.18*Math.sin(a),0,s,0,0)
+      ctx.translate(-25.5,-23)
+      ctx.strokeStyle=i===0?'#fff':'#d6e3ff'
+      ctx.lineWidth=.32
+      ctx.globalAlpha=i===0?1:.16+i*.018
+      if(!i){
+        const silver=ctx.createLinearGradient(0,0,15,46)
+        silver.addColorStop(0,'#777')
+        silver.addColorStop(.25,'#fff')
+        silver.addColorStop(.49,'#9da1ae')
+        silver.addColorStop(.8,'#fff')
+        silver.addColorStop(1,'#676767')
+        ctx.fillStyle=silver
+        ctx.fill(mark)
+      }
+      if(i)ctx.stroke(mark)
+      ctx.restore()
+    }
+    canvas.classList.add('ready')
+  }
+  function redraw(){if(active&&!frame)frame=requestAnimationFrame(drawField)}
+  new IntersectionObserver(([entry])=>{active=entry.isIntersecting;redraw()}).observe(field)
+  window.addEventListener('scroll',()=>{if(!reduce.matches)redraw()},{passive:true})
+  window.addEventListener('resize',redraw)
+  reduce.addEventListener('change',redraw)
+}
