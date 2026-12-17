@@ -163,7 +163,17 @@ const method=`<div class="milestones">
 ${[['Understand','We learn how your business works today and find the hours lost to manual work.'],['Build','We design and build what fits your team, from a website to an AI agent.'],['Launch','We connect your tools, test with your team and launch with your approval.'],['Grow','We measure results, support your team and improve the system each month.']].map(([name,detail],i)=>`<div><span class="mono">0${i+1}</span><h3>${name}</h3><p>${detail}</p></div>`).join('')}</div>`
 const why=`<section id="why" class="light">
   <div class="shell block benefit">
-    <div>${label('Why WAWZN')}<h2>Save time.<br>Save money.<br>Grow.</h2>${pic('partners','Two team members mapping a customer workflow together')}</div>
+    <div>${label('Why WAWZN')}<h2>Save time.<br>Save money.<br>Grow.</h2>
+      <div class="planning-scene">
+        ${pic('partners','Two team members mapping a customer workflow together')}
+        <svg viewBox="0 0 1536 1024" aria-hidden="true" fill="none" stroke-linecap="round">
+          <path pathLength="100" d="M744 331L772 339Q782 343 785 329Q787 318 797 321L818 327Q827 330 829 319Q831 310 842 314L870 321"/>
+          <path pathLength="100" d="M744 331L772 339Q782 343 785 329Q787 318 797 321L818 327Q828 329 828 333Q828 339 838 341L864 348"/>
+          <path pathLength="100" d="M744 331L772 339Q784 342 780 355Q776 366 787 369L808 375Q816 378 819 370Q822 363 832 366L858 374"/>
+          <path pathLength="100" d="M744 331L772 339Q784 342 780 355Q776 366 787 369L808 375Q815 377 816 383Q817 391 826 393L851 400"/>
+        </svg>
+      </div>
+    </div>
     <div>${[['One connected system','Your website, WhatsApp, CRM and accounts work together. A new lead reaches the right person without anyone typing it in twice.'],['More time for customers','AI agents handle routine enquiries around the clock. Your team takes over when a decision needs a person.'],['Fewer manual costs','We look for repeated work and costly errors, then automate the steps that make a difference.'],['One team after launch','The people who build your system support it, so you can adapt it as your business grows.']].map(([t,d],i)=>`<div><span class="mono">0${i+1}</span><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>
   </div></section>`
 const approach=`<section id="process" class="approach block"><div class="shell">

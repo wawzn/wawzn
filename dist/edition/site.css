@@ -533,3 +533,14 @@ body,.outro,.approach{background:var(--weave),#060606}
 .signal-field canvas.ready+svg{display:none}
 .connections .shell{padding-bottom:1px}
 @media(max-width:600px){.connections p{line-height:1.65;text-wrap:balance}}
+
+.planning-scene{position:relative;aspect-ratio:3/2}
+.planning-scene img{display:block}
+.planning-scene svg{position:absolute;inset:0;width:100%;pointer-events:none}
+.planning-scene path{stroke:#aceaff;stroke-width:7;stroke-dasharray:5 115;stroke-dashoffset:8;filter:drop-shadow(0 0 7px currentColor);color:#78caff}
+.planning-scene path:nth-child(n+3){stroke:#ebcaff;color:#bd85ff}
+@media(prefers-reduced-motion:no-preference){
+  .planning-scene path{animation:workflow-pulse 4.6s ease-in-out infinite}
+  .planning-scene path:nth-child(n+3){animation-delay:2.3s}
+  @keyframes workflow-pulse{0%{stroke-dashoffset:8}42%,100%{stroke-dashoffset:-105}}
+}
