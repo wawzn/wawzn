@@ -494,7 +494,23 @@ body,.outro,.approach{background:var(--weave),#060606}
 .office [data-desk][aria-pressed=true]{box-shadow:0 1px white}
 .office .pause{top:4%;right:4%;z-index:2}
 
-.intro{background:radial-gradient(ellipse at 50% 38%,#ffffff0d,transparent 67%);text-align:center}
+.intro{position:relative;isolation:isolate;overflow:clip;background:radial-gradient(ellipse at 50% 38%,#ffffff0d,transparent 67%);text-align:center}
+.intro::before,.intro::after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
+  background:radial-gradient(ellipse 53% 94% at 50% 106%,
+    transparent 68%,#649aff0f 86%,#79dfff40 91%,#a8ecff85 91.3%,#809aff38 91.8%,
+    #b696ff60 94%,#e1ccffa6 94.4%,#926bff44 95%,#ff8ac352 97%,#ffe5b994 97.3%,#f695d22b 98%,transparent 114%);
+  mask-image:linear-gradient(90deg,#000,transparent 23%,transparent 77%,#000);
+  opacity:.52
+}
+.intro::after{filter:blur(18px);opacity:.85;transform:scale(1.025)}
+@media(max-width:740px){
+  .intro::before,.intro::after{inset:0 -6%;mask-image:linear-gradient(#000 8%,transparent 33%,transparent 69%,#000 105%);opacity:.35}
+}
+@media(prefers-reduced-motion:no-preference){
+  .intro::before{animation:prism-drift 9s ease-in-out infinite alternate}
+  @keyframes prism-drift{to{transform:translateY(3%) scaleX(1.045);opacity:.26}}
+}
 .intro .shell{min-height:clamp(545px,calc(96svh - var(--nav)),960px);display:grid;place-items:center;padding-block:clamp(60px,7vw,136px)}
 .intro-copy{width:100%}
 .intro .eyebrow{justify-content:center}
@@ -543,4 +559,19 @@ body,.outro,.approach{background:var(--weave),#060606}
   .planning-scene path{animation:workflow-pulse 4.6s ease-in-out infinite}
   .planning-scene path:nth-child(n+3){animation-delay:2.3s}
   @keyframes workflow-pulse{0%{stroke-dashoffset:8}42%,100%{stroke-dashoffset:-105}}
+}
+
+/* Echo the light at the edges of the opening scene across shared elements. */
+.mast::after{
+  content:"";position:absolute;inset:auto 0 0;height:1px;pointer-events:none;
+  background:linear-gradient(90deg,transparent 5%,#7ee7ff40,#c4a0ff65,#ffcc8540,transparent 95%)
+}
+.invitation::after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse 52% 80% at 3% 110%,#62cdff26,transparent 80%),
+    radial-gradient(ellipse 46% 95% at 84% -18%,#bf87ff2b,transparent 75%),
+    radial-gradient(ellipse 25% 70% at 104% 10%,#ffa95f20,transparent 80%)
+}
+.pill:is(:hover,:focus-visible){
+  box-shadow:-9px 4px 24px -10px #69dfff85,0 7px 25px -10px #bd93ff90,10px 4px 24px -10px #ffbd7475
 }

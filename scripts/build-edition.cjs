@@ -57,7 +57,9 @@ function page(route,title,description,html,extra=''){
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="website"><meta property="og:url" content="${root+route}"><meta property="og:image" content="${root}/edition/media/reel.jpg">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#050505">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="preload" href="/edition/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link href="/edition/site.css" rel="stylesheet">
 ${extra?`<link href="/edition/${extra}.css" rel="stylesheet">`:''}
@@ -74,7 +76,7 @@ ${footer(route)}
 ${html.includes('data-film')?mediaDialog:''}
 </body></html>`.replace(/[ \t]+$/gm,''))
 }
-save('favicon.svg',`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -8 63 63" fill="white"><rect x="-6" y="-8" width="63" height="63" fill="black" rx="12"/>${monogram}</svg>`)
+save('favicon.svg',`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7 -9.5 65 65" fill="#09090b"><defs><linearGradient id="silver" x2="1" y2="1"><stop stop-color="#a6e4ff"/><stop offset=".38" stop-color="#fff"/><stop offset=".76" stop-color="#d4cefa"/><stop offset="1" stop-color="#ffe2be"/></linearGradient></defs><rect x="-7" y="-9.5" width="65" height="65" fill="url(#silver)" rx="14"/>${monogram}</svg>`)
 const gallery=[
  ['Web design','laptop','websites'],
  ['Analytics','/edition/media/desk-dashboard.jpg','dashboards'],
