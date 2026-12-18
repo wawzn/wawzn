@@ -308,3 +308,85 @@ if(field && window.Path2D){
   window.addEventListener('resize',redraw)
   reduce.addEventListener('change',redraw)
 }
+// Draw dot screens at the card's current width, preserving image detail on high DPI phones.
+for(const art of all('.story-art')){
+  const img=one('img',art)
+  const canvas=document.createElement('canvas')
+  const ctx=canvas.getContext('2d')
+  const sample=document.createElement('canvas')
+  const brush=sample.getContext('2d',{willReadFrequently:true})
+  if(!ctx||!brush)continue
+  function printDots(){
+    if(img&&!img.naturalWidth)return
+    const w=art.clientWidth,h=art.clientHeight
+    if(!w||!h)return
+    const d=Math.min(devicePixelRatio,2),step=Math.max(3.2,w/134)
+    canvas.width=w*d;canvas.height=h*d
+    const cols=sample.width=Math.ceil(w/step),rows=sample.height=Math.ceil(h/step)
+    brush.fillStyle='white';brush.fillRect(0,0,cols,rows)
+    if(img){
+      const scale=Math.min(cols*.91/img.naturalWidth,rows*.89/img.naturalHeight)
+      const x=img.naturalWidth*scale,y=img.naturalHeight*scale
+      brush.imageSmoothingQuality='high'
+      brush.drawImage(img,(cols-x)/2,(rows-y)/2,x,y)
+    }else{
+      const size=Math.min(cols,rows)/123
+      brush.translate(cols/2,rows/2);brush.scale(size,size)
+      brush.strokeStyle=brush.fillStyle='black';brush.lineWidth=4;brush.lineCap='round'
+      function circle(x,y,r,solid=false){
+        brush.beginPath();brush.arc(x,y,r,0,Math.PI*2);solid?brush.fill():brush.stroke()
+      }
+      switch(art.dataset.cover){
+        case '6':
+          brush.translate(-9,5)
+          brush.stroke(new Path2D('M-37 38L-31 18A37 37 0 1 1 -15 32Z'))
+          brush.fill(new Path2D('M-20 -16Q-18 -23 -12 -21L-6 -10Q-5 -8 -11 -4Q-5 7 6 10L11 4L21 9Q23 18 14 20Q-14 19 -20 -16'))
+          brush.fillStyle='white';brush.beginPath();brush.roundRect(10,-46,51,30,13);brush.fill();brush.stroke()
+          brush.fillStyle='black'
+          for(const x of [24,35,46])circle(x,-31,3,true)
+          break
+        case '5':
+          for(let i=2;i>=0;i--){
+            brush.save();brush.rotate((i-1)*.17);brush.translate(3-i*4,7-i*6)
+            brush.fillStyle='white';brush.beginPath();brush.roundRect(-42,-27,84,54,6);brush.fill();brush.stroke();brush.restore()
+          }
+          brush.rotate(-.17);brush.translate(3,7);circle(-21,-6,8,true)
+          brush.fill(new Path2D('M-34 14Q-33 -4 -21 2Q-9 -4 -8 14Z'))
+          brush.stroke(new Path2D('M0 -9H32M0 0H24M0 9H16'))
+          break
+        case '2':
+          for(let r of [36,25,14])circle(-7,3,r)
+          brush.fill(new Path2D('M-7 3L8 43L15 26L31 21Z'))
+          brush.lineWidth=6;brush.stroke(new Path2D('M-7 3L31 -35'))
+          brush.fill(new Path2D('M16 -19V-32L31 -46V-35H45L31 -21Z'))
+      }
+    }
+    const pixels=brush.getImageData(0,0,cols,rows).data
+    ctx.scale(d,d);ctx.fillStyle='#e5e0ef';ctx.beginPath()
+    for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){
+      const ink=1-pixels[(y*cols+x)*4]/255
+      if(ink<.025)continue
+      const r=step*.46*Math.pow(ink,.55),px=(x+.5)*w/cols,py=(y+.5)*h/rows
+      ctx.moveTo(px+r,py);ctx.arc(px,py,r,0,Math.PI*2)
+    }
+    ctx.fill()
+    if(img)img.style.visibility='hidden'
+    if(!canvas.isConnected)art.append(canvas)
+  }
+  if(img)img.addEventListener('load',printDots)
+  new ResizeObserver(printDots).observe(art)
+}
+const rail=one('.story-rail')
+if(rail){
+  const [prev,next]=all('.browse button')
+  function edges(){
+    prev.disabled=rail.scrollLeft<2
+    next.disabled=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-2
+  }
+  for(const button of [prev,next])button.onclick=()=>{
+    const stride=rail.children[1].offsetLeft-rail.children[0].offsetLeft
+    rail.scrollBy({left:button===next?stride:-stride,behavior:reduce.matches?'instant':'smooth'})
+  }
+  rail.addEventListener('scroll',edges,{passive:true})
+  new ResizeObserver(edges).observe(rail)
+}

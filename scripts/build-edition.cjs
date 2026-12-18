@@ -46,7 +46,7 @@ function footer(route){
 function page(route,title,description,html,extra=''){
   const file=route==='/'?'index.html':route==='/guides'?'guides/index.html':route.slice(1)+'.html'
   const schema={'@context':'https://schema.org','@type':route.startsWith('/guides/')?'Article':route.startsWith('/services/')?'Service':'WebPage',name:title,url:root+route,description}
-  const org={'@context':'https://schema.org','@type':'Organization',name:'WAWZN',url:root,telephone:'+971565919456',email:'info@wawzn.com'}
+  const org={'@context':'https://schema.org','@type':'Organization',name:'WAWZN',url:root,logo:root+'/favicon-512.png',telephone:'+971565919456',email:'info@wawzn.com'}
   save(file,`<!doctype html>
 <html lang="en" id="top">
 <head>
@@ -57,7 +57,7 @@ function page(route,title,description,html,extra=''){
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="website"><meta property="og:url" content="${root+route}"><meta property="og:image" content="${root}/edition/media/reel.jpg">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#050505">
-<link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="preload" href="/edition/geist.woff2" as="font" type="font/woff2" crossorigin>
@@ -114,10 +114,10 @@ const opening=`<section class="intro">
 </section>
 <div class="tape" aria-label="Featured services"><div>${tape.map(([title,slug])=>`<a href="/services/${slug}"><span aria-hidden="true">✳</span>${title}</a>`).join('')}</div></div>`
 const work=`<section id="work" class="shell block gallery">
-  <div class="section-line">${label('Service concepts')}<a href="/services" class="textlink">All services ${arrow}</a></div>
-  <h2 class="wide">Everything digital.</h2>${images}
+  <div class="section-line">${label('Selected services')}<a href="/services" class="textlink">All services ${arrow}</a></div>
+  <h2 class="wide">Digital services</h2>${images}
   <div class="screening" id="what">
-  <div class="feature-copy">${label('Studio reel / 00:20')}<h2>One team.</h2><p>Follow an idea from the first screen to a booked appointment. See how design, AI and automation work together in our concept demos.</p>${filmButton}</div>
+  <div class="feature-copy">${label('Studio reel / 00:20')}<h2>From enquiry to booking</h2><p>See how a website, an AI assistant and a sales dashboard work together to handle a customer request.</p>${filmButton}</div>
   <div class="monitor">
     <video class="teaser" muted playsinline loop preload="none" poster="/edition/media/reel.jpg" src="/edition/media/reel.mp4" aria-label="Silent preview of the WAWZN studio reel"></video>
     <button data-film aria-label="Open full studio reel"></button>
@@ -165,7 +165,7 @@ const method=`<div class="milestones">
 ${[['Understand','We learn how your business works today and find the hours lost to manual work.'],['Build','We design and build what fits your team, from a website to an AI agent.'],['Launch','We connect your tools, test with your team and launch with your approval.'],['Grow','We measure results, support your team and improve the system each month.']].map(([name,detail],i)=>`<div><span class="mono">0${i+1}</span><h3>${name}</h3><p>${detail}</p></div>`).join('')}</div>`
 const why=`<section id="why" class="light">
   <div class="shell block benefit">
-    <div>${label('Why WAWZN')}<h2>Save time.<br>Save money.<br>Grow.</h2>
+    <div>${label('Why WAWZN')}<h2>Less admin.<br>More time for customers.</h2>
       <div class="planning-scene">
         ${pic('partners','Two team members mapping a customer workflow together')}
         <svg viewBox="0 0 1536 1024" aria-hidden="true" fill="none" stroke-linecap="round">
@@ -189,15 +189,28 @@ const visual={
   'workflow-automation':'/edition/media/calendar.png'
 }
 const guides=articles.filter(a=>a.section==='guides')
-function reading(list,images) {
-  return '<div class="reading">'+list.map((a,i)=>{
-    const automation=a.slug==='guides/business-automation-what-to-automate-first'
-    const cover=images?images[i]:automation?'invoice-reminder':'cover-'+i
-    const alt=automation?(images?'A website enquiry creates a CRM lead and schedules a follow-up':'A payment reminder is sent for an outstanding invoice'):''
-    return `<a href="/${a.slug}">${pic(cover,alt)}<h3>${esc(a.heading)}</h3>${arrow}</a>`
-  }).join('')+'</div>'
+const summaries=[
+  ['Finance','Automating invoices','Connect sales to billing so each confirmed order creates an invoice, sends a payment link and schedules reminders.'],
+  ['Operations','What to automate first','Find tasks that take hours every week, follow predictable rules and still leave room for human approval.'],
+  ['Advertising','Google Ads or Meta Ads?','Compare search intent with social discovery to decide where your next campaign belongs.'],
+  ['Integrations','n8n and Zapier compared','Weigh setup time, hosting and workflow complexity before choosing an automation platform.'],
+  ['Search','Search visibility in the AI era','Understand how SEO, AEO, GEO and LLMO relate to the way people find your business.'],
+  ['Sales','How a CRM works','Follow a lead from first contact to a closed deal, with notes, reminders and ownership in one place.'],
+  ['Customer service','WhatsApp chatbots for business','See how an assistant answers enquiries, books appointments and brings in a person when needed.']
+]
+function story(i,cover=i){
+  const [topic,title,description]=summaries[i]
+  const visual=[2,5,6].includes(cover)?'':pic('journal-'+cover)
+  return `<a href="/${guides[i].slug}" class="story"><div aria-hidden="true" class="story-art" data-cover="${cover}">${visual}</div><div class="story-body"><span class="mono">${topic}</span><h3>${title}</h3><p>${description}</p><span class="textlink">Read guide ${arrow}</span></div></a>`
 }
-const news=`<section class="light" id="blog"><div class="shell block news"><div class="section-line"><h2>Field guides.</h2><a class="textlink" href="/guides">All guides ${arrow}</a></div>${reading([guides[6],guides[1],guides[4]],['dispatch','lead-flow','insights'])}</div></section>`
+const news=`<section id="blog"><div class="shell block news"><div class="section-line"><h2>Business guides</h2><a class="textlink" href="/guides">All guides ${arrow}</a></div><div class="journal-home">${story(6,7)}${story(1,8)}${story(4,9)}</div></div></section>`
+const journal=`<section class="journal shell">
+  <h1>Business guides</h1>
+  <div class="features">${story(6)}${story(1)}${story(5)}</div>
+  <div class="section-line"><h2>More guides</h2><div class="browse"><button aria-label="Previous guides">←</button><button aria-label="Next guides">→</button></div></div>
+  <div class="story-rail">${[0,2,3,4].map(i=>story(i)).join('')}</div>
+</section>`
+
 page('/','WAWZN — AI agents, websites & automation','WAWZN connects web design, AI agents, business automation and digital marketing for businesses.',[opening,work,map,proof,interactive,approach,calc,audiences,why,news,questions].join('\n'),'editorial')
 page('/contact','Start a project — WAWZN','Tell WAWZN about your project by email or WhatsApp. Get a plan for your website, AI agent or automation.',contact(groups),'contact')
 page('/about','About WAWZN — Digital studio','Meet the studio connecting websites, AI agents and marketing for growing businesses.',about,'editorial')
@@ -214,7 +227,7 @@ page('/services','Services — WAWZN','Explore websites, apps, AI automation, di
     </div><div>${g.items.map(s=>`<a class="offering" href="${s.url}"><span>${s.name}<small>${s.desc}</small></span>${arrow}</a>`).join('')}</div></section>`).join('')}
 </section>`)
 page('/guides','Business guides — WAWZN','Practical guides to AI, automation, sales, and digital marketing for business owners.',
-`<section class="light"><div class="shell block directory">${label('For business owners')}<h1>Field guides.</h1>${reading(guides)}</div></section>`)
+journal)
 for(const a of articles){
   const isGuide=a.section==='guides'
   const slug=a.slug.split('/')[1]
@@ -225,7 +238,7 @@ for(const a of articles){
   page('/'+a.slug,a.title,a.description,
     `<section class="${onWhite?'light paper':''}"><div class="article-top shell"><div>
       <a class="mono" href="/${a.section}">← ${isGuide?'All guides':'All services'}</a>
-      <h1>${esc(a.heading)}</h1><p>${esc(a.lead)}</p>
+      <h1>${esc(isGuide?summaries[guides.indexOf(a)][1]:a.heading)}</h1><p>${esc(isGuide?summaries[guides.indexOf(a)][2]:a.lead)}</p>
       ${isGuide?pill('Read guide','#article',down):pill('Discuss this project',link)}
     </div>${pic(artwork,'',false)}</div></section>
     <div id="article" class="light"><div class="shell block article-layout">
