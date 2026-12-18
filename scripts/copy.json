@@ -92,12 +92,12 @@
     },
     {
       "slug": "services/websites",
-      "title": "Business Website Design | WAWZN",
+      "title": "3D Websites, Admin Dashboards and AI Chatbots | WAWZN",
       "description": "Fast, mobile-first business websites written around your customers’ questions, ready for Google and AI search, and connected to WhatsApp and your CRM.",
-      "heading": "Business websites that bring enquiries.",
+      "heading": "3D websites with admin dashboards",
       "kicker": "Software & platforms",
-      "lead": "WAWZN designs and builds fast, mobile-first business websites for companies. Each site is written around the questions your customers ask, set up for Google and AI search from day one, and connected to WhatsApp, forms and your CRM so every enquiry reaches your team.",
-      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Businesses with an old website that brings no enquiries</li><li>New companies that need a credible first website</li><li>Service businesses that take bookings or quote requests</li><li>Teams that want to edit pages without calling a developer</li></ul>\n\n    <h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>Page structure and copy planned around your services</li><li>Custom design for phone, tablet and desktop</li><li>SEO setup: titles, structured data, sitemap and fast loading</li><li>WhatsApp, contact forms and CRM connected</li><li>Analytics and conversion tracking</li><li>Hosting, domain, SSL and handover training</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>How long does a business website take to build?</summary><p>It depends on the number of pages, whether your copy and photos are ready, and the features you need, such as bookings, payments or several languages. You get a clear timeline and scope after the first conversation, before any work starts.</p></details>\n      <details><summary>Will I be able to update the website myself?</summary><p>Yes. We can build on a content management system such as WordPress, or add a simple custom editor, so your team can change text, images and prices without code. We show you how during handover and stay available for larger changes.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/services/seo\">SEO Services</a></li><li><a href=\"/services/online-stores\">Online Stores &amp; E-commerce</a></li><li><a href=\"/services/ai-chatbots\">AI Chatbots</a></li><li><a href=\"/guides/business-automation-what-to-automate-first\">Business automation: what to automate first</a></li></ul>",
+      "lead": "Let customers explore your products in 3D, ask a chatbot questions and book a visit. Your team can update pages and manage enquiries from a private dashboard.",
+      "content": "<h2>Who it’s for</h2>\n    <ul class=\"doc-list\"><li>Businesses with an old website that brings no enquiries</li><li>New companies that need a credible first website</li><li>Service businesses that take bookings or quote requests</li><li>Teams that want to edit pages without calling a developer</li></ul>\n\n    <h2>Options for your website</h2><ul class=\"doc-list\"><li>Interactive 3D product views with a lightweight alternative for mobile devices</li><li>An admin dashboard for content, enquiries and bookings</li><li>An AI chatbot that answers product questions and hands complex requests to your team</li></ul><h2>What’s included</h2>\n    <ul class=\"doc-list\"><li>Page structure and copy planned around your services</li><li>Custom design for phone, tablet and desktop</li><li>SEO setup: titles, structured data, sitemap and fast loading</li><li>WhatsApp, contact forms and CRM connected</li><li>Analytics and conversion tracking</li><li>Hosting, domain, SSL and handover training</li></ul>\n\n    <h2>How the project runs</h2>\n    <ol class=\"doc-steps\"><li><strong>Understand</strong><span>We learn how your business really works and map the process.</span></li><li><strong>Build</strong><span>We design and build only what fits.</span></li><li><strong>Launch</strong><span>We connect your tools, test everything and go live.</span></li><li><strong>Grow</strong><span>We measure, support your team and keep improving.</span></li></ol>\n\n    <h2>Common questions</h2>\n    <div class=\"faq\">\n      <details><summary>How long does a business website take to build?</summary><p>It depends on the number of pages, whether your copy and photos are ready, and the features you need, such as bookings, payments or several languages. You get a clear timeline and scope after the first conversation, before any work starts.</p></details>\n      <details><summary>Will I be able to update the website myself?</summary><p>Yes. We can build on a content management system such as WordPress, or add a simple custom editor, so your team can change text, images and prices without code. We show you how during handover and stay available for larger changes.</p></details>\n    </div>\n\n    <h2>Related</h2>\n    <ul class=\"chips\"><li><a href=\"/services/seo\">SEO Services</a></li><li><a href=\"/services/online-stores\">Online Stores &amp; E-commerce</a></li><li><a href=\"/services/ai-chatbots\">AI Chatbots</a></li><li><a href=\"/guides/business-automation-what-to-automate-first\">Business automation: what to automate first</a></li></ul>",
       "section": "services"
     },
     {
@@ -194,17 +194,32 @@
   "groups": [
     {
       "id": "g-software",
-      "title": "Software &amp; platforms",
+      "title": "Websites &amp; custom SaaS",
       "items": [
+        {
+          "name": "3D scrolling websites",
+          "desc": "Interactive product views and scroll-driven 3D scenes.",
+          "url": "/contact?service=3D%20scrolling%20websites"
+        },
+        {
+          "name": "Websites with admin dashboards",
+          "desc": "Manage content, leads and bookings from one dashboard.",
+          "url": "/contact?service=Websites%20with%20admin%20dashboards"
+        },
+        {
+          "name": "Websites with AI chatbots",
+          "desc": "Answer visitor questions and route enquiries to your team.",
+          "url": "/contact?service=Websites%20with%20AI%20chatbots"
+        },
+        {
+          "name": "Custom SaaS",
+          "desc": "Build a subscription platform with user accounts, permissions and billing.",
+          "url": "/contact?service=Custom%20SaaS"
+        },
         {
           "name": "Websites",
           "desc": "Fast, modern business websites.",
           "url": "/services/websites"
-        },
-        {
-          "name": "3D scrolling websites",
-          "desc": "Motion and 3D that make you stand out.",
-          "url": "/contact?service=3D%20scrolling%20websites"
         },
         {
           "name": "Mobile apps",
@@ -301,6 +316,11 @@
           "name": "AI agents",
           "desc": "Digital workers for sales and support.",
           "url": "/services/ai-agents"
+        },
+        {
+          "name": "Accounting automation",
+          "desc": "Create invoices, track payments and flag mismatches for review.",
+          "url": "/contact?service=Accounting%20automation"
         },
         {
           "name": "WhatsApp automation",
@@ -432,8 +452,13 @@
     },
     {
       "id": "g-data",
-      "title": "Data, cloud &amp; support",
+      "title": "Data analytics &amp; IT support",
       "items": [
+        {
+          "name": "Data analytics",
+          "desc": "Connect sales, marketing and finance data to measure performance.",
+          "url": "/contact?service=Data%20analytics"
+        },
         {
           "name": "Dashboards",
           "desc": "Your numbers, clear and live.",

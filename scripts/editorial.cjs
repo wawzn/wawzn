@@ -111,7 +111,7 @@ const about = `
       <p class="mono ed-tag">Our principles</p>
       <h2>People decide.<br>Software follows.</h2>
       <div class="ed-blueprint">
-          <img src="/edition/media/blueprint.webp" loading="lazy" alt="A laptop, wireframes and stylus ready for a design review">
+          <div class="laptop-scroll"><div class="laptop-screen"><img src="/edition/media/blueprint.webp" loading="lazy" alt="A laptop, wireframes and stylus ready for a design review"></div><div class="laptop-base"></div></div>
         ${principle.map(([title, detail], i) => `
         <div class="ed-pointer">
           <span class="mono">${index(i)}</span>

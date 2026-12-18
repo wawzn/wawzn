@@ -231,3 +231,5 @@
     mask-composite:intersect
   }
 }
+
+.laptop-scroll{perspective:1400px;max-width:980px;margin:auto}.laptop-screen{transform-origin:50% 100%;transform:rotateX(18deg) scale(.98);will-change:transform;filter:drop-shadow(0 36px 45px rgba(0,0,0,.2))}.laptop-screen img{width:100%;height:min(72vh,760px);object-fit:cover;display:block;border-radius:18px}.laptop-base{height:20px;margin:0 -2%;background:linear-gradient(#eee,#aaa);border-radius:4px 4px 20px 20px}

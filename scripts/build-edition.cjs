@@ -88,10 +88,10 @@ const gallery=[
 const images = `<div class="mosaic">${gallery.map(([text,file,slug],i)=>`
   <a class="shot s${i}" href="/services/${slug}"><span>${pic(file)}</span><p>${text}${arrow}</p></a>`).join('')}</div>`
 const practices=[
-  ['Websites<br> &amp; apps','Give customers a place to browse, buy and book.'],
-  ['AI &amp; <br>automation','Reply to leads and keep the follow-up moving.'],
+  ['3D websites<br> &amp; SaaS','Manage your website, customer accounts and bookings from one dashboard.'],
+  ['AI &amp; <br>automation','AI agents and chatbots answer enquiries, follow up with leads and automate invoicing.'],
   ['Digital <br>marketing','Reach people searching for what you offer.'],
-  ['Data &amp; <br> support','Keep your systems running and see how they perform.']
+  ['Data<br> analytics','Track campaign results, sales and revenue in one place.']
 ]
 const map=`<section id="services" class="map light">
   <div class="shell">
@@ -100,19 +100,19 @@ const map=`<section id="services" class="map light">
     <div class="trace"><span class="mono">0${i+1}</span><i></i></div>
     <h3>${title}${arrow}</h3><p>${desc}</p></a>`).join('')}
   </div></section>`
-const tape=[['Web design','websites'],['AI agents','ai-agents'],['Mobile apps','mobile-apps'],['Automation','workflow-automation'],['Digital marketing','social-media'],['E-commerce','online-stores']]
+const tape=[['3D websites','/services/websites'],['Admin dashboards','/services#g-software'],['Digital marketing','/services#g-marketing'],['AI agents','/services/ai-agents'],['Data analytics','/services#g-data'],['Chatbots','/services/ai-chatbots'],['Custom SaaS','/contact?service=Custom%20SaaS'],['Accounting automation','/contact?service=Accounting%20automation']]
 const opening=`<section class="intro">
     <div class="shell">
       <div class="intro-copy">
-        <p class="mono eyebrow"><i></i>AI agents, automation &amp; IT solutions</p>
+        <p class="mono eyebrow"><i></i>3D websites, AI &amp; custom software</p>
         <h1>We connect<br><span>your business.</span></h1>
-        <p class="lead">We build websites, apps and AI agents that work together to reach customers and automate everyday tasks.</p>
+        <p class="lead">We build 3D websites with admin dashboards and AI chatbots, then connect your marketing, sales and accounting tools.</p>
         <div class="hero-actions">${pill('Start a project','/contact')}${pill('Explore services','#services',down)}</div>
       </div>
 
     </div>
 </section>
-<div class="tape" aria-label="Featured services"><div>${tape.map(([title,slug])=>`<a href="/services/${slug}"><span aria-hidden="true">✳</span>${title}</a>`).join('')}</div></div>`
+<div class="tape" aria-label="Featured services"><div>${tape.map(([title,slug])=>`<a href="${slug}"><span aria-hidden="true">✳</span>${title}</a>`).join('')}</div></div>`
 const work=`<section id="work" class="shell block gallery">
   <div class="section-line">${label('Selected services')}<a href="/services" class="textlink">All services ${arrow}</a></div>
   <h2 class="wide">Digital services</h2>${images}
@@ -153,13 +153,6 @@ const calc=`<section class="light" id="hours"><div class="shell block split">
   <a id="estimate" href="${wa}" class="pill">Discuss my estimate ${arrow}</a></div>
 </div></section>`
 const questions=`<section id="faq" class="block split shell"><div>${label('FAQ')}<h2>Common questions.</h2><a class="textlink" href="${wa}">Ask on WhatsApp ${arrow}</a></div><div class="faq">${faq.map(f=>`<details>${f}</details>`).join('')}</div></section>`
-const proof=`<section class="connections" id="tools">
-  <div class="signal-field" aria-hidden="true">
-    <canvas></canvas>
-    <svg viewBox="0 0 51 46" fill="currentColor">${monogram}</svg>
-  </div>
-  <div class="shell"><p class="mono">Connects with the tools you already use</p><ul>${['WhatsApp','Zoho CRM','Google Workspace','Microsoft 365','Excel'].map(t=>`<li>${t}</li>`).join('')}</ul></div>
-</section>`
 const audiences=`<div class="ed" id="who">${about.match(/<section class="ed-sectors shell">[\s\S]*?<\/section>/)[0].replace('Who we help.','Built for real businesses.')}</div>`
 const method=`<div class="milestones">
 ${[['Understand','We learn how your business works today and find the hours lost to manual work.'],['Build','We design and build what fits your team, from a website to an AI agent.'],['Launch','We connect your tools, test with your team and launch with your approval.'],['Grow','We measure results, support your team and improve the system each month.']].map(([name,detail],i)=>`<div><span class="mono">0${i+1}</span><h3>${name}</h3><p>${detail}</p></div>`).join('')}</div>`
@@ -211,7 +204,7 @@ const journal=`<section class="journal shell">
   <div class="story-rail">${[0,2,3,4].map(i=>story(i)).join('')}</div>
 </section>`
 
-page('/','WAWZN — AI agents, websites & automation','WAWZN connects web design, AI agents, business automation and digital marketing for businesses.',[opening,work,map,proof,interactive,approach,calc,audiences,why,news,questions].join('\n'),'editorial')
+page('/','WAWZN — 3D Websites, AI Agents & Custom SaaS','WAWZN builds 3D websites, admin dashboards, AI chatbots and custom SaaS, with digital marketing, data analytics and accounting automation.',[opening,work,map,interactive,approach,calc,audiences,why,news,questions].join('\n'),'editorial')
 page('/contact','Start a project — WAWZN','Tell WAWZN about your project by email or WhatsApp. Get a plan for your website, AI agent or automation.',contact(groups),'contact')
 page('/about','About WAWZN — Digital studio','Meet the studio connecting websites, AI agents and marketing for growing businesses.',about,'editorial')
 page('/how-we-work','How we work — WAWZN','How we plan, build, launch and improve digital projects with your team.',processPage,'editorial')

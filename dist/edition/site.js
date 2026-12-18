@@ -390,3 +390,7 @@ if(rail){
   rail.addEventListener('scroll',edges,{passive:true})
   new ResizeObserver(edges).observe(rail)
 }
+
+if(!reduce.matches && one(".laptop-screen")){
+addEventListener("scroll",()=>{const e=document.querySelector(".laptop-screen");if(!e)return;const r=e.getBoundingClientRect();let p=Math.min(1,Math.max(0,(innerHeight-r.top)/(innerHeight*.85)));let x=1-Math.pow(1-p,3);e.style.transform=`rotateX(${18-x*18}deg) scale(${.98+x*.02})`},{passive:true})
+}
