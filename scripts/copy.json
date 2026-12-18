@@ -538,14 +538,14 @@
       "title": "Every enquiry answered, every lead followed up.",
       "ticks": "<li>Replies to new leads in seconds, day and night</li><li>Sends follow-ups on time, every time</li><li>Drafts quotes from your own price list</li>",
       "url": "/services/ai-agents",
-      "feed": "<li class=\"f-in\"><small>WhatsApp · 21:42</small><p>Hi, do you have a slot tomorrow for a site visit?</p></li><li class=\"f-out\"><small>Sales agent</small><p>Yes! We have 11:00 or 4:00 tomorrow. Which suits you?</p></li><li class=\"f-ev\">Lead created in CRM</li><li class=\"f-ev\">Follow-up scheduled for 9:00 am</li><li class=\"f-ev\">Sales team notified</li>"
+      "feed": "<li class=\"f-in\"><small>WhatsApp · 21:42</small><p>Can I book a site visit tomorrow at 4 pm?</p></li><li class=\"f-out\"><small>Sales agent</small><p>Yes, your visit is booked for 4 pm tomorrow. I’ll send the location now.</p></li><li class=\"f-ev\">Calendar checked for availability</li><li class=\"f-ev\">4 pm reserved and saved in CRM</li><li class=\"f-ev\">Location sent to the customer</li>"
     },
     {
       "name": "Digital marketing agent",
       "title": "Every ad lead captured, every report done for you.",
       "ticks": "<li>Sends every ad lead straight to your CRM</li><li>Builds your weekly ads and SEO report</li><li>Alerts you before a budget runs out</li>",
       "url": "/services/google-ads",
-      "feed": "<li class=\"f-in\"><small>Google Ads · lead form</small><p>“Need a quote for an office fit-out, 2,000 sq ft.”</p></li><li class=\"f-out\"><small>Digital marketing agent</small><p>Thanks for reaching out! I’ve sent our fit-out brochure. Can our team call you today at 3 pm?</p></li><li class=\"f-ev\">Lead added to CRM with its ad source</li><li class=\"f-ev\">Weekly ads report updated</li><li class=\"f-ev\">Budget alert set at 80%</li>"
+      "feed": "<li class=\"f-in\"><small>Meta Ads · Instagram</small><p>Can I get a quote for a 2,000 sq ft office fit-out?</p></li><li class=\"f-out\"><small>Marketing agent</small><p>I’ve sent our brochure. Can our team call at 3 pm to discuss the space?</p></li><li class=\"f-ev\">Campaign source saved in CRM</li><li class=\"f-ev\">Brochure sent by email</li><li class=\"f-ev\">Sales team notified</li>"
     },
     {
       "name": "Social media agent",

@@ -633,3 +633,43 @@ body,.outro,.approach{background:var(--weave),#060606}
 .story:hover .guide-demo>div:last-child{transform:translate(2%,4%) rotate(6deg)}
 .story-art[data-cover="8"] .guide-demo>div:first-child{background:linear-gradient(115deg,#f0eff3,#aaa);color:#171616;box-shadow:-5px 5px #555,-10px 10px #343434}
 .story-art[data-cover="8"] .guide-demo>div:first-child :is(small,span){color:#333}
+
+.demo-player{display:block;width:100%;height:auto;border-radius:16px;margin:16px 0 4px;background:#101012;filter:none}
+.workflow .transcript summary{font-size:14px;color:#bbb;border-top:0}
+.workflow .transcript li{animation:none}
+.workflow .transcript[open]>summary:after{content:"−"}
+.workflow .transcript:not([open])>summary:after{content:"+"}
+.office .pause{bottom:auto}
+@media(min-width:741px){
+ .lab-grid:has(.workflow[open]) .office{position:sticky;top:calc(var(--nav) + 16px);align-self:start}
+}
+@media(prefers-reduced-motion:no-preference){
+ .intro .shell:before,.mast:before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .55s;
+  background:radial-gradient(ellipse 26% 35% at var(--light-x,50%) var(--light-y,50%),#dacbff14,transparent)
+ }
+ .intro .shell:before{z-index:-1}
+ .mast:before{top:auto;height:1px;background:radial-gradient(ellipse 15% 100% at var(--light-x,50%) 50%,#f4eaff,transparent)}
+ .intro:hover .shell:before,.mast:hover:before{opacity:1}
+ .intro .eyebrow i{animation:beacon 4s ease-in-out infinite alternate}
+ @keyframes beacon{to{box-shadow:0 0 14px 3px #ccabff8a}}
+ .pixel.lit span{background-image:linear-gradient(107deg,transparent 37%,#d9c4ff 48%,white 50%,transparent 63%),linear-gradient(178deg,#fff 12%,#666 88%);background-size:320% 100%,100% 100%;animation:word-light 2.6s ease both}
+ @keyframes word-light{from{background-position:100% 0,0 0}to{background-position:0 0,0 0}}
+ @media(hover:hover){
+  .pixel.lit:hover span{animation:none;background-size:100% 100%;background-image:radial-gradient(ellipse 18% 72% at var(--light-x,50%) var(--light-y,50%),#fff,#d7bdff 30%,transparent),linear-gradient(178deg,#fff 12%,#666 88%)}
+ }
+}
+
+/* A shallow keyboard deck extends toward the viewer from the screen hinge. */
+.screening{padding-bottom:clamp(56px,9vw,178px)}
+.screening .monitor{width:98%;perspective:none;transform:perspective(105vw) rotateY(var(--yaw,-12deg)) rotateZ(1.9deg);border-color:#555 #414141 #181818 #858585;background:#090909;box-shadow:-5px 1px 1px #383838,0 0 65px #ffffff10}
+.monitor:before,.monitor:after{display:none}
+.notebook-deck{pointer-events:none;position:absolute;top:100%;left:-.4%;width:100.6%;height:96%;border-radius:1% 1% 4% 4%;transform-origin:top;transform:perspective(90vw) rotateX(79deg) skewX(-4deg);background:linear-gradient(110deg,#696969,#d3d3d3 35%,#828282 85%,#b7b7b7);box-shadow:0 1.4vw #333,0 2.2vw #181818}
+.notebook-deck:before{content:"";position:absolute;inset:7% 7% 38%;background:repeating-linear-gradient(90deg,transparent 0 6.18%,#787878 6.18% 6.67%),repeating-linear-gradient(0deg,#171717 0 14.8%,#787878 14.8% 16.67%);border-radius:1.25%;border:3px solid #565656}
+.notebook-deck i{position:absolute;inset:65% 33% 4%;border:1px solid #666;border-radius:5%;background:#9993}
+.notebook-deck:after{content:"";position:absolute;inset:97% 40% 0;border-radius:10px;background:#424242}
+@media(max-width:740px){
+ .screening .monitor{width:87%;transform:perspective(260vw) rotateY(-6deg) rotateZ(1.2deg)}
+ .notebook-deck{transform:perspective(265vw) rotateX(79deg)}
+ .screening{padding-bottom:15vw}
+}

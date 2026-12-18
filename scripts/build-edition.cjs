@@ -78,12 +78,12 @@ ${html.includes('data-film')?mediaDialog:''}
 }
 save('favicon.svg',`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7 -9.5 65 65" fill="#09090b"><defs><linearGradient id="silver" x2="1" y2="1"><stop stop-color="#a6e4ff"/><stop offset=".38" stop-color="#fff"/><stop offset=".76" stop-color="#d4cefa"/><stop offset="1" stop-color="#ffe2be"/></linearGradient></defs><rect x="-7" y="-9.5" width="65" height="65" fill="url(#silver)" rx="14"/>${monogram}</svg>`)
 const gallery=[
- ['Web design','laptop','websites'],
- ['Analytics','/edition/media/desk-dashboard.jpg','dashboards'],
- ['AI sales agent','/edition/media/workstation.jpg','ai-agents'],
- ['AI chatbots','/edition/media/desk-chat.jpg','ai-chatbots'],
- ['Automation','/edition/media/desk-automation.jpg','workflow-automation'],
- ['Mobile stores','phone','online-stores']
+ ['3D web design','gallery-0','websites'],
+ ['Data analytics','gallery-1','dashboards'],
+ ['AI voice agents','gallery-2','ai-agents'],
+ ['AI chatbots','gallery-3','ai-chatbots'],
+ ['Workflow automation','gallery-4','workflow-automation'],
+ ['Mobile commerce','gallery-5','online-stores']
 ]
 const images = `<div class="mosaic">${gallery.map(([text,file,slug],i)=>`
   <a class="shot s${i}" href="/services/${slug}"><span>${pic(file)}</span><p>${text}${arrow}</p></a>`).join('')}</div>`
@@ -118,7 +118,7 @@ const work=`<section id="work" class="shell block gallery">
   <h2 class="wide">Digital services</h2>${images}
   <div class="screening" id="what">
   <div class="feature-copy"><h2>What we build</h2><p>Explore a 3D property website, request a viewing on mobile and see how an AI agent updates the calendar. A custom SaaS dashboard tracks subscriptions and billing.</p>${filmButton}</div>
-  <div class="monitor">
+  <div class="monitor"><div class="notebook-deck" aria-hidden="true"><i></i></div>
     <video class="teaser" muted playsinline loop preload="none" poster="/edition/media/reel.jpg" src="/edition/media/reel.mp4" aria-label="Silent preview of the WAWZN studio reel"></video>
     <button data-film aria-label="Open full studio reel"></button>
     <button class="pause" aria-label="Play preview"></button>
@@ -138,13 +138,15 @@ const interactive=`<section id="departments" class="lab shell block">
       <label class="selector">Choose a department<select id="agent">${demos.map((d,i)=>`<option value="${i}">${d.name.replace(/ agent$/,'')}</option>`).join('')}</select></label>
       <div id="agent-info" aria-live="polite"></div>
       <details class="workflow">
-        <summary>See example workflow</summary>
-        <div class="console"><div class="section-line"><span class="mono">Demo</span><button class="replay">Replay ${icon('M3 11a9 9 0 1 1 3 8M3 4v7h7')}</button></div>
-        <div class="log" aria-live="polite"></div></div>
+        <summary>Watch a 12-second demo</summary>
+        <video class="demo-player" muted controls playsinline preload="none" width="800" height="640"></video>
+        <details class="transcript"><summary>Read the workflow</summary>
+        <div class="console">
+        <div class="log"></div></div></details>
       </details>
     </div>
   </div>
-  ${demos.map(d=>`<template class="demo"><div><p>${d.title}</p><ul>${d.ticks}</ul><a class="textlink" href="${d.url}">Explore service ${arrow}</a></div><ol>${d.feed}</ol></template>`).join('')}
+  ${demos.map((d,i)=>`<template class="demo" data-film-src="/edition/media/demo-${i}.mp4"><div><p>${d.title}</p><ul>${d.ticks}</ul><a class="textlink" href="${d.url}">Explore service ${arrow}</a></div><ol>${d.feed}</ol></template>`).join('')}
 </section>`
 const calc=`<section class="light" id="hours"><div class="shell block split">
   <div class="feature-copy">${label('Automation calculator')}<h2>How much could you save?</h2><p>Estimate the monthly value of time you could free up by automating 70% of repetitive work. This example excludes implementation costs.</p></div>
@@ -208,7 +210,7 @@ function diagram(i){
 }
 function story(i,cover=i){
   const [topic,title,description]=summaries[i]
-  const visual=diagram(cover)||([5,6].includes(cover)?'':pic('journal-'+cover))
+  const visual=([11,12].includes(cover)?'':diagram(cover))||([5,6,11,12].includes(cover)?'':pic('journal-'+cover))
   return `<a href="/${guides[i].slug}" class="story"><div aria-hidden="true" class="story-art" data-cover="${cover}">${visual}</div><div class="story-body"><span class="mono">${topic}</span><h3>${title}</h3><p>${description}</p><span class="textlink">Read guide ${arrow}</span></div></a>`
 }
 const news=`<section id="blog"><div class="shell block news"><div class="section-line"><h2>Business guides</h2><a class="textlink" href="/guides">All guides ${arrow}</a></div><div class="journal-home">${story(4,9)}${story(7,11)}${story(8,12)}</div></div></section>`

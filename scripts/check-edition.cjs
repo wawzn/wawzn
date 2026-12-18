@@ -14,7 +14,7 @@ const images = new Map()
 const media = new Set()
 for (const [route, html] of pages) {
   assert.equal((html.match(/<h1\b/g) || []).length, 1, route + ' must have one heading')
-  for (const [,attr] of html.matchAll(/(?:href|src|poster)="([/#][^"]*)"/g)) {
+  for (const [,attr] of html.matchAll(/(?:href|src|poster|data-film-src)="([/#][^"]*)"/g)) {
     const url = new URL(attr, 'https://wawzn.com' + route)
     if (url.pathname.includes('.')) {
       const file = path.join(root, url.pathname)

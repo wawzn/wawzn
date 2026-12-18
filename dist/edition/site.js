@@ -116,18 +116,29 @@ if(one('#agent')){
     picker.value=button.dataset.desk
     demo()
   })
+  const flow=one('.workflow'),player=one('.demo-player')
+  function playWorkflow(){
+    if(!flow.open){player.pause();return}
+    if(!reduce.matches)player.play().catch(()=>{})
+  }
+  flow.addEventListener('toggle',playWorkflow)
   function demo(){
     const selected=Number(picker.value)
     const desk=[0,1,1,3,3,6,6,3,3,6,6,6,0][selected]
     one('.office').dataset.role=desk
     one('.office video').setAttribute('aria-label',picker.selectedOptions[0].textContent+' assistant at work')
     desks.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.desk===picker.value)))
-    const content=all('.demo')[picker.selectedIndex].content.cloneNode(true)
+    const template=all('.demo')[selected]
+    if(player.getAttribute('src')!==template.dataset.filmSrc){
+      player.src=template.dataset.filmSrc
+      player.setAttribute('aria-label',picker.selectedOptions[0].textContent+' workflow example')
+      playWorkflow()
+    }
+    const content=template.content.cloneNode(true)
     one('#agent-info').replaceChildren(content.firstElementChild)
     one('.log').replaceChildren(content.lastElementChild)
   }
   picker.onchange=demo
-  one('.replay').onclick=demo
   demo()
   const ranges=all('.sliders input')
   function calculate(){
@@ -145,9 +156,9 @@ if(one('#agent')){
 const search=one('.filters input')
 if(search){
   function filter(){
-    const value=search.value.toLowerCase().trim()
+    const words=search.value.toLowerCase().trim().split(/[^a-z0-9]+/).filter(Boolean)
     all('.directory-group').forEach(group=>{
-      all('.offering',group).forEach(row=>row.hidden=!row.textContent.toLowerCase().includes(value))
+      all('.offering',group).forEach(row=>row.hidden=!words.every(word=>row.textContent.toLowerCase().includes(word)))
       group.hidden=!one('.offering:not([hidden])',group)
     })
     one('.no-results').hidden=!!one('.directory-group:not([hidden])')
@@ -197,7 +208,7 @@ function compose(){
       shot.style.transform=p?'translate3d('+x+'vw,'+y+'px,'+z+'px) rotateY('+(compact?d*8*p:d*20*p)+'deg)':''
     })
     const m=monitor.getBoundingClientRect()
-    monitor.style.setProperty('--yaw',(-18+21*bound((h-m.top)/h))+'deg')
+    monitor.style.setProperty('--yaw',(-17+8*bound((h-m.top)/h))+'deg')
   }
   if(route){
     const box=route.getBoundingClientRect()
@@ -216,98 +227,6 @@ if(ribbon||route){
   compose()
 }
 
-// The five tool signals converge on a stack of projected WAWZN outlines.
-const field=one('.signal-field')
-if(field && window.Path2D){
-  const canvas=one('canvas',field),ctx=canvas.getContext('2d')
-  const mark=new Path2D(one('svg path',field).getAttribute('d'))
-  const hues=['#cbcbcb','#b2b2b2','#d4d4d4','#cccccc','#cccccc']
-  let active=false,frame=0
-  function drawField(){
-    frame=0
-    const {width:w,height:h,top}=field.getBoundingClientRect()
-    const d=Math.min(devicePixelRatio,2,2400/w)
-    if(canvas.width!==Math.round(w*d)||canvas.height!==Math.round(h*d)){
-      canvas.width=Math.round(w*d)
-      canvas.height=Math.round(h*d)
-    }
-    const p=reduce.matches ? .5 : Math.min(1,Math.max(0,(innerHeight-top)/(innerHeight+h)))
-    const a=(p-.5)*4.7, intensity=Math.sin(Math.PI*p)**4
-    const size=Math.min(h*.55,w*.32),s=size/51
-    ctx.setTransform(d,0,0,d,w*d/2,h*d/2)
-    ctx.clearRect(-w/2,-h/2,w,h)
-    ctx.globalCompositeOperation='lighter'
-    for(const side of [-1,1]){
-      ctx.save()
-      ctx.scale(side,1)
-      for(let i=0;i<5;i++){
-        const y=(i-2)*h*.128, color=hues[i]
-        const gradient=ctx.createLinearGradient(0,0,w/2,0)
-        gradient.addColorStop(0,'#fff0')
-        gradient.addColorStop(.26,'#fff')
-        gradient.addColorStop(.55,color)
-        gradient.addColorStop(1,color+'00')
-        ctx.strokeStyle=gradient
-        for(let j=-4;j<=4;j++){
-          ctx.beginPath()
-          ctx.moveTo(0,0)
-          ctx.bezierCurveTo(w*.19,0,w*.27,y*1.8+h*.08*Math.sin(i+6*p)+j*h*.01,w*.51,y*.6)
-          ctx.globalAlpha=j===0?.32+.4*intensity:.08
-          ctx.lineWidth=j===0?1.5:.7
-          ctx.stroke()
-          if(!j){
-            ctx.globalAlpha=.09*intensity
-            ctx.lineWidth=h*.045
-            ctx.stroke()
-            ctx.globalAlpha=.9
-            ctx.lineWidth=2
-            ctx.setLineDash([w*.014,w*.54])
-            ctx.lineDashOffset=w*(p*.75+i*.135)
-            ctx.stroke()
-            ctx.setLineDash([])
-          }
-        }
-      }
-      ctx.restore()
-    }
-    ctx.globalCompositeOperation='source-over'
-    ctx.globalAlpha=1
-    const halo=ctx.createRadialGradient(0,0,0,0,0,size*.96)
-    halo.addColorStop(0,'#090909')
-    halo.addColorStop(.43,'#090909eb')
-    halo.addColorStop(1,'#09090900')
-    ctx.fillStyle=halo
-    ctx.fillRect(-size,-size,2*size,2*size)
-    for(let i=18;i>=0;i--){
-      ctx.save()
-      const depth=(9-i)*s*(1.2+Math.abs(a)*.85)
-      ctx.translate(depth*Math.sin(a),-depth*.16)
-      ctx.transform(s*Math.cos(a),s*.18*Math.sin(a),0,s,0,0)
-      ctx.translate(-25.5,-23)
-      ctx.strokeStyle=i===0?'#fff':'#e4e4e4'
-      ctx.lineWidth=.32
-      ctx.globalAlpha=i===0?1:.16+i*.018
-      if(!i){
-        const silver=ctx.createLinearGradient(0,0,15,46)
-        silver.addColorStop(0,'#777')
-        silver.addColorStop(.25,'#fff')
-        silver.addColorStop(.49,'#a2a2a2')
-        silver.addColorStop(.8,'#fff')
-        silver.addColorStop(1,'#676767')
-        ctx.fillStyle=silver
-        ctx.fill(mark)
-      }
-      if(i)ctx.stroke(mark)
-      ctx.restore()
-    }
-    canvas.classList.add('ready')
-  }
-  function redraw(){if(active&&!frame)frame=requestAnimationFrame(drawField)}
-  new IntersectionObserver(([entry])=>{active=entry.isIntersecting;redraw()}).observe(field)
-  window.addEventListener('scroll',()=>{if(!reduce.matches)redraw()},{passive:true})
-  window.addEventListener('resize',redraw)
-  reduce.addEventListener('change',redraw)
-}
 // Draw dot screens at the card's current width, preserving image detail on high DPI phones.
 for(const art of all('.story-art')){
   if(one('.guide-demo',art))continue
@@ -338,6 +257,20 @@ for(const art of all('.story-art')){
         brush.beginPath();brush.arc(x,y,r,0,Math.PI*2);solid?brush.fill():brush.stroke()
       }
       switch(art.dataset.cover){
+        case '11':
+          // Two decisions from the same request
+          brush.lineWidth=3
+          brush.stroke(new Path2D('M-21 0H-10Q0 0 0 -12V-20Q0 -29 12 -29H25M-10 0Q0 0 0 12V20Q0 29 12 29H25'))
+          brush.beginPath();brush.roundRect(-59,-19,39,38,10);brush.stroke()
+          for(const x of [-49,-40,-31])circle(x,0,2.5,true)
+          circle(39,-29,15);circle(39,29,15)
+          brush.stroke(new Path2D('M39 -37V-29L45 -26M31 29L37 35L47 23'))
+          break
+        case '12':
+          brush.stroke(new Path2D('M-46 27V-31H-6L8 -17V27ZM-6 -31V-17H8M-35 -7H-6M-35 4H-18M-35 15H-22M-36 -41H-1L16 -24'))
+          brush.fill(new Path2D('M31 -36Q34 -12 54 -10Q34 -7 31 14Q28 -7 8 -10Q28 -12 31 -36'))
+          brush.stroke(new Path2D('M-10 33Q-5 15 10 16H41Q54 17 54 29Q54 41 40 41H4L-11 49Z'))
+          break
         case '6':
           brush.translate(-9,5)
           brush.stroke(new Path2D('M-37 38L-31 18A37 37 0 1 1 -15 32Z'))
@@ -390,3 +323,21 @@ if(rail){
 if(!reduce.matches && one(".laptop-screen")){
 addEventListener("scroll",()=>{const e=document.querySelector(".laptop-screen");if(!e)return;const r=e.getBoundingClientRect();let p=Math.min(1,Math.max(0,(innerHeight-r.top)/(innerHeight*.85)));let x=1-Math.pow(1-p,3);e.style.transform=`rotateX(${18-x*18}deg) scale(${.98+x*.02})`},{passive:true})
 }
+
+// Let the light follow a pointer without moving the text or intercepting taps.
+for(const surface of all('.intro,.pixel,.mast')){
+  let frame=0
+  surface.addEventListener('pointermove',event=>{
+    if(reduce.matches||event.pointerType==='touch'||frame)return
+    frame=requestAnimationFrame(()=>{
+      const bounds=surface.getBoundingClientRect()
+      surface.style.setProperty('--light-x',100*(event.clientX-bounds.left)/bounds.width+'%')
+      surface.style.setProperty('--light-y',100*(event.clientY-bounds.top)/bounds.height+'%')
+      frame=0
+    })
+  },{passive:true})
+}
+const signature=one('.pixel')
+if(signature)new IntersectionObserver(([entry])=>{
+  signature.classList.toggle('lit',entry.isIntersecting)
+},{threshold:.25}).observe(signature)
