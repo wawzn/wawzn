@@ -221,7 +221,7 @@ const field=one('.signal-field')
 if(field && window.Path2D){
   const canvas=one('canvas',field),ctx=canvas.getContext('2d')
   const mark=new Path2D(one('svg path',field).getAttribute('d'))
-  const hues=['#75dfff','#aaa1ff','#efbdff','#ffca88','#66f3d5']
+  const hues=['#cbcbcb','#b2b2b2','#d4d4d4','#cccccc','#cccccc']
   let active=false,frame=0
   function drawField(){
     frame=0
@@ -284,14 +284,14 @@ if(field && window.Path2D){
       ctx.translate(depth*Math.sin(a),-depth*.16)
       ctx.transform(s*Math.cos(a),s*.18*Math.sin(a),0,s,0,0)
       ctx.translate(-25.5,-23)
-      ctx.strokeStyle=i===0?'#fff':'#d6e3ff'
+      ctx.strokeStyle=i===0?'#fff':'#e4e4e4'
       ctx.lineWidth=.32
       ctx.globalAlpha=i===0?1:.16+i*.018
       if(!i){
         const silver=ctx.createLinearGradient(0,0,15,46)
         silver.addColorStop(0,'#777')
         silver.addColorStop(.25,'#fff')
-        silver.addColorStop(.49,'#9da1ae')
+        silver.addColorStop(.49,'#a2a2a2')
         silver.addColorStop(.8,'#fff')
         silver.addColorStop(1,'#676767')
         ctx.fillStyle=silver
@@ -362,7 +362,7 @@ for(const art of all('.story-art')){
       }
     }
     const pixels=brush.getImageData(0,0,cols,rows).data
-    ctx.scale(d,d);ctx.fillStyle='#e5e0ef';ctx.beginPath()
+    ctx.scale(d,d);ctx.fillStyle='#e4e4e4';ctx.beginPath()
     for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){
       const ink=1-pixels[(y*cols+x)*4]/255
       if(ink<.025)continue

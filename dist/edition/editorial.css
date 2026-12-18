@@ -38,9 +38,9 @@
 .ed-location span { color:white; text-shadow:0 1px 4px black }
 .studio-scene{position:absolute;left:50%;top:36%;transform:translate(-50%,-36%);width:max(100%,200cqh);aspect-ratio:2}
 .studio-scene img{width:100%;height:100%}
-.studio-flow{position:absolute;left:47.914%;top:50.169%;width:13.529%;overflow:visible;stroke:#e6caff;stroke-width:3;filter:drop-shadow(0 0 3px #bb73ff) drop-shadow(0 0 6px #9037ff)}
+.studio-flow{position:absolute;left:47.914%;top:50.169%;width:13.529%;overflow:visible;stroke:#d9d9d9;stroke-width:3;filter:drop-shadow(0 0 3px #9b9b9b) drop-shadow(0 0 6px #6c6c6c)}
 .studio-flow path{stroke-dasharray:15 125;stroke-dashoffset:16}
-.studio-flow rect{fill:#b172ff55;opacity:.45}
+.studio-flow rect{fill:#98989855;opacity:.45}
 @media(prefers-reduced-motion:no-preference){
   .studio-flow path{animation:flow-route 4.8s ease-in-out infinite}
   .studio-flow .inputs path+path{animation-delay:.32s}
@@ -225,7 +225,7 @@
   .ed-compare a span:nth-child(2) { display:none }
 }
 .ed-route:before{content:"";position:absolute;left:-1px;inset-block:0;background:#fff;width:1px;transform:scaleY(var(--read,0));transform-origin:top}
-.ed-route .visited .ed-route-marker:before{background:#e3ceff;box-shadow:0 0 18px 5px #ab70ff9e}
+.ed-route .visited .ed-route-marker:before{background:#dbdbdb;box-shadow:0 0 18px 5px #9595959e}
 .process-film{position:relative;min-height:clamp(560px,54vw,1040px);display:grid;align-items:center;isolation:isolate;background:var(--weave),#060606;overflow:hidden}
 .process-film video{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:54% center;mix-blend-mode:screen;mask-image:linear-gradient(transparent,black 13%,black 83%,transparent)}
 @media(min-width:741px) and (max-width:1050px){.process-film video{object-fit:contain}}
@@ -240,7 +240,6 @@
 .process-film h1+p{max-width:34ch;margin-bottom:22px}
 .process-film:before{display:none}
 }
-.process-film video{filter:none}
 @media(min-width:741px){
   .process-film video{
     mask-image:linear-gradient(transparent,black 13%,black 83%,transparent),linear-gradient(90deg,transparent 22%,#0002 40%,black 55%);

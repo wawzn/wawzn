@@ -122,7 +122,7 @@ function mobile(t){
   line(-126,152,126,152,'#aaa');
   type('Polished silver',-126,190,18,black,'left',400,-.01);
   circle(111,182,13,chrome(95,169,31,27));
-  round(t>1.52?'#533483':black,-126,211,252,57,32);
+  round(t>1.52?'#484848':black,-126,211,252,57,32);
   type(t>1.52?'Order placed':'Checkout',0,248,21,white,'center',600,-.035);
   c.restore();fill(black,-46,282,92,4);
   c.restore();
@@ -191,7 +191,7 @@ function automate(t){
       line(x+64,y,x+333,y,'#666',1);
       const s=smooth((t-.28-i*.38)/.39);
       line(x+64,y,x+64+269*s,y,white,3);
-      circle(x+64+269*s,y,8,'#cc9cff');
+      circle(x+64+269*s,y,8,'#b7b7b7');
     }
     c.save();c.translate(x,y);c.scale(.77+.23*q,.77+.23*q);
     circle(0,0,65,'#777');circle(0,0,64,q>.6?white:'#161616');
@@ -238,50 +238,50 @@ function draft(t){
   frame('WEBSITE DESIGN',1)
   const slide=ease(t*2.3)
   c.save();c.translate(0,(1-slide)*360)
-  round('#17161b',103,114,1074,505,24,'#666')
-  for(let i=0;i<3;i++)circle(142+i*18,144,5,'#bab4c8')
-  line(103,172,1177,172,'#49464f')
+  round('#171717',103,114,1074,505,24,'#666')
+  for(let i=0;i<3;i++)circle(142+i*18,144,5,'#b9b9b9')
+  line(103,172,1177,172,'#484848')
   const q=smooth((t-.36)/1.1)
   type('Wear the',159,326,91,white)
   type('wave.',159,410,91,white)
-  round('#d8c3ff',159,471,213,60,32)
+  round('#d2d2d2',159,471,213,60,32)
   type('Add to bag',265,511,25,black,'center')
-  round('#212127',646,197,501,392,9,'#79777f')
+  round('#222222',646,197,501,392,9,'#797979')
   line(646,197,1147,589,'#666');line(646,589,1147,197,'#666')
   if(q>0){
     c.save();clip(646,197,501*q,392)
     photo('portrait',646,197,501,392,.5,.4)
     c.restore()
   }
-  line(646+501*q,197,646+501*q,589,'#ccafff',3)
+  line(646+501*q,197,646+501*q,589,'#c3c3c3',3)
   cursor(646+501*q,365+42*q,.9)
   c.restore()
 }
 function platform(t,billing){
-  fill('#09090b');grid(true)
-  const violet='#d3b7ff'
+  fill('#090909');grid(true)
+  const silver='#c9c9c9'
   frame(billing?'ACCOUNTING AUTOMATION':'CUSTOM SaaS',billing?9:8)
   const progress=smooth((t-.16)/1.15)
   c.save();c.translate(0,160*(1-ease(2.6*t)))
-  round('#19181e',70,106,1140,528,25,'#53505a')
+  round('#191919',70,106,1140,528,25,'#525252')
   type(billing?'Billing':'Subscription analytics',117,194,54)
-  micro('WORKSPACE   /   DEMO',1162,183,'#bab4c4','right',18)
-  line(117,229,1163,229,'#524b59')
+  micro('WORKSPACE   /   DEMO',1162,183,'#b8b8b8','right',18)
+  line(117,229,1163,229,'#4f4f4f')
   if(!billing){
-    type('Active users',119,319,35,'#c8c4cd')
+    type('Active users',119,319,35,'#c6c6c6')
     type(String(Math.round(840+416*progress)),111,452,118)
-    type('Monthly plan',121,552,30,violet)
+    type('Monthly plan',121,552,30,silver)
     for(let i=0;i<12;i++){
       const h=12+ease((t-i*.075)*1.45)*[54,70,123,101,88,154,190,181,218,206,262,292][i]
-      round(i===11?violet:'#eeedf1',538+i*52,566-h,36,h,7)
+      round(i===11?silver:'#eeeeee',538+i*52,566-h,36,h,7)
     }
   }else{
     for(let i=0;i<3;i++){
       const y=280+i*108,done=t>.28+i*.41
-      round(done?'#332944':'#222126',112,y,1056,80,13)
+      round(done?'#303030':'#222222',112,y,1056,80,13)
       type('INV–0'+(318+i),139,y+51,28,white)
       type(['Subscription','Installation','Support plan'][i],385,y+51,29,white,'left',400)
-      type(done?['Invoice sent','Payment matched','Reminder sent'][i]:'Queued',1126,y+51,29,done?violet:'#98949f','right')
+      type(done?['Invoice sent','Payment matched','Reminder sent'][i]:'Queued',1126,y+51,29,done?silver:'#979797','right')
     }
   }
   c.restore()
@@ -289,15 +289,15 @@ function platform(t,billing){
 function signature(t){
   fill(black)
   c.save();c.translate(640,360);c.rotate(-.055+.03*t)
-  round('#121115',-524,-174,1048,348,10,'#ddd')
+  round('#121212',-524,-174,1048,348,10,'#ddd')
   type('WAWZN',-451,53,176,white)
-  arrow(377,0,'#d7c1ff',4+ease(t)*.7)
+  arrow(377,0,'#d0d0d0',4+ease(t)*.7)
   c.restore()
-  micro('WAWZN.COM',640,641,'#d7c1ff','center',25)
+  micro('WAWZN.COM',640,641,'#d0d0d0','center',25)
 }
 const grain=createCanvas(256,256),gc=grain.getContext('2d')
 for(let i=0;i<65536;i++){
-  gc.fillStyle='rgba(255,255,255,'+(.055*Math.random())+')'
+  gc.fillStyle='rgba(255,255,255,'+(.018*Math.random())+')'
   gc.fillRect(i%256,Math.floor(i/256),1,1)
 }
 const noise=c.createPattern(grain,'repeat')
@@ -305,7 +305,7 @@ const scenes=[draft,store,mobile,voice,chat,automate,crm,t=>platform(t,false),t=
 function render(f){
   const local=f%48;
   c.save();scenes[Math.floor(f/48)](local/FPS);c.restore();
-  c.save();c.translate(-(f*71%256),-(f*47%256));fill(noise,0,0,W+256,H+256);c.restore();
+  fill(noise);
 }
 
 // 120 BPM. Kick, a muted bass ostinato, hats, chord stabs and delayed chimes.
@@ -365,7 +365,7 @@ async function main(){
   try{
     const ff=spawn(require('@ffmpeg-installer/ffmpeg').path,[
       '-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgba','-s','1280x720','-r','24','-i','-',
-      '-f','s16le','-ar','44100','-ac','1','-i',raw,'-c:v','libx264','-preset','veryfast','-crf','19',
+      '-f','s16le','-ar','44100','-ac','1','-i',raw,'-c:v','libx264','-preset','veryfast','-crf','22',
       '-threads','4','-pix_fmt','yuv420p','-movflags','+faststart','-c:a','aac','-b:a','112k',dir+'/reel.mp4'
     ],{stdio:['pipe','inherit','inherit']});
     const done=once(ff,'close');
