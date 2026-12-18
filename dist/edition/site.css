@@ -617,3 +617,4 @@ body,.outro,.approach{background:var(--weave),#060606}
 .offering:is(:hover,:focus-visible) svg,.outro .textlink:hover svg,.faq details[open] summary{color:#d2b4ff}
 .light .faq details[open] summary{color:#6533a2}
 .planning-scene path{stroke:#e1caff;color:#ad72ff}
+.monitor .teaser,.cinema video{filter:none}

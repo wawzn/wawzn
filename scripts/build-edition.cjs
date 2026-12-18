@@ -19,7 +19,7 @@ const pic=(file,alt='',lazy=true)=>`<img ${lazy?'loading="lazy"':''} decoding="a
 const pill=(text,url,end=arrow)=>`<a class="pill" href="${url}">${text}${end}</a>`
 const label=(text)=>`<p class="mono tag">${text}</p>`
 const filmButton=`<button class="watch" data-film><span>${play}</span>Play showreel</button>`
-const mediaDialog=`<dialog class="cinema" aria-label="WAWZN studio showreel"><div><p class="mono">WAWZN / Studio reel</p><button aria-label="Close film">${icon('M4 4l16 16M4 20 20 4')}</button></div><video controls playsinline preload="none" poster="/edition/media/reel.jpg" src="/edition/media/reel.mp4" aria-label="Studio film featuring a concept store, a booking agent and a customer dashboard. Instrumental music."></video></dialog>`
+const mediaDialog=`<dialog class="cinema" aria-label="WAWZN studio showreel"><div><p class="mono">WAWZN / Studio reel</p><button aria-label="Close film">${icon('M4 4l16 16M4 20 20 4')}</button></div><video controls playsinline preload="none" poster="/edition/media/reel.jpg" src="/edition/media/reel.mp4" aria-label="Concept demos of website and app development, AI booking, custom SaaS analytics and automated invoicing. Instrumental music."></video></dialog>`
 const nav=[['Home','/'],['About','/about'],['Services','/services'],['How we work','/how-we-work'],['Guides','/guides']]
 function header(route){
   return `<a class="skip" href="#main">Skip to content</a>
@@ -117,7 +117,7 @@ const work=`<section id="work" class="shell block gallery">
   <div class="section-line">${label('Selected services')}<a href="/services" class="textlink">All services ${arrow}</a></div>
   <h2 class="wide">Digital services</h2>${images}
   <div class="screening" id="what">
-  <div class="feature-copy"><h2>From enquiry to booking</h2><p>See how a website, an AI assistant and a sales dashboard work together to handle a customer request.</p>${filmButton}</div>
+  <div class="feature-copy"><h2>What we build</h2><p>Watch a storefront take shape on web and mobile, an AI agent book a visit and a custom SaaS platform track subscriptions and billing.</p>${filmButton}</div>
   <div class="monitor">
     <video class="teaser" muted playsinline loop preload="none" poster="/edition/media/reel.jpg" src="/edition/media/reel.mp4" aria-label="Silent preview of the WAWZN studio reel"></video>
     <button data-film aria-label="Open full studio reel"></button>
