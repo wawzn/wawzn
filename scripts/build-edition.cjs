@@ -117,7 +117,7 @@ const work=`<section id="work" class="shell block gallery">
   <div class="section-line">${label('Selected services')}<a href="/services" class="textlink">All services ${arrow}</a></div>
   <h2 class="wide">Digital services</h2>${images}
   <div class="screening" id="what">
-  <div class="feature-copy">${label('Studio reel / 00:20')}<h2>From enquiry to booking</h2><p>See how a website, an AI assistant and a sales dashboard work together to handle a customer request.</p>${filmButton}</div>
+  <div class="feature-copy"><h2>From enquiry to booking</h2><p>See how a website, an AI assistant and a sales dashboard work together to handle a customer request.</p>${filmButton}</div>
   <div class="monitor">
     <video class="teaser" muted playsinline loop preload="none" poster="/edition/media/reel.jpg" src="/edition/media/reel.mp4" aria-label="Silent preview of the WAWZN studio reel"></video>
     <button data-film aria-label="Open full studio reel"></button>
