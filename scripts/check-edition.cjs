@@ -32,3 +32,26 @@ for (const [route, html] of pages) {
   }
 }
 console.log('Verified ' + pages.size + ' pages, ' + images.size + ' distinct images and ' + media.size + ' local files.')
+
+const origin='https://www.wawzn.com'
+const read=name=>fs.readFileSync(path.join(root,name),'utf8')
+const sitemap=read('sitemap.xml')
+const llms=read('llms.txt')
+const urls=Array.from(sitemap.matchAll(/<loc>([^<]+)<\/loc>/g),match=>match[1])
+assert.deepEqual(urls.sort(),routes.map(r=>origin+r).sort())
+assert(read('robots.txt').includes('Sitemap: '+origin+'/sitemap.xml'))
+const titles=new Set()
+for(const [route,html] of pages){
+  const url=origin+route
+  assert(html.includes('<link rel="canonical" href="'+url+'">'),url)
+  assert(llms.includes(']('+url+')'),url)
+  const title=html.match(/<title>(.+?)<\/title>/)[1]
+  assert(!titles.has(title),title)
+  titles.add(title)
+  const graph=JSON.parse(html.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1])['@graph']
+  assert(graph.some(entry=>entry.url===url && entry['@id']===url+'#page'),url)
+  if(route!=='/')assert(graph.some(entry=>entry['@type']==='BreadcrumbList'),url)
+  if(route.startsWith('/guides/'))assert(graph.some(entry=>entry['@type']==='Article'),url)
+  if(route.startsWith('/services/'))assert(graph.some(entry=>entry['@type']==='Service'),url)
+}
+console.log('Verified canonical URLs, sitemap, discovery links and structured data.')

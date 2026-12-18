@@ -57,10 +57,10 @@ addEventListener('resize',scheduleUpdate)
 addEventListener('load',scheduleUpdate)
 scrollEffects()
 
-if(one('.intro,.process-film')){
+if(one('.intro,.process-film,.studio-walk')){
   const cinema=one('.cinema')
   const film=cinema?.querySelector('video')
-  const previews=all('.teaser,.office video,.process-film video')
+  const previews=all('.teaser,.office video,.process-film video,.studio-walk video')
   function sync(video){
     const permitted=video.dataset.requested || (!reduce.matches && !navigator.connection?.saveData)
     if(video.dataset.visible && !cinema?.open && !document.hidden && !video.dataset.paused && permitted){
@@ -72,7 +72,7 @@ if(one('.intro,.process-film')){
     sync(e.target)
   }),{threshold:[0,.12]})
   for(const video of previews){
-    const area=video.closest('.monitor,.office,.process-film')
+    const area=video.closest('.monitor,.office,.process-film,.studio-walk')
     const button=one('.pause',area)
     function playback(){
       button.classList.toggle('playing',!video.paused)
@@ -111,11 +111,28 @@ if(one('.intro,.process-film')){
 }
 if(one('#agent')){
   const picker=one('#agent')
-  const desks=all('[data-desk]')
-  desks.forEach(button=>button.onclick=()=>{
-    picker.value=button.dataset.desk
-    demo()
-  })
+  const tour=one('.voice-tour')
+  const teamVideo=one('.agent-view video')
+  const clips=all('template[data-voice]')
+  const toggle=one('.tour-toggle',tour)
+  const caption=one('.tour-caption',tour)
+  function captionTour(){
+    const index=Math.min(clips.length-1,Math.floor(teamVideo.currentTime/6.5))
+    const line=clips[index].content.textContent
+    if(caption.textContent!==line)caption.textContent=line
+  }
+  captionTour()
+  teamVideo.addEventListener('timeupdate',captionTour)
+  toggle.onclick=()=>{
+    teamVideo.muted=!teamVideo.muted
+    if(!teamVideo.muted){
+      teamVideo.currentTime=0
+      teamVideo.dataset.paused=''
+      teamVideo.dataset.requested='yes'
+      teamVideo.play().catch(()=>{teamVideo.muted=true;toggle.textContent='Sound on'})
+    }
+    toggle.textContent=teamVideo.muted?'Sound on':'Mute'
+  }
   const flow=one('.workflow'),player=one('.demo-player')
   function playWorkflow(){
     if(!flow.open){player.pause();return}
@@ -124,10 +141,6 @@ if(one('#agent')){
   flow.addEventListener('toggle',playWorkflow)
   function demo(){
     const selected=Number(picker.value)
-    const desk=[0,1,1,3,3,6,6,3,3,6,6,6,0][selected]
-    one('.office').dataset.role=desk
-    one('.office video').setAttribute('aria-label',picker.selectedOptions[0].textContent+' assistant at work')
-    desks.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.desk===picker.value)))
     const template=all('.demo')[selected]
     if(player.getAttribute('src')!==template.dataset.filmSrc){
       player.src=template.dataset.filmSrc
@@ -229,7 +242,7 @@ if(ribbon||route){
 
 // Draw dot screens at the card's current width, preserving image detail on high DPI phones.
 for(const art of all('.story-art')){
-  if(one('.guide-demo',art))continue
+  if(one('.guide-demo,.guide-cover',art))continue
   const img=one('img',art)
   const canvas=document.createElement('canvas')
   const ctx=canvas.getContext('2d')
@@ -320,9 +333,6 @@ if(rail){
   new ResizeObserver(edges).observe(rail)
 }
 
-if(!reduce.matches && one(".laptop-screen")){
-addEventListener("scroll",()=>{const e=document.querySelector(".laptop-screen");if(!e)return;const r=e.getBoundingClientRect();let p=Math.min(1,Math.max(0,(innerHeight-r.top)/(innerHeight*.85)));let x=1-Math.pow(1-p,3);e.style.transform=`rotateX(${18-x*18}deg) scale(${.98+x*.02})`},{passive:true})
-}
 
 // Let the light follow a pointer without moving the text or intercepting taps.
 for(const surface of all('.intro,.pixel,.mast')){
@@ -341,3 +351,31 @@ const signature=one('.pixel')
 if(signature)new IntersectionObserver(([entry])=>{
   signature.classList.toggle('lit',entry.isIntersecting)
 },{threshold:.25}).observe(signature)
+
+if(matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce.matches){
+  const light=document.createElement('div')
+  light.className='weave-light'
+  light.setAttribute('aria-hidden','true')
+  document.body.prepend(light)
+  let frame=0
+  document.addEventListener('pointermove',event=>{
+    if(event.pointerType==='touch'||frame)return
+    frame=requestAnimationFrame(()=>{
+      const rect=document.body.getBoundingClientRect()
+      const x=Math.round(event.clientX)-72
+      const y=Math.round(event.clientY)-72
+      light.style.transform='translate('+x+'px,'+y+'px)'
+      light.style.backgroundPosition=(rect.left+rect.width/2-x-9)%18+'px '+(rect.top+rect.height/2-y-9)%18+'px'
+      light.classList.add('active')
+      frame=0
+    })
+  },{passive:true})
+  function fadeLight(){
+    cancelAnimationFrame(frame)
+    frame=0
+    light.classList.remove('active')
+  }
+  document.addEventListener('pointerleave',fadeLight)
+  window.addEventListener('scroll',fadeLight,{passive:true})
+  window.addEventListener('blur',fadeLight)
+}

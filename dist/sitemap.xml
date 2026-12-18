@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://wawzn.com/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority><image:image><image:loc>https://wawzn.com/img/work/team-meeting.jpg</image:loc></image:image><image:image><image:loc>https://wawzn.com/img/work/clinic-reception.jpg</image:loc></image:image><image:image><image:loc>https://wawzn.com/img/work/whatsapp-reply.jpg</image:loc></image:image><image:image><image:loc>https://wawzn.com/img/work/owner-on-the-go.jpg</image:loc></image:image><image:image><image:loc>https://wawzn.com/img/work/property-handover.jpg</image:loc></image:image></url>
-  <url><loc>https://wawzn.com/services</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
-  <url><loc>https://wawzn.com/about</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://wawzn.com/how-we-work</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://wawzn.com/contact</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://wawzn.com/guides</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://wawzn.com/services/websites</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://wawzn.com/services/mobile-apps</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://wawzn.com/services/crm-systems</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://wawzn.com/services/online-stores</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://wawzn.com/services/ai-chatbots</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://wawzn.com/services/ai-agents</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://wawzn.com/services/whatsapp-automation</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://wawzn.com/services/workflow-automation</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://wawzn.com/services/seo</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://wawzn.com/services/google-ads</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://wawzn.com/services/social-media</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://wawzn.com/services/dashboards</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://wawzn.com/guides/business-automation-what-to-automate-first</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-  <url><loc>https://wawzn.com/guides/whatsapp-chatbot-for-business</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-  <url><loc>https://wawzn.com/guides/seo-aeo-geo-llmo</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://wawzn.com/guides/what-is-a-crm</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-  <url><loc>https://wawzn.com/guides/n8n-vs-zapier</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-  <url><loc>https://wawzn.com/guides/google-ads-vs-meta-ads</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-  <url><loc>https://wawzn.com/guides/automate-invoicing-uae</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.wawzn.com/</loc><image:image><image:loc>https://www.wawzn.com/edition/media/laptop.webp</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/desk-dashboard.jpg</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/workstation.jpg</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/desk-chat.jpg</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/desk-automation.jpg</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/phone.webp</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/reel.jpg</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/hands.webp</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/team-tour.jpg</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/partners.webp</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/journal-9.webp</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/contact</loc></url>
+  <url><loc>https://www.wawzn.com/about</loc><image:image><image:loc>https://www.wawzn.com/edition/media/team-studio.webp</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/studio-walk.jpg</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/wawzn-preview.jpg</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/how-we-work</loc><image:image><image:loc>https://www.wawzn.com/edition/media/turn.jpg</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/services</loc><image:image><image:loc>https://www.wawzn.com/edition/media/category-0.webp</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/category-1.webp</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/category-2.webp</image:loc></image:image><image:image><image:loc>https://www.wawzn.com/edition/media/category-3.webp</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/guides</loc></url>
+  <url><loc>https://www.wawzn.com/services/ai-agents</loc><image:image><image:loc>https://www.wawzn.com/edition/media/assistant.webp</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/services/ai-chatbots</loc><image:image><image:loc>https://www.wawzn.com/edition/media/service-ai-chatbots.webp</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/services/crm-systems</loc><image:image><image:loc>https://www.wawzn.com/edition/media/desk-crm.jpg</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/services/dashboards</loc><image:image><image:loc>https://www.wawzn.com/edition/media/pipeline.png</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/services/google-ads</loc><image:image><image:loc>https://www.wawzn.com/edition/media/service-google-ads.webp</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/services/mobile-apps</loc><image:image><image:loc>https://www.wawzn.com/edition/media/service-mobile-apps.webp</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/services/online-stores</loc><image:image><image:loc>https://www.wawzn.com/edition/media/service-online-stores.webp</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/services/seo</loc><image:image><image:loc>https://www.wawzn.com/edition/media/desk-seo.jpg</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/services/social-media</loc><image:image><image:loc>https://www.wawzn.com/edition/media/service-social-media.webp</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/services/websites</loc><image:image><image:loc>https://www.wawzn.com/edition/media/service-websites.webp</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/services/whatsapp-automation</loc><image:image><image:loc>https://www.wawzn.com/edition/media/service-whatsapp-automation.webp</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/services/workflow-automation</loc><image:image><image:loc>https://www.wawzn.com/edition/media/calendar.png</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/guides/automate-invoicing-uae</loc><image:image><image:loc>https://www.wawzn.com/edition/media/guide-automate-invoicing-uae.webp</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/guides/business-automation-what-to-automate-first</loc><image:image><image:loc>https://www.wawzn.com/edition/media/guide-business-automation-what-to-automate-first.webp</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/guides/google-ads-vs-meta-ads</loc></url>
+  <url><loc>https://www.wawzn.com/guides/n8n-vs-zapier</loc></url>
+  <url><loc>https://www.wawzn.com/guides/seo-aeo-geo-llmo</loc></url>
+  <url><loc>https://www.wawzn.com/guides/what-is-a-crm</loc><image:image><image:loc>https://www.wawzn.com/edition/media/guide-what-is-a-crm.webp</image:loc></image:image></url>
+  <url><loc>https://www.wawzn.com/guides/whatsapp-chatbot-for-business</loc><image:image><image:loc>https://www.wawzn.com/edition/media/guide-whatsapp-chatbot-for-business.webp</image:loc></image:image></url>
   <url><loc>https://www.wawzn.com/guides/ai-agents-vs-workflows</loc></url>
   <url><loc>https://www.wawzn.com/guides/rag-for-business</loc></url>
 </urlset>

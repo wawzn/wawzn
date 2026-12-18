@@ -97,7 +97,6 @@ html:has(.cinema[open]),html:has(.toggle[aria-expanded=true]){overflow:hidden}
 .monitor video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:.8vw}
 .monitor [data-film]{position:absolute;inset:2%;cursor:zoom-in}
 .monitor:before{content:"";position:absolute;top:100%;left:-9%;width:118%;height:5%;background:linear-gradient(#fff,#aaa 25%,#555 45%,#191919);border-radius:1px 1px 9% 9% / 1px 1px 100% 100%}
-.monitor:after{content:"";position:absolute;top:100%;left:40%;width:20%;height:1.75%;background:linear-gradient(#666,#aaa);border-radius:0 0 10px 10px}
 .pause{position:absolute;right:4%;bottom:8%;background:#111a;color:white;width:36px;height:36px}
 .pause:before{content:"";border:5px solid transparent;border-left:8px solid currentColor;translate:3px}
 .pause.playing:before{width:8px;height:11px;translate:none;border:solid currentColor;border-width:0 3px}
@@ -484,14 +483,12 @@ body,.outro,.approach{background:var(--weave),#060606}
 .article-top img[src*="assistant"]{mix-blend-mode:screen}
 .news{border-top:1px solid var(--rule)}
 
-.office{display:grid;grid-template-columns:repeat(4,1fr);gap:0;mix-blend-mode:normal;--x:4.6%;--y:11.8%}
-.office[data-role="1"],.office[data-role="6"]{--x:51.6%}
-.office[data-role="3"],.office[data-role="6"]{--y:51.7%}
-.agent-view{position:relative;grid-column:1/-1;aspect-ratio:1.20;overflow:hidden;border-radius:5% / 6%;background:#131313;box-shadow:0 1px 0 #fff4}
-.agent-view video{position:absolute;width:229%;height:auto;max-width:none;transform:translate(calc(-1 * var(--x)),calc(-1 * var(--y)))}
-.office [data-desk]{padding:19px 0;border-bottom:1px solid #555;color:#aaa;font-size:clamp(12px,1.1vw,18px)}
-.office [data-desk]:is([aria-pressed=true],:hover,:focus-visible){color:white;border-color:white}
-.office [data-desk][aria-pressed=true]{box-shadow:0 1px white}
+.office{mix-blend-mode:normal;max-width:580px}
+.agent-view video{width:100%;height:auto;display:block}
+.voice-tour{display:flex;align-items:center;gap:16px;margin-top:16px;min-height:66px}
+.tour-toggle{flex:none;border:1px solid #ffffff45;border-radius:24px;padding:11px 16px;font-size:14px;color:#eee}
+.tour-toggle:hover{border-color:#bbb}
+.tour-caption{font-size:clamp(13px,1vw,16px);color:#ccc;line-height:1.35}
 .office .pause{top:4%;right:4%;z-index:2}
 
 .intro{position:relative;isolation:isolate;overflow:clip;background:radial-gradient(ellipse at 50% 38%,#ffffff0d,transparent 67%);text-align:center}
@@ -499,7 +496,7 @@ body,.outro,.approach{background:var(--weave),#060606}
   content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
   background:radial-gradient(ellipse 53% 94% at 50% 106%,
     transparent 68%,#649aff0f 86%,#79dfff40 91%,#a8ecff85 91.3%,#809aff38 91.8%,
-    #b696ff60 94%,#e1ccffa6 94.4%,#926bff44 95%,#ff8ac352 97%,#ffe5b994 97.3%,#f695d22b 98%,transparent 114%);
+    #bed3d84a 94%,#d7e0e589 94.4%,#9da7aa37 95%,#d2aa7740 97%,#ffe5b979 97.3%,#f6c59320 98%,transparent 114%);
   mask-image:linear-gradient(90deg,#000,transparent 23%,transparent 77%,#000);
   opacity:.52
 }
@@ -646,24 +643,24 @@ body,.outro,.approach{background:var(--weave),#060606}
 @media(prefers-reduced-motion:no-preference){
  .intro .shell:before,.mast:before{
   content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .55s;
-  background:radial-gradient(ellipse 26% 35% at var(--light-x,50%) var(--light-y,50%),#dacbff14,transparent)
+  background:radial-gradient(ellipse 26% 35% at var(--light-x,50%) var(--light-y,50%),#cbdedf10,transparent)
  }
  .intro .shell:before{z-index:-1}
- .mast:before{top:auto;height:1px;background:radial-gradient(ellipse 15% 100% at var(--light-x,50%) 50%,#f4eaff,transparent)}
+ .mast:before{top:auto;height:1px;background:radial-gradient(ellipse 15% 100% at var(--light-x,50%) 50%,#e0eeee,transparent)}
  .intro:hover .shell:before,.mast:hover:before{opacity:1}
  .intro .eyebrow i{animation:beacon 4s ease-in-out infinite alternate}
- @keyframes beacon{to{box-shadow:0 0 14px 3px #ccabff8a}}
- .pixel.lit span{background-image:linear-gradient(107deg,transparent 37%,#d9c4ff 48%,white 50%,transparent 63%),linear-gradient(178deg,#fff 12%,#666 88%);background-size:320% 100%,100% 100%;animation:word-light 2.6s ease both}
+ @keyframes beacon{to{box-shadow:0 0 14px 3px #c5dce280}}
+ .pixel.lit span{background-image:linear-gradient(107deg,transparent 37%,#e6eeef 48%,white 50%,transparent 63%),linear-gradient(178deg,#fff 12%,#666 88%);background-size:320% 100%,100% 100%;animation:word-light 2.6s ease both}
  @keyframes word-light{from{background-position:100% 0,0 0}to{background-position:0 0,0 0}}
  @media(hover:hover){
-  .pixel.lit:hover span{animation:none;background-size:100% 100%;background-image:radial-gradient(ellipse 18% 72% at var(--light-x,50%) var(--light-y,50%),#fff,#d7bdff 30%,transparent),linear-gradient(178deg,#fff 12%,#666 88%)}
+  .pixel.lit:hover span{animation:none;background-size:100% 100%;background-image:radial-gradient(ellipse 10% 48% at var(--light-x,50%) var(--light-y,50%),#93e5ec70,#f2efe443 40%,#f4bb7040 65%,transparent),linear-gradient(178deg,#fff 12%,#666 88%)}
  }
 }
 
 /* A shallow keyboard deck extends toward the viewer from the screen hinge. */
 .screening{padding-bottom:clamp(56px,9vw,178px)}
 .screening .monitor{width:98%;perspective:none;transform:perspective(105vw) rotateY(var(--yaw,-12deg)) rotateZ(1.9deg);border-color:#555 #414141 #181818 #858585;background:#090909;box-shadow:-5px 1px 1px #383838,0 0 65px #ffffff10}
-.monitor:before,.monitor:after{display:none}
+.monitor:before{display:none}
 .notebook-deck{pointer-events:none;position:absolute;top:100%;left:-.4%;width:100.6%;height:96%;border-radius:1% 1% 4% 4%;transform-origin:top;transform:perspective(90vw) rotateX(79deg) skewX(-4deg);background:linear-gradient(110deg,#696969,#d3d3d3 35%,#828282 85%,#b7b7b7);box-shadow:0 1.4vw #333,0 2.2vw #181818}
 .notebook-deck:before{content:"";position:absolute;inset:7% 7% 38%;background:repeating-linear-gradient(90deg,transparent 0 6.18%,#787878 6.18% 6.67%),repeating-linear-gradient(0deg,#171717 0 14.8%,#787878 14.8% 16.67%);border-radius:1.25%;border:3px solid #565656}
 .notebook-deck i{position:absolute;inset:65% 33% 4%;border:1px solid #666;border-radius:5%;background:#9993}
@@ -673,3 +670,52 @@ body,.outro,.approach{background:var(--weave),#060606}
  .notebook-deck{transform:perspective(265vw) rotateX(79deg)}
  .screening{padding-bottom:15vw}
 }
+
+/* A small pool of light aligned to the existing diamond pattern. */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  body {isolation:isolate}
+  .weave-light {
+    position:fixed; top:0; left:0; width:144px; height:144px;
+    z-index:-1; pointer-events:none; opacity:0; transition:opacity .3s;
+    background:repeating-conic-gradient(from 45deg,#b0c7c90c 0deg 90deg,transparent 90deg 180deg) 0 0/18px 18px;
+    mask-image:radial-gradient(circle closest-side,black,transparent);
+  }
+  .weave-light.active {opacity:1}
+}
+
+/* Preserve dark shadows and silver highlights in both reel sizes. */
+.monitor::after,.cinema::after {
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.12;
+  background:radial-gradient(ellipse at 75% 22%,#a978ff,transparent 72%);
+  mix-blend-mode:screen
+}
+.monitor::after {inset:3%;border-radius:.8vw}
+.cinema::after {top:54px;bottom:42px}
+.agent-view video {border-radius:5%}
+@media(max-width:600px){.voice-tour{min-height:88px}}
+
+@media(prefers-reduced-motion:no-preference){
+  .arc-light {
+    position:absolute;inset:0;z-index:-1;pointer-events:none;
+    mask-image:linear-gradient(90deg,black,transparent 22%,transparent 78%,black);
+    animation:prism-drift 9s ease-in-out infinite alternate
+  }
+  .arc-light::before,.arc-light::after {
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(ellipse 53% 94% at 50% 106%,transparent 90%,#a4d7e74d 93%,#efffffbc 94.35%,transparent 94.65%);
+    mask-image:linear-gradient(transparent,#000 50%,transparent);
+    mask-size:100% 28%;mask-repeat:no-repeat;
+    animation:arc-pass 8s ease-in-out infinite
+  }
+  .arc-light::before {right:50%;background-size:200% 100%}
+  .arc-light::after {left:50%;background-size:200% 100%;background-position:right;animation-delay:-3s}
+  @keyframes arc-pass {
+    0% {mask-position:0 145%;opacity:0}
+    15% {opacity:.65}
+    78%,100% {mask-position:0 9%;opacity:0}
+  }
+}
+@media(max-width:740px){.arc-light{inset:0 -6%}}
+.prose .related-reading {margin-top:3em;border-top:1px solid #bbb}
+.prose .related-reading a {display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px solid #ccc;text-decoration:none}
+.related-reading a svg {flex:none}

@@ -30,4 +30,4 @@ Disallow: /wasim
 Disallow: /editor
 Disallow: /motion-studio
 
-Sitemap: https://wawzn.com/sitemap.xml
+Sitemap: https://www.wawzn.com/sitemap.xml

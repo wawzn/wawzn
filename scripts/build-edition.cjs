@@ -43,19 +43,58 @@ function footer(route){
     </div>
   </footer>`
 }
+const catalog=[]
 function page(route,title,description,html,extra=''){
   const file=route==='/'?'index.html':route==='/guides'?'guides/index.html':route.slice(1)+'.html'
-  const schema={'@context':'https://schema.org','@type':route.startsWith('/guides/')?'Article':route.startsWith('/services/')?'Service':'WebPage',name:title,url:root+route,description}
-  const org={'@context':'https://schema.org','@type':'Organization',name:'WAWZN',url:root,logo:root+'/favicon-512.png',telephone:'+971565919456',email:'info@wawzn.com'}
+  const url=root+route
+  const guide=route.startsWith('/guides/')
+  const service=route.startsWith('/services/')
+  const name=title.split(/ [|—] WAWZN/)[0]
+  const images=[...new Set([...html.matchAll(/<(?:img|video)\b[^>]*? (?:src|poster)="(\/edition\/media\/[^"]+\.(?:webp|jpg|png))"/g)].map(m=>root+m[1]))]
+  const image=images[0]||root+'/edition/media/wawzn-preview.jpg'
+  catalog.push({url,route,title,description,images})
+  const org={'@type':'Organization','@id':root+'/#organization',name:'WAWZN',url:root+'/',logo:root+'/favicon-512.png',telephone:'+971565919456',email:'info@wawzn.com'}
+  const publisher={'@id':org['@id']}
+  const site={'@type':'WebSite','@id':root+'/#website',name:'WAWZN',url:root+'/',publisher}
+  const type={'/about':'AboutPage','/contact':'ContactPage','/guides':'CollectionPage','/services':'CollectionPage'}
+  const web={'@type':type[route]||'WebPage','@id':url+'#page',url,name:title,description,inLanguage:'en',isPartOf:{'@id':site['@id']},publisher}
+  const graph=[org,site,web]
+  if(route==='/'){
+    const plain=value=>value.replace(/<[^>]+>/g,'').replaceAll('&amp;', '&').trim()
+    web.hasPart=faq.map(item=>{
+      const [question,answer]=item.split('</summary>')
+      return {'@type':'Question',name:plain(question),acceptedAnswer:{'@type':'Answer',text:plain(answer)}}
+    })
+  }
+  if(route==='/guides'||route==='/services'){
+    const entries=articles.filter(a=>'/'+a.section===route)
+    web.mainEntity={'@type':'ItemList',numberOfItems:entries.length,itemListElement:entries.map((a,i)=>({
+      '@type':'ListItem',position:i+1,name:a.heading,url:root+'/'+a.slug
+    }))}
+  }
+  if(route!=='/'){
+    const trail=[['Home','/']]
+    if(guide||service)trail.push(guide?['Guides','/guides']:['Services','/services'])
+    trail.push([name,route])
+    web.breadcrumb={'@id':url+'#path'}
+    graph.push({'@type':'BreadcrumbList',...web.breadcrumb,itemListElement:trail.map(([name,path],i)=>({'@type':'ListItem',position:i+1,name,item:root+path}))})
+  }
+  if(guide||service){
+    web.mainEntity={'@id':url+'#main'}
+    const entity={...web.mainEntity,url,name,description,mainEntityOfPage:{'@id':web['@id']}}
+    if(images.length)entity.image=image
+    graph.push(guide?{...entity,'@type':'Article',headline:name,author:publisher,publisher,inLanguage:'en'}:{...entity,'@type':'Service',serviceType:name,provider:publisher})
+  }
   save(file,`<!doctype html>
 <html lang="en" id="top">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <link rel="canonical" href="${root+route}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}">
-<meta property="og:type" content="website"><meta property="og:url" content="${root+route}"><meta property="og:image" content="${root}/edition/media/reel.jpg">
+<meta property="og:site_name" content="WAWZN"><meta property="og:type" content="${guide?'article':'website'}"><meta property="og:url" content="${root+route}"><meta property="og:image" content="${image}">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#050505">
 <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" sizes="any">
@@ -64,7 +103,7 @@ function page(route,title,description,html,extra=''){
 <link href="/edition/site.css" rel="stylesheet">
 ${extra?`<link href="/edition/${extra}.css" rel="stylesheet">`:''}
 ${route==='/'?'<link rel="stylesheet" href="/edition/handoff.css"><script src="/edition/handoff.js" defer></script>':''}
-<script type="application/ld+json">${JSON.stringify([org,schema])}</script>
+<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}</script>
 <script src="/edition/site.js" defer></script>${route==='/contact'?'<script src="/edition/contact.js" defer></script>':''}
 </head>
 <body${route==='/'?' class="home"':''}>
@@ -78,12 +117,12 @@ ${html.includes('data-film')?mediaDialog:''}
 }
 save('favicon.svg',`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7 -9.5 65 65" fill="#09090b"><defs><linearGradient id="silver" x2="1" y2="1"><stop stop-color="#a6e4ff"/><stop offset=".38" stop-color="#fff"/><stop offset=".76" stop-color="#d4cefa"/><stop offset="1" stop-color="#ffe2be"/></linearGradient></defs><rect x="-7" y="-9.5" width="65" height="65" fill="url(#silver)" rx="14"/>${monogram}</svg>`)
 const gallery=[
- ['3D web design','gallery-0','websites'],
- ['Data analytics','gallery-1','dashboards'],
- ['AI voice agents','gallery-2','ai-agents'],
- ['AI chatbots','gallery-3','ai-chatbots'],
- ['Workflow automation','gallery-4','workflow-automation'],
- ['Mobile commerce','gallery-5','online-stores']
+ ['Web design','laptop','websites'],
+ ['Analytics','/edition/media/desk-dashboard.jpg','dashboards'],
+ ['AI sales agent','/edition/media/workstation.jpg','ai-agents'],
+ ['AI chatbots','/edition/media/desk-chat.jpg','ai-chatbots'],
+ ['Automation','/edition/media/desk-automation.jpg','workflow-automation'],
+ ['Mobile stores','phone','online-stores']
 ]
 const images = `<div class="mosaic">${gallery.map(([text,file,slug],i)=>`
   <a class="shot s${i}" href="/services/${slug}"><span>${pic(file)}</span><p>${text}${arrow}</p></a>`).join('')}</div>`
@@ -102,6 +141,7 @@ const map=`<section id="services" class="map light">
   </div></section>`
 const tape=[['3D websites','/services/websites'],['Admin dashboards','/services#g-software'],['Digital marketing','/services#g-marketing'],['AI agents','/services/ai-agents'],['Data analytics','/services#g-data'],['Chatbots','/services/ai-chatbots'],['Custom SaaS','/contact?service=Custom%20SaaS'],['Accounting automation','/contact?service=Accounting%20automation']]
 const opening=`<section class="intro">
+    <div class="arc-light" aria-hidden="true"></div>
     <div class="shell">
       <div class="intro-copy">
         <p class="mono eyebrow"><i></i>3D websites, AI &amp; custom software</p>
@@ -129,9 +169,18 @@ const interactive=`<section id="departments" class="lab shell block">
   <div class="section-line">${label('Interactive demos')}<span class="mono">13 departments</span></div>
   <div class="lab-grid">
     <h2>Meet your <br>AI agents.</h2>
-    <div class="office" role="group" aria-label="Choose a desk to try an agent">
-      <div class="agent-view"><video width="1254" height="1254" muted playsinline loop preload="none" src="/edition/media/office.mp4" poster="/edition/media/office.webp" aria-label="Animated department assistant"></video></div>
-      ${[['Sales',0],['Marketing',1],['Support',3],['Operations',6]].map(([name,index])=>`<button type="button" aria-controls="agent-info" data-desk="${index}"><span>${name}</span></button>`).join('')}
+    <div class="office" role="group" aria-label="AI team at work">
+      <div class="agent-view"><video width="544" height="448" muted playsinline loop preload="none" src="/edition/media/team-tour.mp4" poster="/edition/media/team-tour.jpg" aria-label="AI agents introduce sales, marketing, support, operations, accounts and reporting"></video></div>
+      <div class="voice-tour">
+        <button type="button" class="tour-toggle">Sound on</button>
+        <span class="tour-caption"></span>
+        <template data-voice>Hey, I'm your sales agent. I follow up with leads and book meetings.</template>
+        <template data-voice>I handle marketing. I track which ads bring in customers.</template>
+        <template data-voice>I'm on support. I answer questions and flag urgent requests.</template>
+        <template data-voice>I manage operations. I check stock and track deliveries.</template>
+        <template data-voice>I look after accounts. I match payments and flag overdue invoices.</template>
+        <template data-voice>I prepare reports. I turn this week's numbers into a daily briefing.</template>
+      </div>
       <button class="pause" aria-label="Play animation"></button>
     </div>
     <div class="desk-info">
@@ -210,7 +259,7 @@ function diagram(i){
 }
 function story(i,cover=i){
   const [topic,title,description]=summaries[i]
-  const visual=([11,12].includes(cover)?'':diagram(cover))||([5,6,11,12].includes(cover)?'':pic('journal-'+cover))
+  const visual=require('./guide-covers.cjs')(cover)||([11,12].includes(cover)?'':diagram(cover))||([5,6,11,12].includes(cover)?'':pic('journal-'+cover))
   return `<a href="/${guides[i].slug}" class="story"><div aria-hidden="true" class="story-art" data-cover="${cover}">${visual}</div><div class="story-body"><span class="mono">${topic}</span><h3>${title}</h3><p>${description}</p><span class="textlink">Read guide ${arrow}</span></div></a>`
 }
 const news=`<section id="blog"><div class="shell block news"><div class="section-line"><h2>Business guides</h2><a class="textlink" href="/guides">All guides ${arrow}</a></div><div class="journal-home">${story(4,9)}${story(7,11)}${story(8,12)}</div></div></section>`
@@ -218,14 +267,14 @@ const journal=`<section class="journal shell">
   <h1>Business guides</h1>
   <div class="features">${story(4)}${story(7)}${story(8)}</div>
   <div class="section-line"><h2>More guides</h2><div class="browse"><button aria-label="Previous guides">←</button><button aria-label="Next guides">→</button></div></div>
-  <div class="story-rail">${[2,3,6,1,5].map(i=>story(i)).join('')}</div>
+  <div class="story-rail">${[2,3,6,1,5,0].map(i=>story(i)).join('')}</div>
 </section>`
 
 page('/','WAWZN — 3D Websites, AI Agents & Custom SaaS','WAWZN builds 3D websites, admin dashboards, AI chatbots and custom SaaS, with digital marketing, data analytics and accounting automation.',[opening,work,map,interactive,approach,calc,audiences,why,news,questions].join('\n'),'editorial')
 page('/contact','Start a project — WAWZN','Tell WAWZN about your project by email or WhatsApp. Get a plan for your website, AI agent or automation.',contact(groups),'contact')
 page('/about','About WAWZN — Digital studio','Meet the studio connecting websites, AI agents and marketing for growing businesses.',about,'editorial')
 page('/how-we-work','How we work — WAWZN','How we plan, build, launch and improve digital projects with your team.',processPage,'editorial')
-page('/services','Services — WAWZN','Explore websites, apps, AI automation, digital marketing and IT support for your business.',
+page('/services','Websites, Apps, AI & Digital Marketing Services — WAWZN','Explore websites, apps, AI automation, digital marketing and IT support for your business.',
 `<section class="shell directory block">
   ${label('Capabilities')}
   <h1>Our services.</h1>
@@ -236,11 +285,27 @@ page('/services','Services — WAWZN','Explore websites, apps, AI automation, di
     <span class="mono">0${i+1} / 04</span><h2>${g.title}</h2>${pic('category-'+i)}
     </div><div>${g.items.map(s=>`<a class="offering" href="${s.url}"><span>${s.name}<small>${s.desc}</small></span>${arrow}</a>`).join('')}</div></section>`).join('')}
 </section>`)
-page('/guides','Business guides — WAWZN','Practical guides to AI, automation, sales, and digital marketing for business owners.',
+page('/guides','AI Search, Marketing & Automation Guides — WAWZN','Practical guides to AI, automation, sales, and digital marketing for business owners.',
 journal)
+const guideServices={
+  'automate-invoicing-uae':['workflow-automation','online-stores'],
+  'business-automation-what-to-automate-first':['workflow-automation','dashboards'],
+  'google-ads-vs-meta-ads':['google-ads','social-media'],
+  'n8n-vs-zapier':['workflow-automation'],
+  'seo-aeo-geo-llmo':['seo','websites'],
+  'what-is-a-crm':['crm-systems'],
+  'whatsapp-chatbot-for-business':['whatsapp-automation','ai-chatbots'],
+  'ai-agents-vs-workflows':['ai-agents','workflow-automation'],
+  'rag-for-business':['ai-chatbots','ai-agents']
+}
 for(const a of articles){
   const isGuide=a.section==='guides'
   const slug=a.slug.split('/')[1]
+  const related=articles.filter(b=>isGuide
+    ? b.section==='services' && guideServices[slug]?.includes(b.slug.split('/')[1])
+    : b.section==='guides' && guideServices[b.slug.split('/')[1]]?.includes(slug))
+  const resources=related.length?`<nav class="related-reading" aria-label="Related resources"><h2>${isGuide?'Related services':'Related guides'}</h2>
+    ${related.map(b=>'<a href="/'+b.slug+'">'+esc(b.title.split(' | ')[0])+' '+arrow+'</a>').join('')}</nav>`:''
   const artwork=visual[slug] || (isGuide?'guide-':'service-')+slug
   const onWhite=['seo','business-automation-what-to-automate-first','what-is-a-crm'].includes(slug)
   const service=groups.flatMap(g=>g.items).find(item=>item.url==='/'+a.slug)
@@ -252,7 +317,21 @@ for(const a of articles){
       ${isGuide?pill('Read guide','#article',down):pill('Discuss this project',link)}
     </div>${(isGuide&&diagram(guides.indexOf(a)))||pic(artwork,'',false)}</div></section>
     <div id="article" class="light"><div class="shell block article-layout">
-      <article class="prose">${a.content}</article>
+      <article class="prose">${a.content}${resources}</article>
       <aside>${label(isGuide?'Our studio':'Your project')}<h2>Have a question?</h2><p>Describe what your team needs. We’ll help you work out the next step.</p>${pill('Talk to us',link)}<a class="textlink" href="${wa}?text=${encodeURIComponent('Hello WAWZN, I have a question about '+(service?.name||a.heading))}">WhatsApp ${arrow}</a></aside>
     </div></div>`)
 }
+
+// Keep discovery files in sync with the pages produced by this build.
+save('sitemap.xml',[
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
+  ...catalog.map(({url,images})=>'  <url><loc>'+esc(url)+'</loc>'+images.map(src=>'<image:image><image:loc>'+esc(src)+'</image:loc></image:image>').join('')+'</url>'),
+  '</urlset>'
+].join('\n'))
+const summary=['# WAWZN','','> WAWZN builds websites, mobile apps, AI agents, dashboards and custom SaaS. The team also handles digital marketing, analytics and workflow automation.','','Contact WAWZN at info@wawzn.com or +971 56 591 9456.']
+for(const [label,match] of [['Company',/^\/[^/]*$/],['Services',/^\/services\//],['Guides',/^\/guides\//]]){
+  summary.push('','## '+label,'')
+  for(const p of catalog.filter(p=>match.test(p.route)))summary.push('- ['+p.title+']('+p.url+'): '+p.description)
+}
+save('llms.txt',summary.join('\n'))

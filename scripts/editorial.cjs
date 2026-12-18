@@ -126,7 +126,12 @@ const about = `
     <h1 id="ed-title">Who we are.</h1>
   </section>
   <section class="ed-intro shell ed-ruled">
-    <h2 class="mono ed-tag">About WAWZN</h2>
+    <div><h2 class="mono ed-tag">About WAWZN</h2>
+      <div class="studio-walk">
+        <video muted playsinline loop preload="metadata" src="/edition/media/studio-walk.mp4" poster="/edition/media/studio-walk.jpg" aria-label="A robot jumps from a website, a mobile app and a custom SaaS dashboard"></video>
+        <button class="pause" aria-label="Play animation"></button>
+      </div>
+    </div>
     <div>
       <p>We’re a team building <strong>websites, apps and AI agents</strong> around the way your business works.</p>
       <p>We run digital campaigns, connect the tools your team uses and help you follow each enquiry from the first click to the final invoice.</p>
@@ -138,7 +143,7 @@ const about = `
       <p class="mono ed-tag">Our principles</p>
       <h2>People decide.<br>Software follows.</h2>
       <div class="ed-blueprint">
-          <figure class="laptop-scroll"><div class="laptop-screen"><img src="/edition/media/blueprint.webp" loading="lazy" alt="A laptop, wireframes and stylus ready for a design review"></div></figure>
+          <figure class="laptop-scroll"><div class="laptop-screen"><img src="/edition/media/wawzn-preview.jpg" width="1280" height="800" loading="lazy" alt="WAWZN homepage displayed on a silver laptop"></div></figure>
         ${principle.map(([title, detail], i) => `
         <div class="ed-pointer">
           <span class="mono">${index(i)}</span>
@@ -186,13 +191,13 @@ const drawings = [
   '<path d="M1 32H44L74 14L97 25L140 4H190 M48 32H190" /><path d="M185 0L190 4L185 8"/><circle cx="74" cy="14" r="3" fill="white"/><circle cx="97" cy="25" r="3" fill="white"/>'
 ]
 const change = [
-  ['Replying to every message by hand', 'An AI assistant answers common questions around the clock.', 'whatsapp-automation'],
-  ['Visitors leave without making contact', 'A clear path takes visitors from a service to an enquiry.', 'websites'],
-  ['Copying new leads into a spreadsheet', 'Each lead lands in the CRM with an owner and a next step.', 'crm-systems'],
-  ['Rebuilding reports every week', 'Live dashboards update as your team works.', 'dashboards'],
-  ['Remembering who to follow up with', 'An AI agent schedules and sends the next message.', 'ai-agents'],
-  ['Posting when someone has time', 'Your team approves a calendar of scheduled posts.', 'social-media'],
-  ['Chasing hosting and backup issues', 'You have one team for monitoring, backups and support.', null]
+  ['Customers wait for replies', 'WhatsApp answers routine questions instantly.', 'whatsapp-automation'],
+  ['Visitors struggle to book', 'Customers book directly on your website.', 'websites'],
+  ['Leads sit in a spreadsheet', 'Your CRM assigns each lead to a sales rep.', 'crm-systems'],
+  ['Reports take hours to compile', 'A live dashboard brings the numbers together.', 'dashboards'],
+  ['Follow-ups slip through', 'An AI agent sends reminders on schedule.', 'ai-agents'],
+  ['Posts go out sporadically', 'Your team approves a month of posts at once.', 'social-media'],
+  ['Backups go unchecked', 'We monitor backups and investigate failures.', null]
 ]
 const examples = [
   'We find that evening enquiries sit unanswered until the next morning.',
@@ -233,7 +238,7 @@ const processPage = `
       </li>`).join('')}
     </ol>
   </section>
-  <section class="ed-white ed-change">
+  <section class="ed-change">
     <div class="shell">
       <div class="ed-change-intro">
         <div><p class="mono ed-tag">Before &amp; after</p><h2>What changes<br>for your team?</h2></div>
@@ -246,7 +251,7 @@ const processPage = `
       <div class="ed-compare">
         <div class="ed-columns mono"><span>Today</span><span>With WAWZN</span></div>
         ${change.map(([before, after, slug]) => `
-          <a href="${slug ? '/services/'+slug : '/contact?service=IT%20support'}"><span>${before}</span><span aria-hidden="true">→</span><span>${after}</span>${arrow}</a>`).join('')}
+          <a href="${slug ? '/services/'+slug : '/contact?service=IT%20support'}"><span>${before}</span><span aria-hidden="true" class="ed-bridge"></span><span>${after}</span>${arrow}</a>`).join('')}
       </div>
     </div>
   </section>
