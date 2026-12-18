@@ -79,20 +79,20 @@ function store(t){
   fill(white);
   const slide=ease(t*2.2),off=(1-slide)*540;
   c.save();c.translate(0,off);
-  photo('portrait',624,0,656,H,.5,.46,1.12-.05*t);
+  fill('#111',624,0,656,H);tower(952,385,1.0,t+2);
   fill(gradient(0,0,0,132,['#000','#000b','#0000']),624,0,656,132);
-  type('AURAL',56,72,34,ink,'left',700,-.05);
-  micro('SHOP    COLLECTION    ABOUT',850,66,white,'center',17);
-  micro('BAG  ('+(t>1.47?'1':'0')+')',1230,66,white,'right',17);
+  type('FORMA',56,72,34,ink,'left',700,-.05);
+  micro('HOMES     LOCATION     ABOUT',850,66,white,'center',17);
+  micro('CONTACT',1230,66,white,'right',17);
   line(53,102,624,102,'#0005');line(624,102,1227,102,'#fff5');
-  micro('01  /  WIRELESS HEADPHONES',57,196,black);
+  micro('01  /  CITY RESIDENCES',57,196,black);
   c.save();clip(0,209,615,270);
-  type('Wear the',48,323+(1-slide)*230,128,ink,'left',700,-.08);
-  type('wave.',48,437+(1-ease(t*2-.25))*220,128,ink,'left',700,-.08);c.restore();
+  type('City',48,323+(1-slide)*230,128,ink,'left',700,-.08);
+  type('homes.',48,437+(1-ease(t*2-.25))*220,128,ink,'left',700,-.08);c.restore();
   round(t>1.47?'#494949':black,55,504,292,76,45);
-  type(t>1.47?'Added to bag':'Add to bag',91,552,27,white,'left',500,-.025);
+  type(t>1.47?'Tour selected':'Book a tour',91,552,27,white,'left',500,-.025);
   arrow(296,542,white,.74);
-  micro('WEB DESIGN   /   E-COMMERCE',56,672,ink);
+  micro('WEB DESIGN   /   REAL ESTATE',56,672,ink);
   cursor(709-431*smooth((t-.37)/1.01),524+22*smooth((t-.37)/1.01),1-.28*sin(PI*sat((t-1.37)*5)));
   c.restore();
 
@@ -111,19 +111,19 @@ function mobile(t){
   line(-147,-296,147,60,'#777');line(-147,60,147,-296,'#777')
   if(reveal>0){
     c.save();clip(-147,-296,294,356*reveal)
-    photo('profile',-147,-296,294,356,.47,.49,1.07)
+    fill('#151515',-147,-296,294,356);tower(0,-110,.51,t+4)
     c.restore()
   }
   c.save();c.translate(0,80*(1-ease((t-.38)*2)))
   c.globalAlpha=ease((t-.38)*2)
   round(black,-48,-283,96,25,18);
-  type('AURAL',-128,103,27,black);
-  type('Wireless headphones',-126,134,20,black,'left',400,-.02);
+  type('FORMA',-128,103,27,black);
+  type('Private viewing',-126,134,20,black,'left',400,-.02);
   line(-126,152,126,152,'#aaa');
-  type('Polished silver',-126,190,18,black,'left',400,-.01);
+  type('Today, 4 PM',-126,190,18,black,'left',400,-.01);
   circle(111,182,13,chrome(95,169,31,27));
   round(t>1.52?'#484848':black,-126,211,252,57,32);
-  type(t>1.52?'Order placed':'Checkout',0,248,21,white,'center',600,-.035);
+  type(t>1.52?'Contacting agent':'Request a tour',0,248,21,white,'center',600,-.035);
   c.restore();fill(black,-46,282,92,4);
   c.restore();
   frame('MOBILE APPS',3,false);
@@ -178,7 +178,7 @@ function chat(t){
     type(msg,33,63,39,light?ink:white,'left',500,-.036);
     c.restore();
   }
-  bubble(.04,58,231,465,'Can I book for 4 pm?',false);
+  bubble(.04,58,231,465,'Tour today at 4 pm?',false);
   bubble(.78,138,356,490,'You’re booked for 4 pm.',true);
   if(t>.39&&t<.77)for(let j=0;j<3;j++)circle(170+j*24,401+4*sin(j*2+t*16),6,white);
 }
@@ -227,35 +227,52 @@ function crm(t){
     type(label,x+24,y+45,24,col===white?black:white,'left',500,-.025);c.restore();
   };
   event(109,300,296,'Team check-in',0,'#333');
-  event(396,391,299,'Project review',.14,'#454545');
+  event(396,391,299,'Property review',.14,'#454545');
   event(582,300,268,'Client call',.28,'#3a3a3a');
   event(871,482,298,'4 pm   /   New visit',.61,white);
   const x=109+762*smooth(t/.95);line(x,277,x,574,white,2);circle(x,277,5,white);
   c.restore();
 }
-function draft(t){
-  fill(black);grid(true)
-  frame('WEBSITE DESIGN',1)
-  const slide=ease(t*2.3)
-  c.save();c.translate(0,(1-slide)*360)
-  round('#171717',103,114,1074,505,24,'#666')
-  for(let i=0;i<3;i++)circle(142+i*18,144,5,'#b9b9b9')
-  line(103,172,1177,172,'#484848')
-  const q=smooth((t-.36)/1.1)
-  type('Wear the',159,326,91,white)
-  type('wave.',159,410,91,white)
-  round('#d2d2d2',159,471,213,60,32)
-  type('Add to bag',265,511,25,black,'center')
-  round('#222222',646,197,501,392,9,'#797979')
-  line(646,197,1147,589,'#666');line(646,589,1147,197,'#666')
-  if(q>0){
-    c.save();clip(646,197,501*q,392)
-    photo('portrait',646,197,501,392,.5,.4)
-    c.restore()
+// Two faces of a rotating residential model. Floor plates and glass share the same projected corners.
+function tower(x,y,scale,t,build=1){
+  c.save();c.translate(x,y);c.scale(scale,scale)
+  const a=.76+.37*sin(t*1.5)
+  function point(u,v,h){
+    const dx=u*cos(a)-v*sin(a),z=u*sin(a)+v*cos(a),k=1100/(1100-z)
+    return [dx*k,(205-h+z*.21)*k]
   }
-  line(646+501*q,197,646+501*q,589,'#c3c3c3',3)
-  cursor(646+501*q,365+42*q,.9)
+  function panel(points,color,edge){
+    c.beginPath();points.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath()
+    c.fillStyle=color;c.fill();c.lineWidth=1;c.strokeStyle=edge;c.stroke()
+  }
+  for(let j=0;j<13;j++){
+    const q=smooth(build*1.6-j*.06)
+    if(!q)continue
+    const z=j*35,top=z+35*q,r=j>9?101:139
+    if(j===12||j===9||q<1)panel([[-r,-r],[r,-r],[r,r],[-r,r]].map(([u,v])=>point(u,v,top)),'#39393c','#eee')
+    for(let side=0;side<2;side++){
+      const pos=(f,h)=>side?point(r,r-2*r*f,h):point(2*r*f-r,r,h)
+      for(let k=0;k<9;k++){
+        const l=k/9,b=(k+1)/9
+        const n=Math.round(32+side*58+32*sin(2*k+t+j*.18)+115*Math.pow(.5+.5*cos(1.3*k+j*.3-5*t),8))
+        panel([pos(l,z),pos(b,z),pos(b,top),pos(l,top)],'rgb('+n+','+n+','+n+')','#222')
+      }
+      panel([pos(0,top-5),pos(1,top-5),pos(1,top),pos(0,top)],side?'#eee':'#aaa','#dadada')
+    }
+  }
   c.restore()
+}
+function draft(t){
+  fill(black);grid(true);frame('3D WEB DESIGN',1)
+  const q=smooth((t+.22)/1.6)
+  for(let j=0;j<6;j++){
+    c.save();c.translate(640,384);c.rotate(-.22)
+    c.beginPath();c.ellipse(0,0,332+j*52,98+j*18,0,0,TAU)
+    c.strokeStyle='rgba(255,255,255,'+(.08+.55*Math.pow(.5+.5*sin(j+t*6.28),6))+')'
+    c.lineWidth=2;c.stroke();c.restore()
+  }
+  tower(640,344,.94,t,q)
+  micro('RESIDENCES    /    INTERACTIVE MODEL',640,668,'#ddd','center',18)
 }
 function platform(t,billing){
   fill('#090909');grid(true)
@@ -264,11 +281,11 @@ function platform(t,billing){
   const progress=smooth((t-.16)/1.15)
   c.save();c.translate(0,160*(1-ease(2.6*t)))
   round('#191919',70,106,1140,528,25,'#525252')
-  type(billing?'Billing':'Subscription analytics',117,194,54)
+  type(billing?'Billing':'Agency subscriptions',117,194,54)
   micro('WORKSPACE   /   DEMO',1162,183,'#b8b8b8','right',18)
   line(117,229,1163,229,'#4f4f4f')
   if(!billing){
-    type('Active users',119,319,35,'#c6c6c6')
+    type('Active agents',119,319,35,'#c6c6c6')
     type(String(Math.round(840+416*progress)),111,452,118)
     type('Monthly plan',121,552,30,silver)
     for(let i=0;i<12;i++){
@@ -280,7 +297,7 @@ function platform(t,billing){
       const y=280+i*108,done=t>.28+i*.41
       round(done?'#303030':'#222222',112,y,1056,80,13)
       type('INV–0'+(318+i),139,y+51,28,white)
-      type(['Subscription','Installation','Support plan'][i],385,y+51,29,white,'left',400)
+      type(['Monthly plan','Agency licence','Support plan'][i],385,y+51,29,white,'left',400)
       type(done?['Invoice sent','Payment matched','Reminder sent'][i]:'Queued',1126,y+51,29,done?silver:'#979797','right')
     }
   }
@@ -305,6 +322,12 @@ const scenes=[draft,store,mobile,voice,chat,automate,crm,t=>platform(t,false),t=
 function render(f){
   const local=f%48;
   c.save();scenes[Math.floor(f/48)](local/FPS);c.restore();
+  // A soft, moving reflection every two beats.
+  const phase=(f%24)/24
+  c.save();c.globalCompositeOperation='screen'
+  c.translate(-300+phase*1880,360);c.rotate(.28)
+  fill(gradient(-220,0,220,0,['#fff0','#ffffff08','#ffffff22','#ffffff08','#fff0']),-220,-680,440,1360)
+  c.restore()
   fill(noise);
 }
 
@@ -341,7 +364,7 @@ function soundtrack(){
   return pcm;
 }
 async function main(){
-  for(const key of ['portrait','profile','hand']){
+  for(const key of ['profile','hand']){
     const img=await loadImage('dist/edition/media/'+key+'.webp'),layer=createCanvas(img.width,img.height),g=layer.getContext('2d');
     g.drawImage(img,0,0);
     const data=g.getImageData(0,0,img.width,img.height),p=data.data;
@@ -370,7 +393,7 @@ async function main(){
     ],{stdio:['pipe','inherit','inherit']});
     const done=once(ff,'close');
     for(let f=0;f<FPS*SECONDS;f++){
-      render(f);if(f===39)fs.writeFileSync(dir+'/reel.jpg',film.toBuffer('image/jpeg',94));
+      render(f);if(f===42)fs.writeFileSync(dir+'/reel.jpg',film.toBuffer('image/jpeg',94));
       if(!ff.stdin.write(Buffer.from(film.data())))await once(ff.stdin,'drain');
     }
     ff.stdin.end();

@@ -117,7 +117,7 @@ const work=`<section id="work" class="shell block gallery">
   <div class="section-line">${label('Selected services')}<a href="/services" class="textlink">All services ${arrow}</a></div>
   <h2 class="wide">Digital services</h2>${images}
   <div class="screening" id="what">
-  <div class="feature-copy"><h2>What we build</h2><p>Watch a storefront take shape on web and mobile, an AI agent book a visit and a custom SaaS platform track subscriptions and billing.</p>${filmButton}</div>
+  <div class="feature-copy"><h2>What we build</h2><p>Explore a 3D property website, request a viewing on mobile and see how an AI agent updates the calendar. A custom SaaS dashboard tracks subscriptions and billing.</p>${filmButton}</div>
   <div class="monitor">
     <video class="teaser" muted playsinline loop preload="none" poster="/edition/media/reel.jpg" src="/edition/media/reel.mp4" aria-label="Silent preview of the WAWZN studio reel"></video>
     <button data-film aria-label="Open full studio reel"></button>
@@ -187,21 +187,36 @@ const summaries=[
   ['Operations','What to automate first','Find tasks that take hours every week, follow predictable rules and still leave room for human approval.'],
   ['Advertising','Google Ads or Meta Ads?','Compare search intent with social discovery to decide where your next campaign belongs.'],
   ['Integrations','n8n and Zapier compared','Weigh setup time, hosting and workflow complexity before choosing an automation platform.'],
-  ['Search','Search visibility in the AI era','Understand how SEO, AEO, GEO and LLMO relate to the way people find your business.'],
+  ['AI search','SEO, AEO, GEO & LLMO','Understand how SEO, AEO, GEO and LLMO relate to the way people find your business.'],
   ['Sales','How a CRM works','Follow a lead from first contact to a closed deal, with notes, reminders and ownership in one place.'],
-  ['Customer service','WhatsApp chatbots for business','See how an assistant answers enquiries, books appointments and brings in a person when needed.']
-]
+  ['Customer service','WhatsApp chatbots for business','See how an assistant answers enquiries, books appointments and brings in a person when needed.'],
+  ...guides.slice(7).map(a=>[a.kicker,a.heading,a.lead])]
+function diagram(i){
+ const flows={
+  3:[['n8n','Check lead score','Route to a sales rep'],['Zapier','New form entry','Create a CRM record']],
+  4:[['SEO · AEO','“Best booking app?”','Search results and answers'],['GEO · LLMO','AI recommendation','Check cited sources']],
+  2:[['Google Ads','⌕  City apartments','Sponsored · Book a tour'],['Meta Ads','♡  New listing','Sponsored · View homes']],
+
+  7:[['Fixed workflow','Request → Calendar','Confirm booking'],['AI agent','“After five, please”','Find alternatives']],
+  8:[['01   /   Retrieve','Returns policy','§ 4   Custom orders'],['02   /   Answer','Check eligibility','Source   ↗  § 4']],
+  10:[['AI search','Which tool fits?','Compare features'],['Sources','01   Product docs','02   Pricing']],
+  11:[['Calendar','4 PM · Taken','5 PM · Open'],['AI agent','Offer 5 PM?','Awaiting reply']],
+  12:[['Knowledge base','Policy v3','Policy v4   ✓'],['Assistant','Answer ready','View source ↗']]
+ }
+ if(!flows[i])return ''
+ return '<div class="guide-demo" aria-hidden="true">'+flows[i].map(([a,b,c])=>'<div><small>'+a+'</small><strong>'+b+'</strong><span>'+c+'</span></div>').join('')+'</div>'
+}
 function story(i,cover=i){
   const [topic,title,description]=summaries[i]
-  const visual=[2,5,6].includes(cover)?'':pic('journal-'+cover)
+  const visual=diagram(cover)||([5,6].includes(cover)?'':pic('journal-'+cover))
   return `<a href="/${guides[i].slug}" class="story"><div aria-hidden="true" class="story-art" data-cover="${cover}">${visual}</div><div class="story-body"><span class="mono">${topic}</span><h3>${title}</h3><p>${description}</p><span class="textlink">Read guide ${arrow}</span></div></a>`
 }
-const news=`<section id="blog"><div class="shell block news"><div class="section-line"><h2>Business guides</h2><a class="textlink" href="/guides">All guides ${arrow}</a></div><div class="journal-home">${story(6,7)}${story(1,8)}${story(4,9)}</div></div></section>`
+const news=`<section id="blog"><div class="shell block news"><div class="section-line"><h2>Business guides</h2><a class="textlink" href="/guides">All guides ${arrow}</a></div><div class="journal-home">${story(4,9)}${story(7,11)}${story(8,12)}</div></div></section>`
 const journal=`<section class="journal shell">
   <h1>Business guides</h1>
-  <div class="features">${story(6)}${story(1)}${story(5)}</div>
+  <div class="features">${story(4)}${story(7)}${story(8)}</div>
   <div class="section-line"><h2>More guides</h2><div class="browse"><button aria-label="Previous guides">←</button><button aria-label="Next guides">→</button></div></div>
-  <div class="story-rail">${[0,2,3,4].map(i=>story(i)).join('')}</div>
+  <div class="story-rail">${[2,3,6,1,5].map(i=>story(i)).join('')}</div>
 </section>`
 
 page('/','WAWZN — 3D Websites, AI Agents & Custom SaaS','WAWZN builds 3D websites, admin dashboards, AI chatbots and custom SaaS, with digital marketing, data analytics and accounting automation.',[opening,work,map,interactive,approach,calc,audiences,why,news,questions].join('\n'),'editorial')
@@ -225,7 +240,7 @@ for(const a of articles){
   const isGuide=a.section==='guides'
   const slug=a.slug.split('/')[1]
   const artwork=visual[slug] || (isGuide?'guide-':'service-')+slug
-  const onWhite=['seo','business-automation-what-to-automate-first','google-ads-vs-meta-ads','what-is-a-crm'].includes(slug)
+  const onWhite=['seo','business-automation-what-to-automate-first','what-is-a-crm'].includes(slug)
   const service=groups.flatMap(g=>g.items).find(item=>item.url==='/'+a.slug)
   const link=service?'/contact?service='+encodeURIComponent(service.name.replaceAll('&amp;','&')):'/contact'
   page('/'+a.slug,a.title,a.description,
@@ -233,7 +248,7 @@ for(const a of articles){
       <a class="mono" href="/${a.section}">← ${isGuide?'All guides':'All services'}</a>
       <h1>${esc(isGuide?summaries[guides.indexOf(a)][1]:a.heading)}</h1><p>${esc(isGuide?summaries[guides.indexOf(a)][2]:a.lead)}</p>
       ${isGuide?pill('Read guide','#article',down):pill('Discuss this project',link)}
-    </div>${pic(artwork,'',false)}</div></section>
+    </div>${(isGuide&&diagram(guides.indexOf(a)))||pic(artwork,'',false)}</div></section>
     <div id="article" class="light"><div class="shell block article-layout">
       <article class="prose">${a.content}</article>
       <aside>${label(isGuide?'Our studio':'Your project')}<h2>Have a question?</h2><p>Describe what your team needs. We’ll help you work out the next step.</p>${pill('Talk to us',link)}<a class="textlink" href="${wa}?text=${encodeURIComponent('Hello WAWZN, I have a question about '+(service?.name||a.heading))}">WhatsApp ${arrow}</a></aside>

@@ -310,6 +310,7 @@ if(field && window.Path2D){
 }
 // Draw dot screens at the card's current width, preserving image detail on high DPI phones.
 for(const art of all('.story-art')){
+  if(one('.guide-demo',art))continue
   const img=one('img',art)
   const canvas=document.createElement('canvas')
   const ctx=canvas.getContext('2d')
@@ -354,11 +355,6 @@ for(const art of all('.story-art')){
           brush.fill(new Path2D('M-34 14Q-33 -4 -21 2Q-9 -4 -8 14Z'))
           brush.stroke(new Path2D('M0 -9H32M0 0H24M0 9H16'))
           break
-        case '2':
-          for(let r of [36,25,14])circle(-7,3,r)
-          brush.fill(new Path2D('M-7 3L8 43L15 26L31 21Z'))
-          brush.lineWidth=6;brush.stroke(new Path2D('M-7 3L31 -35'))
-          brush.fill(new Path2D('M16 -19V-32L31 -46V-35H45L31 -21Z'))
       }
     }
     const pixels=brush.getImageData(0,0,cols,rows).data

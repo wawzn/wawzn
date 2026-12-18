@@ -80,10 +80,10 @@
 }
 .ed-pointer { position:relative; align-self:start }
 .ed-pointer svg {
-  width:112%; height:clamp(38px,4vw,72px); position:absolute;
+  width:101%; height:24px; position:absolute;
   top:.15em; left:36px; color:#727272
 }
-.ed-pointer:nth-of-type(even) svg { transform:scaleX(-1); left:auto; right:calc(100% + 12px); width:46% }
+.ed-pointer:nth-of-type(even) svg { transform:scaleX(-1); left:auto; right:calc(100% + 12px); width:33% }
 .ed-pointer h3 { margin:12px 0; font-size:clamp(26px,3vw,58px); letter-spacing:-.055em }
 .ed-pointer p { max-width:28ch; font-size:clamp(15px,1.22vw,21px); line-height:1.4; color:#505050; letter-spacing:-.02em; padding-right:6px }
 
@@ -247,4 +247,18 @@
   }
 }
 
-.laptop-scroll{perspective:1400px;max-width:980px;margin:auto}.laptop-screen{transform-origin:50% 100%;transform:rotateX(18deg) scale(.98);will-change:transform;filter:drop-shadow(0 36px 45px rgba(0,0,0,.2))}.laptop-screen img{width:100%;height:min(72vh,760px);object-fit:cover;display:block;border-radius:18px}.laptop-base{height:20px;margin:0 -2%;background:linear-gradient(#eee,#aaa);border-radius:4px 4px 20px 20px}
+
+
+.laptop-scroll{position:absolute;left:31%;width:38%;top:46%;transform:translateY(-50%);perspective:1300px;mix-blend-mode:multiply}
+.laptop-screen{width:100%;aspect-ratio:1.03;overflow:hidden;transform-origin:50% 75%;position:relative}
+.ed-blueprint .laptop-screen img{position:absolute;width:152%;max-width:none;max-height:none;height:auto;top:-64%;left:-26%;filter:grayscale(1) brightness(1.075);mask-image:radial-gradient(ellipse 38% 29% at 50% 56%,black 80%,transparent)}
+@media(max-width:800px){.laptop-scroll{position:relative;top:auto;left:auto;transform:none;grid-column:1/-1;width:min(100%,410px);margin:auto}}
+.studio-flow{stroke:#ead5ff;filter:drop-shadow(0 0 3px #bd89ff) drop-shadow(0 0 6px #9043ff)}
+.studio-flow rect{fill:#b172ff55}
+.studio-code{position:absolute;left:30.158%;top:43.518%;width:16.86%;clip-path:polygon(0 0,96% 9%,100% 94%,55% 96%,64% 73%,31% 75%,22% 99%,4% 99%)}
+.studio-code text{font:600 14px Consolas,monospace;fill:#edeaf2;letter-spacing:0}
+.studio-code .syntax{fill:#c79cff}
+@media(prefers-reduced-motion:no-preference){
+ .studio-code .typing{animation:code-write 4.8s steps(13) infinite}
+ @keyframes code-write{0%,5%{clip-path:inset(0 100% 0 0)}35%,90%{clip-path:inset(0)}100%{clip-path:inset(0 100% 0 0)}}
+}
