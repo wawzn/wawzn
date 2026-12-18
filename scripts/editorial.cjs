@@ -94,7 +94,21 @@ function example(diagram, i) {
 const about = `
 <div class="ed ed-about">
   <section class="ed-portal" aria-labelledby="ed-title">
-    <img fetchpriority="high" src="/edition/media/team-studio.webp" alt="Studio illustration of four people reviewing a website and an AI workflow">
+    <div class="studio-window"><div class="studio-scene">
+      <img fetchpriority="high" src="/edition/media/team-studio.webp" alt="Studio illustration of four people reviewing a website and an AI workflow">
+      <svg class="studio-flow" viewBox="850 445 240 135" aria-hidden="true" fill="none" stroke-linecap="round">
+        <g class="inputs">
+          <path pathLength="100" d="M887 481H899C925 481 917 517 940 517H964"/>
+          <path pathLength="100" d="M890 545H903C927 545 917 518 940 518H964"/>
+        </g>
+        <rect x="965" y="502" width="31" height="33" rx="4"/>
+        <g class="outputs">
+          <path pathLength="100" d="M996 517C1017 517 1002 466 1027 466L1060 467"/>
+          <path pathLength="100" d="M996 518C1025 518 1012 496 1030 496L1062 497"/>
+          <path pathLength="100" d="M996 520C1018 520 1012 562 1031 562H1054"/>
+        </g>
+      </svg>
+    </div></div>
     <div class="shell ed-location mono"><span>WAWZN Studio</span><span>Worldwide</span></div>
     <h1 id="ed-title">Who we are.</h1>
   </section>

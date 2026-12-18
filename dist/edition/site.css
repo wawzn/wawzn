@@ -614,3 +614,6 @@ body,.outro,.approach{background:var(--weave),#060606}
  .journal h1{margin-bottom:8px}
 }
 @media(prefers-reduced-motion:reduce){.story-art:after{display:none}.story:hover canvas{transform:none}}
+.offering:is(:hover,:focus-visible) svg,.outro .textlink:hover svg,.faq details[open] summary{color:#d2b4ff}
+.light .faq details[open] summary{color:#6533a2}
+.planning-scene path{stroke:#e1caff;color:#ad72ff}
